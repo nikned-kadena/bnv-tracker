@@ -2919,6 +2919,16 @@
           "date": "2026-11-29",
           "from": 316000,
           "to": 516150
+        },
+        {
+          "date": "2026-11-29",
+          "from": 516150,
+          "to": 316000
+        },
+        {
+          "date": "2026-11-29",
+          "from": 316000,
+          "to": 516150
         }
       ],
       "days_listed": 173,
@@ -4772,7 +4782,8 @@
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-riviera-pogled-na-reku-jedinstven-stan/5425646032963?kid=4",
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-nika-2-0-visoki-sprat-odmah-useljiv/5425646032963?kid=4",
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-nika-2-0-visoki-sprat-odmah-useljiv/5425646032963?kid=1",
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-riviera-exclusive-riverside-living/5425647855225?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-riviera-exclusive-riverside-living/5425647855225?kid=1",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-riviera-exclusive-riverside-living/5425647855225?kid=4"
       ],
       "zgrada": "BW Riviera",
       "struktura": "3.0",
@@ -6214,9 +6225,9 @@
     "5c0310ba96ac9340": {
       "uid": "5c0310ba96ac9340",
       "first_seen": "2026-06-09",
-      "last_seen": "2026-11-06",
-      "is_active": false,
-      "deactivated_at": "2026-11-08",
+      "last_seen": "2026-11-29",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "390f13a44eaf35e1",
       "fp_strict_all": [
         "9afd8ed10f924248",
@@ -6248,9 +6259,9 @@
           "to": 220000
         }
       ],
-      "days_listed": 152,
+      "days_listed": 173,
       "last_seen_src": {
-        "halo": "2026-11-06"
+        "halo": "2026-11-29"
       },
       "fp_nosprat_all": [
         "589712919ea24c6a"
@@ -69987,9 +69998,9 @@
     "94c665f04b8fd45b": {
       "uid": "94c665f04b8fd45b",
       "first_seen": "2026-10-09",
-      "last_seen": "2026-11-25",
-      "is_active": false,
-      "deactivated_at": "2026-11-27",
+      "last_seen": "2026-11-29",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "82cc3fb63e7127b4",
       "fp_loose_all": [
         "82cc3fb63e7127b4"
@@ -70005,14 +70016,15 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-25"
+        "halo": "2026-11-29"
       },
       "source_ids": {
         "halo": "5425647787696"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/namesten-river-view-stan-u-bw/5425647787696",
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/namesten-river-view-stan-u-bw/5425647787696?kid=4"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/namesten-river-view-stan-u-bw/5425647787696?kid=4",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/namesten-river-view-stan-u-bw/5425647787696?kid=1"
       ],
       "zgrada": "BW (neidentifikovano)",
       "struktura": "4.0",
@@ -70024,7 +70036,7 @@
       "price_first": 599000,
       "price_current": 599000,
       "price_changes": [],
-      "days_listed": 49,
+      "days_listed": 51,
       "cena_m2": 4841
     },
     "8fcd73cdc9716a63": {
@@ -84514,7 +84526,7 @@
       "cena_m2": 4679
     }
   },
-  "updated_at": "2026-11-29T07:03:09.081961+00:00",
+  "updated_at": "2026-11-29T13:41:32.891982+00:00",
   "last_run": {
     "4zida": "2026-11-28",
     "nadjidom": "2026-11-28",

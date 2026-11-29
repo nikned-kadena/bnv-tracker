@@ -3,8 +3,8 @@
   "source": "all",
   "date": "2026-11-29",
   "scraped_at": "2026-11-29",
-  "total_raw": 904,
-  "total_unique": 726,
+  "total_raw": 906,
+  "total_unique": 728,
   "total_dups": 178,
   "diff_new": [],
   "diff_removed": [
@@ -1368,6 +1368,33 @@
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": "direktna",
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "5c0310ba96ac9340",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-iris-33-15-sa-bastom-od-31m2-ukupno-64m2/5425646855919?kid=1",
+      "naslov": "Studio - BW Iris",
+      "zgrada": "BW Iris",
+      "agencija": "Maxis Group",
+      "struktura": "1.0",
+      "str_label": "Jednosoban",
+      "m2": 33.15,
+      "cena": 220000,
+      "cena_m2": 6637,
+      "sprat": "/14",
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 173,
+      "prva_cena": 208000,
+      "promena_cene_pct": 5.8,
+      "first_seen": "2026-06-09",
+      "last_seen": "2026-11-29",
+      "dedup_key": "BW Iris|33.15|220000",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": "resale",
       "cena_m2_sumnjiva": false
     },
     {
@@ -18714,6 +18741,33 @@
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": null,
       "posrednik": true,
+      "tip_prodaje": "resale",
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "94c665f04b8fd45b",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/namesten-river-view-stan-u-bw/5425647787696",
+      "naslov": "Namešten, River View stan u Bw",
+      "zgrada": "BW (neidentifikovano)",
+      "agencija": null,
+      "struktura": "4.0",
+      "str_label": "Četvorosoban",
+      "m2": 123.74,
+      "cena": 599000,
+      "cena_m2": 4841,
+      "sprat": "XII",
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 51,
+      "prva_cena": 599000,
+      "promena_cene_pct": null,
+      "first_seen": "2026-10-09",
+      "last_seen": "2026-11-29",
+      "dedup_key": "BW (neidentifikovano)|123.74|599000",
+      "zgrada_izvor": "opis",
+      "agencija_izvor": null,
+      "posrednik": null,
       "tip_prodaje": "resale",
       "cena_m2_sumnjiva": false
     },
