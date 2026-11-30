@@ -2969,6 +2969,16 @@
           "date": "2026-11-30",
           "from": 316000,
           "to": 516150
+        },
+        {
+          "date": "2026-11-30",
+          "from": 516150,
+          "to": 316000
+        },
+        {
+          "date": "2026-11-30",
+          "from": 316000,
+          "to": 516150
         }
       ],
       "days_listed": 174,
@@ -20362,7 +20372,8 @@
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-lena-pored-reke-id4452/5425647054242?kid=1",
-        "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/68d6945d490ab19584021abc"
+        "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/68d6945d490ab19584021abc",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-lena-pored-reke-fantastican-pogled-id4452/5425647054242?kid=1"
       ],
       "zgrada": "BW Lena",
       "struktura": "2.0",
@@ -20370,7 +20381,7 @@
       "m2": 63.0,
       "sprat": "X/25",
       "agencija": "PropertyBroker",
-      "naslov": "BW Lena, pored reke ID#4452",
+      "naslov": "BW Lena, pored reke, fantastičan pogled ID#4452",
       "price_first": 390888,
       "price_current": 390888,
       "price_changes": [],
@@ -21900,12 +21911,13 @@
     "592fe9e99c092850": {
       "uid": "592fe9e99c092850",
       "first_seen": "2026-06-23",
-      "last_seen": "2026-08-25",
-      "is_active": false,
-      "deactivated_at": "2026-08-27",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "b6c695d206b560d9",
       "fp_strict_all": [
-        "d8ce3fe9b787067e"
+        "d8ce3fe9b787067e",
+        "9ae482ad67ab3175"
       ],
       "sources": [
         "halo"
@@ -21917,7 +21929,8 @@
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/cetvorosoban-stanbw-terracespogled-na-reku/5425647319663?kid=4",
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/cetvorosobanbw-terracespogled-na-reku/5425647319663?kid=4",
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/stan-139m-bw-terraces-4-sobe-pogled-na-reku/5425647319663?kid=4",
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/cetvorosoban-bw-terraces-pogled-na-reku-lux/5425647319663?kid=4"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/cetvorosoban-bw-terraces-pogled-na-reku-lux/5425647319663?kid=4",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/cetvorosoban-bw-terraces-pogled-na-reku/5425647319663?kid=4"
       ],
       "zgrada": "BW Terraces",
       "struktura": "4.0",
@@ -21925,12 +21938,25 @@
       "m2": 139.37,
       "sprat": "IX",
       "agencija": "KADENASothebys",
-      "naslov": "Četvorosoban | BW Terraces | Pogled na reku | Lux",
+      "naslov": "Četvorosoban | BW Terraces | Pogled na reku",
       "price_first": 1220000,
-      "price_current": 1220000,
-      "price_changes": [],
-      "days_listed": 65,
-      "cena_m2": 8754
+      "price_current": 1400000,
+      "price_changes": [
+        {
+          "date": "2026-11-30",
+          "from": 1220000,
+          "to": 1400000
+        }
+      ],
+      "days_listed": 160,
+      "cena_m2": 10045,
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "fp_nosprat_all": [
+        "e495b1df509a1de7"
+      ],
+      "fp_nosprat": "e495b1df509a1de7"
     },
     "0ae08cae2cf2c6bb": {
       "uid": "0ae08cae2cf2c6bb",
@@ -29550,7 +29576,7 @@
       "str_label": "Trosoban",
       "m2": 75.49,
       "sprat": "XIV/18",
-      "agencija": null,
+      "agencija": "VIDOVSTAN",
       "naslov": "Beograd na vodi| BW Nika | 75 m2",
       "price_first": 359000,
       "price_current": 350000,
@@ -43505,7 +43531,8 @@
       "deactivated_at": null,
       "fp_loose": "25c1af33c2a3f5d1",
       "fp_strict_all": [
-        "ea4bf3948d532022"
+        "ea4bf3948d532022",
+        "84a1253768c32200"
       ],
       "sources": [
         "halo"
@@ -43525,10 +43552,16 @@
       "agencija": "KADENASothebys",
       "naslov": "Trosoban stan | BW Residences | Pogled na reku",
       "price_first": 1462800,
-      "price_current": 1462800,
-      "price_changes": [],
+      "price_current": 1320000,
+      "price_changes": [
+        {
+          "date": "2026-11-30",
+          "from": 1462800,
+          "to": 1320000
+        }
+      ],
       "days_listed": 69,
-      "cena_m2": 9157,
+      "cena_m2": 8263,
       "last_seen_src": {
         "halo": "2026-11-30"
       },
@@ -50680,9 +50713,9 @@
     "770fcc0100ca14d6": {
       "uid": "770fcc0100ca14d6",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-10-29",
-      "is_active": false,
-      "deactivated_at": "2026-10-31",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "389c6990165d85cb",
       "fp_loose_all": [
         "389c6990165d85cb"
@@ -50692,32 +50725,43 @@
         "4667ce795064d937"
       ],
       "fp_strict_all": [
-        "660b3e43f07714e5"
+        "660b3e43f07714e5",
+        "ded62a3878a21283"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "last_seen_src": {
-        "4zida": "2026-10-29"
+        "4zida": "2026-10-29",
+        "halo": "2026-11-30"
       },
       "source_ids": {
-        "4zida": "4zida:6a649a2c78489d4722057fa9"
+        "4zida": "4zida:6a649a2c78489d4722057fa9",
+        "halo": "5425648064234"
       },
       "source_urls": [
-        "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6a649a2c78489d4722057fa9"
+        "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6a649a2c78489d4722057fa9",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/beograd-na-vodi-lux-stan/5425648064234?kid=1"
       ],
       "zgrada": "BW (neidentifikovano)",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 82.0,
-      "sprat": null,
+      "sprat": "XI/23",
       "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Bulevar Vudroa Vilsona, 435.000€, 82m²",
+      "naslov": "Beograd na vodi, lux stan",
       "price_first": 435000,
-      "price_current": 435000,
-      "price_changes": [],
-      "days_listed": 31,
-      "cena_m2": 5305
+      "price_current": 426400,
+      "price_changes": [
+        {
+          "date": "2026-11-30",
+          "from": 435000,
+          "to": 426400
+        }
+      ],
+      "days_listed": 61,
+      "cena_m2": 5200
     },
     "6131149a66a6b1d7": {
       "uid": "6131149a66a6b1d7",
@@ -66631,7 +66675,8 @@
       "fp_strict_all": [
         "e740406b8f3731fd",
         "edd10bf45766f3c8",
-        "def94efb473a86d8"
+        "def94efb473a86d8",
+        "927b84b1b7232e2c"
       ],
       "sources": [
         "halo",
@@ -66658,10 +66703,16 @@
       "agencija": "Milenijumnekretnine",
       "naslov": "Luksuz sa pogledom na Savu BW Residenes ID#2337",
       "price_first": 1472000,
-      "price_current": 1472000,
-      "price_changes": [],
+      "price_current": 1320000,
+      "price_changes": [
+        {
+          "date": "2026-11-30",
+          "from": 1472000,
+          "to": 1320000
+        }
+      ],
       "days_listed": 58,
-      "cena_m2": 9258
+      "cena_m2": 8302
     },
     "8caff048474eb3ab": {
       "uid": "8caff048474eb3ab",
@@ -66680,7 +66731,8 @@
       "fp_strict_all": [
         "434a59587bb6723a",
         "b491249e5ddad6b4",
-        "73e5fdd06ee099c5"
+        "73e5fdd06ee099c5",
+        "11de662c07343b55"
       ],
       "sources": [
         "halo",
@@ -66711,7 +66763,7 @@
       "agencija": "EUROPOLISNEKRETNINE",
       "naslov": "Beograd na vodi, trosoban stan 78 m² ID#10466",
       "price_first": 346000,
-      "price_current": 349000,
+      "price_current": 357000,
       "price_changes": [
         {
           "date": "2026-10-27",
@@ -66742,10 +66794,15 @@
           "date": "2026-11-30",
           "from": 365000,
           "to": 349000
+        },
+        {
+          "date": "2026-11-30",
+          "from": 349000,
+          "to": 357000
         }
       ],
       "days_listed": 58,
-      "cena_m2": 4474
+      "cena_m2": 4577
     },
     "885fb0b5b800d71b": {
       "uid": "885fb0b5b800d71b",
@@ -69457,9 +69514,9 @@
     "504d71cc60ae785b": {
       "uid": "504d71cc60ae785b",
       "first_seen": "2026-10-07",
-      "last_seen": "2026-11-27",
-      "is_active": false,
-      "deactivated_at": "2026-11-29",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "8ca47b28fd6eac01",
       "fp_loose_all": [
         "8ca47b28fd6eac01"
@@ -69477,7 +69534,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-27"
+        "halo": "2026-11-30"
       },
       "source_ids": {
         "halo": "5425647787665"
@@ -69507,7 +69564,7 @@
           "to": 190000
         }
       ],
-      "days_listed": 53,
+      "days_listed": 54,
       "cena_m2": 5857
     },
     "5db30e1e815cd274": {
@@ -76081,7 +76138,7 @@
     "88266aaddfd1717a": {
       "uid": "88266aaddfd1717a",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "b0ac3d6ca114cfbf",
@@ -76101,7 +76158,7 @@
         "4zida"
       ],
       "last_seen_src": {
-        "halo": "2026-11-28",
+        "halo": "2026-11-30",
         "4zida": "2026-11-29"
       },
       "source_ids": {
@@ -76118,9 +76175,9 @@
       "m2": 105.0,
       "sprat": "V/17",
       "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Beograd na vodi, 680.000€, 105m²",
+      "naslov": "Divan svetao stan, prvi red do reke, BW Victoria",
       "price_first": 680000,
-      "price_current": 680000,
+      "price_current": 645000,
       "price_changes": [
         {
           "date": "2026-11-17",
@@ -76241,10 +76298,15 @@
           "date": "2026-11-28",
           "from": 645000,
           "to": 680000
+        },
+        {
+          "date": "2026-11-30",
+          "from": 680000,
+          "to": 645000
         }
       ],
       "days_listed": 31,
-      "cena_m2": 6476
+      "cena_m2": 6143
     },
     "9b2dea5341c10896": {
       "uid": "9b2dea5341c10896",
@@ -76291,7 +76353,7 @@
     "cfd29cedecbed233": {
       "uid": "cfd29cedecbed233",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "b5608385c5eb3129",
@@ -76309,7 +76371,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-29"
+        "halo": "2026-11-30"
       },
       "source_ids": {
         "halo": "5425647901757"
@@ -80658,7 +80720,8 @@
         "halo": "5425647949589"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-sensa-3-0-terasa/5425647949589"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-sensa-3-0-terasa/5425647949589",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-sensa-3-0-terasa/5425647949589?kid=1"
       ],
       "zgrada": "BW Sensa",
       "struktura": "3.0",
@@ -80676,9 +80739,9 @@
     "206c904bbfeb0897": {
       "uid": "206c904bbfeb0897",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-28",
-      "is_active": false,
-      "deactivated_at": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "de57421353290143",
       "fp_loose_all": [
         "de57421353290143"
@@ -80694,7 +80757,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-28"
+        "halo": "2026-11-30"
       },
       "source_ids": {
         "halo": "5425647976831"
@@ -84964,10 +85027,175 @@
       "price_first": 326000,
       "price_current": 326000,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 5719
+    },
+    "1f47d74072a6ebfa": {
+      "uid": "1f47d74072a6ebfa",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "5980dcb77980bb6b",
+      "fp_loose_all": [
+        "5980dcb77980bb6b"
+      ],
+      "fp_nosprat": "9e2caf384017fd2e",
+      "fp_nosprat_all": [
+        "9e2caf384017fd2e"
+      ],
+      "fp_strict_all": [
+        "1c9042094f957bd5"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "5425648065625"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/stan-sa-prostranom-dnevnom-zonom---bw-diva/5425648065625?kid=4"
+      ],
+      "zgrada": "BW Diva",
+      "struktura": "4.0",
+      "str_label": "Četvorosoban",
+      "m2": 118.79,
+      "sprat": null,
+      "agencija": "Turaquadra",
+      "naslov": "Stan sa prostranom dnevnom zonom - BW Diva",
+      "price_first": 480000,
+      "price_current": 480000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "7ee182a0fbd491a0": {
+      "uid": "7ee182a0fbd491a0",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "32d7b0e6e94c562f",
+      "fp_loose_all": [
+        "32d7b0e6e94c562f"
+      ],
+      "fp_nosprat": "47585bbe631a39b3",
+      "fp_nosprat_all": [
+        "47585bbe631a39b3"
+      ],
+      "fp_strict_all": [
+        "145578cf782c8dfb"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "5425648066448"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-perla-luksuz-na-obali-save-panoramski-pogl/5425648066448?kid=3"
+      ],
+      "zgrada": "BW Perla",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 110.0,
+      "sprat": "XXII/25",
+      "agencija": "OrvasRealty",
+      "naslov": "BW Perla | Luksuz na obali Save, panoramski pogled",
+      "price_first": 740000,
+      "price_current": 740000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "a3552734d376163a": {
+      "uid": "a3552734d376163a",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "8e3f18490efa6b0a",
+      "fp_loose_all": [
+        "8e3f18490efa6b0a"
+      ],
+      "fp_nosprat": "67fdd2d21d809c5b",
+      "fp_nosprat_all": [
+        "67fdd2d21d809c5b"
+      ],
+      "fp_strict_all": [
+        "2d9d0019c97b6258"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "5425648045288"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-victoria-luksuzan-stan-sa-pogledom-na-reku/5425648045288"
+      ],
+      "zgrada": "BW Victoria",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 105.0,
+      "sprat": "V",
+      "agencija": null,
+      "naslov": "Bw Victoria – Luksuzan Stan Sa Pogledom Na Reku",
+      "price_first": 645000,
+      "price_current": 645000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "33f87a4f8a08cd31": {
+      "uid": "33f87a4f8a08cd31",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "2eda03023f7f0418",
+      "fp_loose_all": [
+        "2eda03023f7f0418"
+      ],
+      "fp_nosprat": "7576bdbadb22f251",
+      "fp_nosprat_all": [
+        "7576bdbadb22f251"
+      ],
+      "fp_strict_all": [
+        "a104ffb74ef69d11"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "5425647811670"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-terraces-dvosoban/5425647811670?kid=1"
+      ],
+      "zgrada": "BW Terraces",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 70.97,
+      "sprat": "III",
+      "agencija": "SonataProperties",
+      "naslov": "Bw Terraces, Dvosoban",
+      "price_first": 430000,
+      "price_current": 430000,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-11-30T07:03:04.127945+00:00",
+  "updated_at": "2026-11-30T15:59:50.528628+00:00",
   "last_run": {
     "4zida": "2026-11-29",
     "nadjidom": "2026-11-29",
