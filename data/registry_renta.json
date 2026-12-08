@@ -8988,15 +8988,16 @@
     "3f3903e2c8855014": {
       "uid": "3f3903e2c8855014",
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-06",
-      "is_active": false,
-      "deactivated_at": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "ccf91436975492f9",
       "fp_strict_all": [
         "b74c759884896aa5",
         "40fa0714a2e5211d",
         "ce70a9c149196d6f",
-        "174c2404434d987a"
+        "174c2404434d987a",
+        "3830a7c8bcf40d0a"
       ],
       "sources": [
         "halo"
@@ -9015,7 +9016,7 @@
       "agencija": null,
       "naslov": "Beograd na vodi, BW Libera, beograd na vodi",
       "price_first": 1700,
-      "price_current": 1700,
+      "price_current": 1800,
       "price_changes": [
         {
           "date": "2026-07-22",
@@ -9036,13 +9037,18 @@
           "date": "2026-12-01",
           "from": 2200,
           "to": 1700
+        },
+        {
+          "date": "2026-12-08",
+          "from": 1700,
+          "to": 1800
         }
       ],
       "days_listed": 180,
-      "cena_m2": 20,
+      "cena_m2": 22,
       "deactivation_uncertain": true,
       "last_seen_src": {
-        "halo": "2026-12-06"
+        "halo": "2026-12-08"
       },
       "fp_nosprat_all": [
         "60eb5057048d1c0c"
@@ -12794,14 +12800,15 @@
     "2bea414dac3b5f15": {
       "uid": "2bea414dac3b5f15",
       "first_seen": "2026-06-18",
-      "last_seen": "2026-07-29",
-      "is_active": false,
-      "deactivated_at": "2026-07-31",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "ffd69c99e5a1e696",
       "fp_strict_all": [
         "93a8e759f5bfc18c",
         "579869c1d92acc4c",
-        "be848c0a959092ea"
+        "be848c0a959092ea",
+        "bdabef1ab63b8d54"
       ],
       "sources": [
         "halo"
@@ -12813,7 +12820,8 @@
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/stan-u-kuli-beograd-st-regis/5425647297687?kid=3",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/stan-87-m2-st-regis-panoramski-pogled/5425647297687?kid=3",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/stan-87m2-bw-st-regis-panoramski-pogled/5425647297687?kid=3",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/trosoban-bw-st-regis-panoramski-pogled/5425647297687?kid=3"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/trosoban-bw-st-regis-panoramski-pogled/5425647297687?kid=3",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/trosoban-bw-st-regis-panoramski-pogled/5425647297687?kid=4"
       ],
       "zgrada": "BW St. Regis",
       "struktura": "2.0",
@@ -12823,17 +12831,29 @@
       "agencija": "KADENASothebys",
       "naslov": "Trosoban | BW St. Regis | Panoramski pogled",
       "price_first": 5000,
-      "price_current": 4500,
+      "price_current": 5500,
       "price_changes": [
         {
           "date": "2026-07-07",
           "from": 5000,
           "to": 4500
+        },
+        {
+          "date": "2026-12-08",
+          "from": 4500,
+          "to": 5500
         }
       ],
-      "days_listed": 43,
-      "cena_m2": 51,
-      "deactivation_uncertain": true
+      "days_listed": 173,
+      "cena_m2": 63,
+      "deactivation_uncertain": true,
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "fp_nosprat_all": [
+        "4f223ecfc5a743c7"
+      ],
+      "fp_nosprat": "4f223ecfc5a743c7"
     },
     "18ad5423a66cca51": {
       "uid": "18ad5423a66cca51",
@@ -23074,12 +23094,13 @@
     "2822e6780d23cf31": {
       "uid": "2822e6780d23cf31",
       "first_seen": "2026-07-29",
-      "last_seen": "2026-07-29",
-      "is_active": false,
-      "deactivated_at": "2026-07-31",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "3934fbabde753d48",
       "fp_strict_all": [
-        "0ad3abb3d66492d6"
+        "0ad3abb3d66492d6",
+        "a3c82f437561276a"
       ],
       "sources": [
         "halo"
@@ -23098,10 +23119,24 @@
       "agencija": "symbol-properties-doo-beograd",
       "naslov": "Lux 4.0 stan, 2 garažna mesta, BW, ID 3619",
       "price_first": 3100,
-      "price_current": 3100,
-      "price_changes": [],
-      "days_listed": 2,
-      "deactivation_uncertain": true
+      "price_current": 3000,
+      "price_changes": [
+        {
+          "date": "2026-12-08",
+          "from": 3100,
+          "to": 3000
+        }
+      ],
+      "days_listed": 132,
+      "deactivation_uncertain": true,
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "fp_nosprat_all": [
+        "39967484a78f8b83"
+      ],
+      "fp_nosprat": "39967484a78f8b83",
+      "cena_m2": 25
     },
     "a2937a56256ae251": {
       "uid": "a2937a56256ae251",
@@ -37369,7 +37404,8 @@
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-lumia-1-bedroom-parking/5425647744374?kid=4",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-lumia-1-bedroom-parking/5425647744374?kid=1",
         "https://www.nadjidom.com/sr/details/2375403/Beograd-Savski+Venac-Beograd+na+vodi-Izdavanje-Stan.html",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-aria-1-bedroom-parking/5425647744374?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-aria-1-bedroom-parking/5425647744374?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-aria-1-bedroom-parking/5425647744374?kid=4"
       ],
       "zgrada": "BW Magnolia",
       "struktura": "2.0",
@@ -37418,9 +37454,9 @@
     "9a2f5e6cb9ac69f8": {
       "uid": "9a2f5e6cb9ac69f8",
       "first_seen": "2026-09-29",
-      "last_seen": "2026-10-28",
-      "is_active": false,
-      "deactivated_at": "2026-10-30",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "95c58e31ad4deb77",
       "fp_strict_all": [
         "01229cfe7e648c24"
@@ -37430,7 +37466,7 @@
         "4zida"
       ],
       "source_ids": {
-        "halo": "5425647744326",
+        "halo": "5425648106411",
         "4zida": "4zida:6abb93d6402f70638604818e"
       },
       "source_urls": [
@@ -37438,22 +37474,23 @@
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-66305/5425647744326?kid=4",
         "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/cetvorosoban-stan/6abb93d6402f70638604818e",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-2966305/5425647749367?kid=1",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-66305/5425647744326?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-66305/5425647744326?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-66893/5425648106411?kid=4"
       ],
       "zgrada": "BW (neidentifikovano)",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
       "m2": 120.0,
-      "sprat": "V/17",
+      "sprat": "VI/15",
       "agencija": "beostan",
-      "naslov": "Centar - Beograd na vodi BW #66305",
+      "naslov": "Centar - Beograd na vodi BW #66893",
       "price_first": 3000,
       "price_current": 3000,
       "price_changes": [],
-      "days_listed": 31,
+      "days_listed": 70,
       "cena_m2": 25,
       "last_seen_src": {
-        "halo": "2026-10-28",
+        "halo": "2026-12-08",
         "4zida": "2026-10-17"
       },
       "fp_nosprat_all": [
@@ -57053,7 +57090,8 @@
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-lumia-3-0-namesten-premium-enterijer/5425647858454?kid=4",
         "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6ad8c295ce231e4e7801f9c0",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-lumia-3-0-namesten-premium-enterijer/5425647858454?kid=1",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-thalia-trosoban-stan-80-35-m/5425647858454?kid=4"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-thalia-trosoban-stan-80-35-m/5425647858454?kid=4",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-thalia-trosoban-stan-80-35-m/5425647858454?kid=1"
       ],
       "zgrada": "BW Lumia",
       "struktura": "3.0",
@@ -80901,10 +80939,11 @@
         "halo": "2026-12-08"
       },
       "source_ids": {
-        "halo": "5425648066637"
+        "halo": "5425648107213"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-magnolia-3-0-polunamesten-garaza-useljiv-i/5425648066637?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-magnolia-3-0-polunamesten-garaza-useljiv-i/5425648066637?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-magnolia-3-0-polunamesten-garaza-useljiv-i/5425648107213?kid=4"
       ],
       "zgrada": "BW Magnolia",
       "struktura": "3.0",
@@ -80912,7 +80951,7 @@
       "m2": 90.0,
       "sprat": "I",
       "agencija": "bilding-nekretnine-d-o-o",
-      "naslov": "BW Magnolia,3.0,polunamešten,garaža,useljiv ID#111",
+      "naslov": "BW Magnolia,3.0,polunamešten,garaža,useljiv ID#811",
       "price_first": 1500,
       "price_current": 1500,
       "price_changes": [],
@@ -84066,7 +84105,8 @@
       "price_first": 1800,
       "price_current": 1800,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     },
     "c7f86527b79e861c": {
       "uid": "c7f86527b79e861c",
@@ -84107,7 +84147,8 @@
       "price_first": 1800,
       "price_current": 1800,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     },
     "c0ab8223f5e6dc34": {
       "uid": "c0ab8223f5e6dc34",
@@ -84148,10 +84189,505 @@
       "price_first": 1800,
       "price_current": 1800,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 22
+    },
+    "518a90e0545f79c1": {
+      "uid": "518a90e0545f79c1",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "6fa03a7194a03a3b",
+      "fp_loose_all": [
+        "6fa03a7194a03a3b"
+      ],
+      "fp_nosprat": "de4268ef0bedb4a2",
+      "fp_nosprat_all": [
+        "de4268ef0bedb4a2"
+      ],
+      "fp_strict_all": [
+        "32c446e610f8e343"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648107211"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/simfonia-luksuzno-opremljen-useljiv-id1028/5425648107211?kid=4",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/simfonia-luksuzno-opremljen-useljiv-id1028/5425648107211?kid=1"
+      ],
+      "zgrada": "BW Simfonija 1",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 52.0,
+      "sprat": "VI/17",
+      "agencija": null,
+      "naslov": "Simfonia, luksuzno opremljen, useljiv ID#1028",
+      "price_first": 1400,
+      "price_current": 1400,
+      "price_changes": [],
+      "cena_m2": 27,
+      "days_listed": 0
+    },
+    "7bda676977744353": {
+      "uid": "7bda676977744353",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "779ac95570c4ddd9",
+      "fp_loose_all": [
+        "779ac95570c4ddd9"
+      ],
+      "fp_nosprat": "5280c29af811f1ac",
+      "fp_nosprat_all": [
+        "5280c29af811f1ac"
+      ],
+      "fp_strict_all": [
+        "9bc06546f977dd15"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648106992"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-eden-dvosoban-stan/5425648106992?kid=4"
+      ],
+      "zgrada": "BW Eden",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 54.93,
+      "sprat": "I/18",
+      "agencija": "Vesnarb1",
+      "naslov": "BW Eden | Dvosoban stan",
+      "price_first": 1200,
+      "price_current": 1200,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "cb9256929b5e4cc2": {
+      "uid": "cb9256929b5e4cc2",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "81d59ebc71c6e652",
+      "fp_loose_all": [
+        "81d59ebc71c6e652"
+      ],
+      "fp_nosprat": "e38c66a3d44d188c",
+      "fp_nosprat_all": [
+        "e38c66a3d44d188c"
+      ],
+      "fp_strict_all": [
+        "14e0430869b75156"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648105913"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera---moderan-stan-sa-pogledom-na-park/5425648105913?kid=4"
+      ],
+      "zgrada": "BW Libera",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 80.25,
+      "sprat": "II/16",
+      "agencija": "Vesnarb1",
+      "naslov": "BW Libera - moderan stan sa pogledom na park",
+      "price_first": 1800,
+      "price_current": 1800,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "8fc13b06faeca5c5": {
+      "uid": "8fc13b06faeca5c5",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "55105e5f3da92119",
+      "fp_loose_all": [
+        "55105e5f3da92119"
+      ],
+      "fp_nosprat": "3b6590889bc0a11e",
+      "fp_nosprat_all": [
+        "3b6590889bc0a11e"
+      ],
+      "fp_strict_all": [
+        "129cab0b8c249a00"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648106390"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-aqua-27-stan-sa-pogledom-na-park/5425648106390?kid=4"
+      ],
+      "zgrada": "BW Aqua",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 55.0,
+      "sprat": "XV",
+      "agencija": "Kredium",
+      "naslov": "BW Aqua 27 | Stan sa pogledom na park",
+      "price_first": 1200,
+      "price_current": 1200,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "15a09e5db0d175f7": {
+      "uid": "15a09e5db0d175f7",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "c1fcc43c4bafde9b",
+      "fp_loose_all": [
+        "c1fcc43c4bafde9b"
+      ],
+      "fp_nosprat": "431d4d63c791ea97",
+      "fp_nosprat_all": [
+        "431d4d63c791ea97"
+      ],
+      "fp_strict_all": [
+        "f11702a6a13aa20f"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648107265"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kula---st-regis-90m2-lux/5425648107265?kid=1"
+      ],
+      "zgrada": "BW St. Regis",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 90.0,
+      "sprat": "XXIII",
+      "agencija": null,
+      "naslov": "BW Kula - St.Regis, 90m2, lux",
+      "price_first": 5500,
+      "price_current": 5500,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "3e7111c1a5e8ae36": {
+      "uid": "3e7111c1a5e8ae36",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "bdf85e9421fb2aab",
+      "fp_loose_all": [
+        "bdf85e9421fb2aab"
+      ],
+      "fp_nosprat": "e38c66a3d44d188c",
+      "fp_nosprat_all": [
+        "e38c66a3d44d188c"
+      ],
+      "fp_strict_all": [
+        "9b42a8a5229eafb8"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648107262"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera---moderan-trosoban-stan-sa-pogledom/5425648107262?kid=1"
+      ],
+      "zgrada": "BW Libera",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 80.25,
+      "sprat": "VI",
+      "agencija": "AtriumPropertyServices",
+      "naslov": "BW Libera - moderan trosoban stan sa pogledom na p",
+      "price_first": 2500,
+      "price_current": 2500,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "ecaac7c2cd141603": {
+      "uid": "ecaac7c2cd141603",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "6b6f7b32dec28b0a",
+      "fp_loose_all": [
+        "6b6f7b32dec28b0a"
+      ],
+      "fp_nosprat": "723b87d1f0f18f55",
+      "fp_nosprat_all": [
+        "723b87d1f0f18f55"
+      ],
+      "fp_strict_all": [
+        "988a5ea3d45a0adf"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648107261"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savski-venac-beograd-beograd-na-vodi-stan-3/5425648107261?kid=1"
+      ],
+      "zgrada": "BW (neidentifikovano)",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 153.0,
+      "sprat": "VII/25",
+      "agencija": "AtriumPropertyServices",
+      "naslov": "Savski Venac (Beograd), Beograd Na Vodi, Stan, 3,",
+      "price_first": 4300,
+      "price_current": 4300,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "4bcac1e12d1ec9d2": {
+      "uid": "4bcac1e12d1ec9d2",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "d51dcd0dd63d98bb",
+      "fp_loose_all": [
+        "d51dcd0dd63d98bb"
+      ],
+      "fp_nosprat": "084964d1989a2e68",
+      "fp_nosprat_all": [
+        "084964d1989a2e68"
+      ],
+      "fp_strict_all": [
+        "483cc2d610c067dc"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648107260"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savski-venac-beograd-beograd-na-vodi-stan-3/5425648107260?kid=1"
+      ],
+      "zgrada": "BW (neidentifikovano)",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 80.72,
+      "sprat": "III",
+      "agencija": "AtriumPropertyServices",
+      "naslov": "Savski Venac (Beograd), Beograd Na Vodi, Stan, 3,",
+      "price_first": 302,
+      "price_current": 302,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "0ded2d21d7fff73e": {
+      "uid": "0ded2d21d7fff73e",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "f117c517454345c8",
+      "fp_loose_all": [
+        "f117c517454345c8"
+      ],
+      "fp_nosprat": "f73ef3edf50008b8",
+      "fp_nosprat_all": [
+        "f73ef3edf50008b8"
+      ],
+      "fp_strict_all": [
+        "b1dfbe0008058819"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648107252"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera---petosoban-stan-sa-panoramskim-pog/5425648107252?kid=1"
+      ],
+      "zgrada": "BW Libera",
+      "struktura": "5.0",
+      "str_label": "Petosoban+",
+      "m2": 163.15,
+      "sprat": "XV/16",
+      "agencija": "AtriumPropertyServices",
+      "naslov": "BW Libera - petosoban stan sa panoramskim pogledom",
+      "price_first": 5000,
+      "price_current": 5000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "10259337e2d9d49f": {
+      "uid": "10259337e2d9d49f",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "28d48db299580bce",
+      "fp_loose_all": [
+        "28d48db299580bce"
+      ],
+      "fp_nosprat": "5280c29af811f1ac",
+      "fp_nosprat_all": [
+        "5280c29af811f1ac"
+      ],
+      "fp_strict_all": [
+        "c5563fbb11ffc800"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648107246"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-eden-kompletno-nemesten-odmah-useljiv-id51/5425648107246?kid=1"
+      ],
+      "zgrada": "BW Eden",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 55.24,
+      "sprat": "VI/20",
+      "agencija": "PropertyBroker",
+      "naslov": "BW Eden, kompletno nemešten, odmah useljiv ID#5151",
+      "price_first": 1500,
+      "price_current": 1500,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "795644b60456829e": {
+      "uid": "795644b60456829e",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "af632e4daae7de5a",
+      "fp_loose_all": [
+        "af632e4daae7de5a"
+      ],
+      "fp_nosprat": "770ae8a423d15a71",
+      "fp_nosprat_all": [
+        "770ae8a423d15a71"
+      ],
+      "fp_strict_all": [
+        "97560c65e9da4cf0"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425645716077"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajemo-odlican-namesten-stan-69m2-bw-vista/5425645716077?kid=1"
+      ],
+      "zgrada": "BW Vista",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 69.0,
+      "sprat": "I/23",
+      "agencija": "divis-nekretnine",
+      "naslov": "Izdajemo odličan, namešten stan, 69m2, BW Vista",
+      "price_first": 1300,
+      "price_current": 1300,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "5deb236273219b9b": {
+      "uid": "5deb236273219b9b",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "3917a1264367927c",
+      "fp_loose_all": [
+        "3917a1264367927c"
+      ],
+      "fp_nosprat": "ca93fd177073cb7e",
+      "fp_nosprat_all": [
+        "ca93fd177073cb7e"
+      ],
+      "fp_strict_all": [
+        "d46fb37e7042a04c"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "5425648106391"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/luksuzan-4-0-sa-parkingom/5425648106391?kid=1"
+      ],
+      "zgrada": "BW King's Park",
+      "struktura": "4.0",
+      "str_label": "Četvorosoban",
+      "m2": 121.0,
+      "sprat": "VI/15",
+      "agencija": "EUROPOLISNEKRETNINE",
+      "naslov": "Luksuzan 4.0 sa parkingom",
+      "price_first": 3000,
+      "price_current": 3000,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-08T07:04:42.974463+00:00",
+  "updated_at": "2026-12-08T15:50:09.395239+00:00",
   "last_run": {
     "4zida": "2026-12-07",
     "nadjidom": "2026-12-07",
