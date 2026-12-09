@@ -3204,6 +3204,16 @@
           "date": "2026-12-09",
           "from": 516150,
           "to": 316000
+        },
+        {
+          "date": "2026-12-09",
+          "from": 316000,
+          "to": 516150
+        },
+        {
+          "date": "2026-12-09",
+          "from": 516150,
+          "to": 316000
         }
       ],
       "days_listed": 183,
@@ -15032,9 +15042,9 @@
     "0c4433a0a89d54f2": {
       "uid": "0c4433a0a89d54f2",
       "first_seen": "2026-06-10",
-      "last_seen": "2026-12-03",
-      "is_active": false,
-      "deactivated_at": "2026-12-05",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "afe1424d1644c1ea",
       "fp_strict_all": [
         "b1e72c73c508e48c",
@@ -15072,10 +15082,10 @@
           "to": 431000
         }
       ],
-      "days_listed": 178,
+      "days_listed": 182,
       "cena_m2": 5071,
       "last_seen_src": {
-        "halo": "2026-12-03"
+        "halo": "2026-12-09"
       },
       "fp_nosprat_all": [
         "564e6f444365716c"
@@ -29943,7 +29953,8 @@
       "deactivated_at": null,
       "fp_loose": "a8edda2739a01e8f",
       "fp_strict_all": [
-        "ca52129b33cfa6d5"
+        "ca52129b33cfa6d5",
+        "3129167d16d7d063"
       ],
       "sources": [
         "halo"
@@ -29962,10 +29973,16 @@
       "agencija": "amainvestdoo",
       "naslov": "BW Victoria-luksuzan threebedroom/pogled na reku",
       "price_first": 735000,
-      "price_current": 735000,
-      "price_changes": [],
+      "price_current": 825000,
+      "price_changes": [
+        {
+          "date": "2026-12-09",
+          "from": 735000,
+          "to": 825000
+        }
+      ],
       "days_listed": 147,
-      "cena_m2": 5737,
+      "cena_m2": 6440,
       "last_seen_src": {
         "halo": "2026-12-09"
       },
@@ -38235,9 +38252,9 @@
     "937af707bcb5a28f": {
       "uid": "937af707bcb5a28f",
       "first_seen": "2026-09-01",
-      "last_seen": "2026-11-29",
-      "is_active": false,
-      "deactivated_at": "2026-12-01",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "33c9d958a76c000d",
       "fp_strict_all": [
         "6d9d4184970986a7"
@@ -38262,10 +38279,10 @@
       "price_first": 560000,
       "price_current": 560000,
       "price_changes": [],
-      "days_listed": 91,
+      "days_listed": 99,
       "cena_m2": 5490,
       "last_seen_src": {
-        "halo": "2026-11-29"
+        "halo": "2026-12-09"
       },
       "fp_nosprat_all": [
         "ea2d9d6b6fd3a986"
@@ -43874,9 +43891,9 @@
     "73c55da39eec40a4": {
       "uid": "73c55da39eec40a4",
       "first_seen": "2026-09-19",
-      "last_seen": "2026-11-29",
-      "is_active": false,
-      "deactivated_at": "2026-12-01",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "23b4cacdc7b9c3d3",
       "fp_strict_all": [
         "c968c52ee7a1982d"
@@ -43901,10 +43918,10 @@
       "price_first": 195000,
       "price_current": 195000,
       "price_changes": [],
-      "days_listed": 73,
+      "days_listed": 81,
       "cena_m2": 6500,
       "last_seen_src": {
-        "halo": "2026-11-29"
+        "halo": "2026-12-09"
       },
       "fp_nosprat_all": [
         "b265ceed86ee84fe"
@@ -55544,9 +55561,9 @@
     "b08bdbe1bc47c8a0": {
       "uid": "b08bdbe1bc47c8a0",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-11-17",
-      "is_active": false,
-      "deactivated_at": "2026-11-19",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "3334baabe7c3c00a",
       "fp_loose_all": [
         "3334baabe7c3c00a"
@@ -55556,32 +55573,43 @@
         "1e84da2d1972fefb"
       ],
       "fp_strict_all": [
-        "deb0663af731e1ee"
+        "deb0663af731e1ee",
+        "9e82897da6612f16"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "last_seen_src": {
-        "4zida": "2026-11-17"
+        "4zida": "2026-11-17",
+        "halo": "2026-12-09"
       },
       "source_ids": {
-        "4zida": "4zida:69a152bad0a1a3fd2005f4df"
+        "4zida": "4zida:69a152bad0a1a3fd2005f4df",
+        "halo": "5425648112658"
       },
       "source_urls": [
-        "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/69a152bad0a1a3fd2005f4df"
+        "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/69a152bad0a1a3fd2005f4df",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/beograd-na-vodi-bw-nika-75-m2/5425648112658"
       ],
       "zgrada": "BW Nika",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 75.0,
-      "sprat": null,
-      "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Beograd na vodi, 343.000€, 75m²",
+      "sprat": "XIV/18",
+      "agencija": "VIDOVSTAN",
+      "naslov": "Beograd na vodi| BW Nika | 75 m2",
       "price_first": 343000,
-      "price_current": 343000,
-      "price_changes": [],
-      "days_listed": 50,
-      "cena_m2": 4573
+      "price_current": 349000,
+      "price_changes": [
+        {
+          "date": "2026-12-09",
+          "from": 343000,
+          "to": 349000
+        }
+      ],
+      "days_listed": 70,
+      "cena_m2": 4653
     },
     "eb746377387c1d2c": {
       "uid": "eb746377387c1d2c",
@@ -59352,7 +59380,7 @@
     "4cc7080682e7fb49": {
       "uid": "4cc7080682e7fb49",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "44f234cfaa1ef2ea",
@@ -59373,7 +59401,7 @@
       ],
       "last_seen_src": {
         "4zida": "2026-12-08",
-        "halo": "2026-12-06"
+        "halo": "2026-12-09"
       },
       "source_ids": {
         "4zida": "4zida:685c3b1dd2960be3df0bce36",
@@ -59386,15 +59414,15 @@
       "zgrada": "BW Simfonija 2",
       "struktura": "3.0",
       "str_label": "Trosoban",
-      "m2": 87.0,
+      "m2": 86.7,
       "sprat": "III/17",
       "agencija": "raicevic-nekretnine-2",
-      "naslov": "Trosoban stan na prodaju, Hercegovacka, 480.000€, 87m²",
+      "naslov": "Beograd na vodi, Simfonija 2, Hercegovacka",
       "price_first": 480000,
       "price_current": 480000,
       "price_changes": [],
       "days_listed": 70,
-      "cena_m2": 5517
+      "cena_m2": 5536
     },
     "04330a6897aa9fd5": {
       "uid": "04330a6897aa9fd5",
@@ -70722,9 +70750,9 @@
     "276ed7fe9ebc9469": {
       "uid": "276ed7fe9ebc9469",
       "first_seen": "2026-10-07",
-      "last_seen": "2026-11-20",
-      "is_active": false,
-      "deactivated_at": "2026-11-22",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "ac92c70c83769ec2",
       "fp_loose_all": [
         "ac92c70c83769ec2"
@@ -70740,7 +70768,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-20"
+        "halo": "2026-12-09"
       },
       "source_ids": {
         "halo": "5425647140687"
@@ -70759,7 +70787,7 @@
       "price_first": 370000,
       "price_current": 370000,
       "price_changes": [],
-      "days_listed": 46,
+      "days_listed": 63,
       "cena_m2": 4684
     },
     "57c4ce5ffdbd0816": {
@@ -70908,7 +70936,8 @@
         "41c4153ca50d5320"
       ],
       "fp_strict_all": [
-        "58d201d32211549b"
+        "58d201d32211549b",
+        "31d59230e1f470bd"
       ],
       "sources": [
         "halo"
@@ -70930,10 +70959,16 @@
       "agencija": null,
       "naslov": "Retko u ponudi, manji stan na dobroj lokaciji",
       "price_first": 207000,
-      "price_current": 207000,
-      "price_changes": [],
+      "price_current": 237000,
+      "price_changes": [
+        {
+          "date": "2026-12-09",
+          "from": 207000,
+          "to": 237000
+        }
+      ],
       "days_listed": 63,
-      "cena_m2": 5914
+      "cena_m2": 6771
     },
     "0484a058f498e215": {
       "uid": "0484a058f498e215",
@@ -73889,9 +73924,9 @@
     "2445b0f18aeb2a4b": {
       "uid": "2445b0f18aeb2a4b",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-06",
-      "is_active": false,
-      "deactivated_at": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "73beb1ae34ce73fc",
       "fp_loose_all": [
         "73beb1ae34ce73fc"
@@ -73909,7 +73944,7 @@
       ],
       "last_seen_src": {
         "4zida": "2026-12-05",
-        "halo": "2026-12-06"
+        "halo": "2026-12-09"
       },
       "source_ids": {
         "4zida": "4zida:6acd1d0eac27af37f2057ba5",
@@ -73929,7 +73964,7 @@
       "price_first": 300000,
       "price_current": 300000,
       "price_changes": [],
-      "days_listed": 56,
+      "days_listed": 57,
       "cena_m2": 5769
     },
     "2793cc14dbf0c24f": {
@@ -82538,9 +82573,9 @@
     "0dab5511d96d80fd": {
       "uid": "0dab5511d96d80fd",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-06",
-      "is_active": false,
-      "deactivated_at": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "b18d0032099d2f4b",
       "fp_loose_all": [
         "b18d0032099d2f4b"
@@ -82556,7 +82591,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-06"
+        "halo": "2026-12-09"
       },
       "source_ids": {
         "halo": "5425647937623"
@@ -82574,7 +82609,7 @@
       "price_first": 237000,
       "price_current": 237000,
       "price_changes": [],
-      "days_listed": 31,
+      "days_listed": 32,
       "cena_m2": 6771
     },
     "3d20f637d3cc31b7": {
@@ -82803,7 +82838,8 @@
         "47585bbe631a39b3"
       ],
       "fp_strict_all": [
-        "a3f532183c63ae64"
+        "a3f532183c63ae64",
+        "47c9a4d6bd68c80c"
       ],
       "sources": [
         "halo"
@@ -82827,10 +82863,16 @@
       "agencija": "SonataProperties",
       "naslov": "Bw Perla 3.0 stan Panoramic view",
       "price_first": 740000,
-      "price_current": 740000,
-      "price_changes": [],
+      "price_current": 700000,
+      "price_changes": [
+        {
+          "date": "2026-12-09",
+          "from": 740000,
+          "to": 700000
+        }
+      ],
       "days_listed": 30,
-      "cena_m2": 6708
+      "cena_m2": 6345
     },
     "8810896c66932fde": {
       "uid": "8810896c66932fde",
@@ -87929,7 +87971,8 @@
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-sensa-57m2-najlepsi-2-0-lux-stan-sa-garazo/5425648063258?kid=4",
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-sensa-57m2-najlepsi-2-0-lux-stan-sa-garazo/5425648063258?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-sensa-57m2-najlepsi-2-0-lux-stan-sa-garazo/5425648063258?kid=1",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-sensa-57m2-najlepsi-2-0-lux-stan-sa-garazo/5425648063258"
       ],
       "zgrada": "BW Sensa",
       "struktura": "2.0",
@@ -88387,7 +88430,7 @@
     "3453bd30cc62ab3d": {
       "uid": "3453bd30cc62ab3d",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "2cca924fc0024820",
@@ -88405,13 +88448,14 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-08"
+        "halo": "2026-12-09"
       },
       "source_ids": {
         "halo": "5425648072124"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/uknjizen-dizajnerski-stan-u-bw-residences-dir/5425648072124?kid=4"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/uknjizen-dizajnerski-stan-u-bw-residences-dir/5425648072124?kid=4",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/uknjizen-dizajnerski-stan-u-bw-residences-dir/5425648072124?kid=1"
       ],
       "zgrada": "BW Residences",
       "struktura": "4.0",
@@ -89139,7 +89183,8 @@
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/odlican-4-0-stan-od-147-42m2-bw-perla/5425648079822?kid=1",
         "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/cetvorosoban-stan/6b10b4f0aa95edd6d00ef768",
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/odlican-4-0-stan-od-147-42m2-bw-perla/5425648079822?kid=4"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/odlican-4-0-stan-od-147-42m2-bw-perla/5425648079822?kid=4",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-perla---izuzetan-4-0-stan/5425648079822?kid=4"
       ],
       "zgrada": "BW Perla",
       "struktura": "4.0",
@@ -89147,7 +89192,7 @@
       "m2": 146.42,
       "sprat": "VII/25",
       "agencija": "SonataProperties",
-      "naslov": "Odličan 4.0 stan od 147.42m2, Bw Perla",
+      "naslov": "Bw Perla - Izuzetan 4.0 Stan",
       "price_first": 915000,
       "price_current": 900000,
       "price_changes": [
@@ -91402,7 +91447,8 @@
       "price_first": 405000,
       "price_current": 405000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5704
     },
     "2450df4ababeec4f": {
       "uid": "2450df4ababeec4f",
@@ -91443,10 +91489,216 @@
       "price_first": 397536,
       "price_current": 397536,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 4800
+    },
+    "6c765e159b965ed8": {
+      "uid": "6c765e159b965ed8",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "d14a86f18a873034",
+      "fp_loose_all": [
+        "d14a86f18a873034"
+      ],
+      "fp_nosprat": "860a5f24ba0239b0",
+      "fp_nosprat_all": [
+        "860a5f24ba0239b0"
+      ],
+      "fp_strict_all": [
+        "4f5c6e2fa9ca41d8"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-09"
+      },
+      "source_ids": {
+        "halo": "5425648113052"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-nota-2-0/5425648113052?kid=4"
+      ],
+      "zgrada": "BW Nota",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 45.77,
+      "sprat": "I/17",
+      "agencija": "MaxisGroup1",
+      "naslov": "BW Nota, 2.0",
+      "price_first": 232000,
+      "price_current": 232000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "0f53473d643d5bbc": {
+      "uid": "0f53473d643d5bbc",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "4b145e0c5ef70a29",
+      "fp_loose_all": [
+        "4b145e0c5ef70a29"
+      ],
+      "fp_nosprat": "687b8c6607e76bb3",
+      "fp_nosprat_all": [
+        "687b8c6607e76bb3"
+      ],
+      "fp_strict_all": [
+        "cb234a85d44da0f8"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-09"
+      },
+      "source_ids": {
+        "halo": "5425648111534"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-lumia-namesten-garazno-mesto/5425648111534?kid=4"
+      ],
+      "zgrada": "BW Lumia",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 59.0,
+      "sprat": "II/9",
+      "agencija": null,
+      "naslov": "BW Lumia, namešten, garažno mesto",
+      "price_first": 320000,
+      "price_current": 320000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "954ed6f20350513b": {
+      "uid": "954ed6f20350513b",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "32d7b0e6e94c562f",
+      "fp_loose_all": [
+        "32d7b0e6e94c562f"
+      ],
+      "fp_nosprat": "47585bbe631a39b3",
+      "fp_nosprat_all": [
+        "47585bbe631a39b3"
+      ],
+      "fp_strict_all": [
+        "3cfcf39a8f5f820b"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-09"
+      },
+      "source_ids": {
+        "halo": "5425648111675"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-perla-110m2-3-0/5425648111675?kid=3"
+      ],
+      "zgrada": "BW Perla",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 110.0,
+      "sprat": "XXII/25",
+      "agencija": "MaxisGroup1",
+      "naslov": "BW Perla, 110m2, 3.0",
+      "price_first": 730000,
+      "price_current": 730000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "96181607fb87002e": {
+      "uid": "96181607fb87002e",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "07226cfe5c7c5bfb",
+      "fp_loose_all": [
+        "07226cfe5c7c5bfb"
+      ],
+      "fp_nosprat": "96a38c0d2856cb64",
+      "fp_nosprat_all": [
+        "96a38c0d2856cb64"
+      ],
+      "fp_strict_all": [
+        "c51f45e89035a2e1"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-09"
+      },
+      "source_ids": {
+        "halo": "5425648109908"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/luksuzan-stan-u-bw-vistafantastican-pogled/5425648109908?kid=1"
+      ],
+      "zgrada": "BW Vista",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 79.0,
+      "sprat": "XVI/23",
+      "agencija": "etagi3",
+      "naslov": "Luksuzan stan u Bw Vista|Fantastičan pogled",
+      "price_first": 355000,
+      "price_current": 355000,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "104338009dd73634": {
+      "uid": "104338009dd73634",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "22df55fe48a965e5",
+      "fp_loose_all": [
+        "22df55fe48a965e5"
+      ],
+      "fp_nosprat": "e14f031a723bd2e0",
+      "fp_nosprat_all": [
+        "e14f031a723bd2e0"
+      ],
+      "fp_strict_all": [
+        "81945207b75655bf"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-09"
+      },
+      "source_ids": {
+        "halo": "5425648109848"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-scala-56-beograd-na-vodi-retkost-na-trzist/5425648109848?kid=1"
+      ],
+      "zgrada": "BW Scala",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 78.0,
+      "sprat": "VII/13",
+      "agencija": "Kredium",
+      "naslov": "BW Scala 56 | Beograd na vodi | Retkost na tržištu",
+      "price_first": 385000,
+      "price_current": 385000,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-09T07:02:48.532645+00:00",
+  "updated_at": "2026-12-09T18:13:19.315729+00:00",
   "last_run": {
     "4zida": "2026-12-08",
     "nadjidom": "2026-12-08",
