@@ -3,14 +3,14 @@
   "generated": "2026-12-10",
   "pocetak_pracenja": "2026-06-09",
   "ukupno": {
-    "n_zavrseni": 863,
-    "n_aktivni": 937,
+    "n_zavrseni": 864,
+    "n_aktivni": 936,
     "dom_medijana": 102,
     "metod": "kaplan-meier",
     "pouzdano": true,
     "naivna_medijana_samo_skinuti": 30,
     "starost_aktivnih_medijana": 71,
-    "udeo_jos_u_ponudi": 0.3227,
+    "udeo_jos_u_ponudi": 0.3209,
     "udeo_aktivnih_pct": 52,
     "skinuti_p25": 9,
     "skinuti_p75": 69,
@@ -218,12 +218,12 @@
         "preziveli": 0.3403
       },
       {
-        "dan": 175,
-        "preziveli": 0.3342
+        "dan": 172,
+        "preziveli": 0.3346
       },
       {
-        "dan": 180,
-        "preziveli": 0.325
+        "dan": 178,
+        "preziveli": 0.328
       }
     ]
   },
@@ -2536,18 +2536,18 @@
       ]
     },
     "BW Quartet 4": {
-      "n_zavrseni": 19,
-      "n_aktivni": 16,
+      "n_zavrseni": 20,
+      "n_aktivni": 15,
       "dom_medijana": 69,
       "metod": "kaplan-meier",
       "pouzdano": true,
-      "naivna_medijana_samo_skinuti": 30,
-      "starost_aktivnih_medijana": 47,
-      "udeo_jos_u_ponudi": 0.2482,
-      "udeo_aktivnih_pct": 46,
-      "skinuti_p25": 7,
-      "skinuti_p75": 69,
-      "brzo_do_30d": 53,
+      "naivna_medijana_samo_skinuti": 32,
+      "starost_aktivnih_medijana": 40,
+      "udeo_jos_u_ponudi": 0.1862,
+      "udeo_aktivnih_pct": 43,
+      "skinuti_p25": 16,
+      "skinuti_p75": 70,
+      "brzo_do_30d": 50,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -2617,6 +2617,10 @@
         {
           "dan": 128,
           "preziveli": 0.2482
+        },
+        {
+          "dan": 170,
+          "preziveli": 0.1862
         }
       ]
     },
@@ -4757,14 +4761,14 @@
       ]
     },
     "Trosoban": {
-      "n_zavrseni": 311,
-      "n_aktivni": 324,
+      "n_zavrseni": 312,
+      "n_aktivni": 323,
       "dom_medijana": 103,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 30,
       "starost_aktivnih_medijana": 71,
-      "udeo_jos_u_ponudi": 0.3122,
+      "udeo_jos_u_ponudi": 0.3075,
       "udeo_aktivnih_pct": 51,
       "skinuti_p25": 9,
       "skinuti_p75": 64,
@@ -4992,8 +4996,12 @@
           "preziveli": 0.3355
         },
         {
-          "dan": 178,
-          "preziveli": 0.3244
+          "dan": 171,
+          "preziveli": 0.3253
+        },
+        {
+          "dan": 180,
+          "preziveli": 0.3075
         }
       ]
     },
@@ -5269,25 +5277,25 @@
     {
       "kvartil": "50-75%",
       "n": 214,
-      "cena_medijana": 455600,
-      "dom_medijana": 33
+      "cena_medijana": 453300,
+      "dom_medijana": 32
     },
     {
       "kvartil": "najskuplji 25%",
-      "n": 214,
-      "cena_medijana": 778540,
+      "n": 215,
+      "cena_medijana": 777080,
       "dom_medijana": 38
     }
   ],
   "cene": {
-    "oglasa_sa_promenom": 445,
-    "ukupno_snizenja": 1912,
+    "oglasa_sa_promenom": 446,
+    "ukupno_snizenja": 1922,
     "prosecno_snizenje_pct": 4.4
   },
   "izvori": {
     "halo": 1396,
-    "4zida": 747,
-    "nadjidom": 142
+    "4zida": 749,
+    "nadjidom": 143
   },
   "napomena": "dom_medijana je Kaplan-Meier procena i JEDINI broj koji se citira kao trajanje oglasa. Aktivni oglasi ulaze u racun kao cenzurisana opazanja (trajali su BAR toliko), umesto da se izbace. naivna_medijana_samo_skinuti je kontrolni broj koji gleda samo zatvorene oglase i sistematski je POTCENJEN — na NB prodaji je davao 13 dana naspram stvarnih 29. Ne citirati ga. starost_aktivnih_medijana je koliko vec stoje oglasi koji su jos u ponudi; to je donja granica, ne trajanje. Medijana se prikazuje tek od 5 oglasa u grupi."
 }
