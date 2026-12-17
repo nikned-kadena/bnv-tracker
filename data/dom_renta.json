@@ -4,7 +4,7 @@
   "pocetak_pracenja": "2026-06-09",
   "ukupno": {
     "n_zavrseni": 1421,
-    "n_aktivni": 555,
+    "n_aktivni": 558,
     "dom_medijana": 27,
     "metod": "kaplan-meier",
     "pouzdano": true,
@@ -299,14 +299,14 @@
     },
     "BW (neidentifikovano)": {
       "n_zavrseni": 316,
-      "n_aktivni": 132,
+      "n_aktivni": 134,
       "dom_medijana": 29,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 16,
-      "starost_aktivnih_medijana": 38,
+      "starost_aktivnih_medijana": 36,
       "udeo_jos_u_ponudi": 0.0991,
-      "udeo_aktivnih_pct": 29,
+      "udeo_aktivnih_pct": 30,
       "skinuti_p25": 7,
       "skinuti_p75": 35,
       "brzo_do_30d": 69,
@@ -915,14 +915,14 @@
     },
     "BW Eterna": {
       "n_zavrseni": 38,
-      "n_aktivni": 13,
+      "n_aktivni": 14,
       "dom_medijana": 18,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 16,
       "starost_aktivnih_medijana": 78,
       "udeo_jos_u_ponudi": 0.0897,
-      "udeo_aktivnih_pct": 25,
+      "udeo_aktivnih_pct": 27,
       "skinuti_p25": 7,
       "skinuti_p75": 31,
       "brzo_do_30d": 74,
@@ -4788,7 +4788,7 @@
     },
     "Trosoban": {
       "n_zavrseni": 533,
-      "n_aktivni": 210,
+      "n_aktivni": 212,
       "dom_medijana": 28,
       "metod": "kaplan-meier",
       "pouzdano": true,
@@ -5013,14 +5013,14 @@
     },
     "nepoznato": {
       "n_zavrseni": 8,
-      "n_aktivni": 11,
+      "n_aktivni": 12,
       "dom_medijana": 29,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 22,
       "starost_aktivnih_medijana": 1,
       "udeo_jos_u_ponudi": 0.0,
-      "udeo_aktivnih_pct": 58,
+      "udeo_aktivnih_pct": 60,
       "skinuti_p25": 16,
       "skinuti_p75": 30,
       "brzo_do_30d": 88,
@@ -5405,13 +5405,13 @@
   ],
   "cene": {
     "oglasa_sa_promenom": 327,
-    "ukupno_snizenja": 1175,
+    "ukupno_snizenja": 1177,
     "prosecno_snizenje_pct": 8.7
   },
   "izvori": {
     "halo": 1550,
-    "4zida": 758,
-    "nadjidom": 182
+    "4zida": 761,
+    "nadjidom": 183
   },
   "napomena": "dom_medijana je Kaplan-Meier procena i JEDINI broj koji se citira kao trajanje oglasa. Aktivni oglasi ulaze u racun kao cenzurisana opazanja (trajali su BAR toliko), umesto da se izbace. naivna_medijana_samo_skinuti je kontrolni broj koji gleda samo zatvorene oglase i sistematski je POTCENJEN — na NB prodaji je davao 13 dana naspram stvarnih 29. Ne citirati ga. starost_aktivnih_medijana je koliko vec stoje oglasi koji su jos u ponudi; to je donja granica, ne trajanje. Medijana se prikazuje tek od 5 oglasa u grupi."
 }
