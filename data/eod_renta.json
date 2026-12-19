@@ -1,12 +1,92 @@
 {
   "mode": "renta",
-  "scraped_at": "2026-12-18T10:45:36.605156+00:00",
-  "date": "2026-12-18",
+  "scraped_at": "2026-12-19T07:05:13.598857+00:00",
+  "date": "2026-12-19",
   "total_raw": 280,
   "total_unique": 156,
   "total_dups": 124,
   "avg_m2": 28,
   "listings": [
+    {
+      "id": "5425648158605",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/cetvorosoban-stan-148-m-beograd-na-vodi-savsk/5425648158605?kid=4",
+      "naslov": "Četvorosoban stan, 148 m², Beograd na vodi, Savski",
+      "zgrada": "BW Perla",
+      "agencija": null,
+      "struktura": "4.0",
+      "str_label": "Četvorosoban",
+      "m2": 148.0,
+      "cena": 3000,
+      "cena_m2": 20,
+      "sprat": "VII",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:03:48.842664+00:00",
+      "dedup_key": "d86dd8f76c"
+    },
+    {
+      "id": "5425648123832",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-lux-3-0-stan-75-m2/5425648123832?kid=4",
+      "naslov": "Bw Quartet, Lux 3.0 stan, 75 m2",
+      "zgrada": "BW Quartet 1",
+      "agencija": null,
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 75.0,
+      "cena": 1700,
+      "cena_m2": 23,
+      "sprat": "I/7",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:03:48.843521+00:00",
+      "dedup_key": "d64964c523"
+    },
+    {
+      "id": "5425648156638",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-beograd-na-vodi-dvosoban-namesten-garaza-i/5425648156638?kid=4",
+      "naslov": "BW-Beograd na vodi-Dvosoban-Namešten-Garaža ID#339",
+      "zgrada": "BW (neidentifikovano)",
+      "agencija": "m-real-estate",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 58.0,
+      "cena": 1300,
+      "cena_m2": 22,
+      "sprat": "XI/17",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:03:48.845963+00:00",
+      "dedup_key": "96364cfde9"
+    },
+    {
+      "id": "5425648156584",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera-26-petosoban-lux-trostran-panorama/5425648156584?kid=4",
+      "naslov": "BW Libera 26 | Petosoban Lux | Trostran | Panorama",
+      "zgrada": "BW Libera",
+      "agencija": "Kredium",
+      "struktura": "5.0",
+      "str_label": "Petosoban+",
+      "m2": 163.0,
+      "cena": 4900,
+      "cena_m2": 30,
+      "sprat": "XV",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:03:48.846760+00:00",
+      "dedup_key": "476b9b9cbd"
+    },
+    {
+      "id": "5425648151993",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi-nov-2-0-sa-pogledom/5425648151993?kid=4",
+      "naslov": "Beograd na vodi, nov 2.0, sa pogledom",
+      "zgrada": "BW Nova",
+      "agencija": "etagi3",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 56.0,
+      "cena": 1400,
+      "cena_m2": 25,
+      "sprat": "VI/14",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:03:48.848931+00:00",
+      "dedup_key": "106461d1c2"
+    },
     {
       "id": "5425648006469",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-perla-premium-sa-garaznim-mestom-id5094/5425648006469?kid=4",
@@ -20,24 +100,8 @@
       "cena_m2": 31,
       "sprat": "XVI/24",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.784883+00:00",
+      "scraped_at": "2026-12-19T07:03:48.849705+00:00",
       "dedup_key": "176f2b41ee"
-    },
-    {
-      "id": "5425648153990",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70109/5425648153990?kid=4",
-      "naslov": "Centar - Beograd na vodi BW #70109",
-      "zgrada": "BW (neidentifikovano)",
-      "agencija": "beostan",
-      "struktura": "2.0",
-      "str_label": "Dvosoban",
-      "m2": 56.0,
-      "cena": 1400,
-      "cena_m2": 25,
-      "sprat": "IV/24",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.786022+00:00",
-      "dedup_key": "96364cfde9"
     },
     {
       "id": "5425648075801",
@@ -52,7 +116,7 @@
       "cena_m2": 18,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.786474+00:00",
+      "scraped_at": "2026-12-19T07:03:48.852331+00:00",
       "dedup_key": "4c223cf1d3"
     },
     {
@@ -68,7 +132,7 @@
       "cena_m2": 25,
       "sprat": "III",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.788943+00:00",
+      "scraped_at": "2026-12-19T07:03:48.856676+00:00",
       "dedup_key": "6e5796f2b9"
     },
     {
@@ -84,7 +148,7 @@
       "cena_m2": 31,
       "sprat": "VI/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.790024+00:00",
+      "scraped_at": "2026-12-19T07:03:48.858545+00:00",
       "dedup_key": "ac0aade14f"
     },
     {
@@ -100,7 +164,7 @@
       "cena_m2": 20,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.791274+00:00",
+      "scraped_at": "2026-12-19T07:03:48.860742+00:00",
       "dedup_key": "47cd81ae63"
     },
     {
@@ -116,7 +180,7 @@
       "cena_m2": 22,
       "sprat": "II/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.792669+00:00",
+      "scraped_at": "2026-12-19T07:03:48.863177+00:00",
       "dedup_key": "ddb4d6685a"
     },
     {
@@ -132,7 +196,7 @@
       "cena_m2": 25,
       "sprat": "VI/15",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.793721+00:00",
+      "scraped_at": "2026-12-19T07:03:48.865038+00:00",
       "dedup_key": "c738716f1a"
     },
     {
@@ -148,7 +212,7 @@
       "cena_m2": 22,
       "sprat": "III/16",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.795484+00:00",
+      "scraped_at": "2026-12-19T07:03:48.868165+00:00",
       "dedup_key": "069e0f98d0"
     },
     {
@@ -164,7 +228,7 @@
       "cena_m2": 23,
       "sprat": "IV",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.796010+00:00",
+      "scraped_at": "2026-12-19T07:03:48.869096+00:00",
       "dedup_key": "ddc794ad84"
     },
     {
@@ -180,7 +244,7 @@
       "cena_m2": 23,
       "sprat": "II/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.796379+00:00",
+      "scraped_at": "2026-12-19T07:03:48.869814+00:00",
       "dedup_key": "e7bb2513a8"
     },
     {
@@ -196,7 +260,7 @@
       "cena_m2": 27,
       "sprat": "XI/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.797920+00:00",
+      "scraped_at": "2026-12-19T07:03:48.872543+00:00",
       "dedup_key": "0d29f37863"
     },
     {
@@ -212,7 +276,7 @@
       "cena_m2": 25,
       "sprat": "/18",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.798378+00:00",
+      "scraped_at": "2026-12-19T07:03:53.890383+00:00",
       "dedup_key": "0b96b2a08a"
     },
     {
@@ -228,7 +292,7 @@
       "cena_m2": 23,
       "sprat": "V",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.799404+00:00",
+      "scraped_at": "2026-12-19T07:03:53.892107+00:00",
       "dedup_key": "fecb8a7206"
     },
     {
@@ -244,7 +308,7 @@
       "cena_m2": 28,
       "sprat": "VII/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:26.799952+00:00",
+      "scraped_at": "2026-12-19T07:03:53.893107+00:00",
       "dedup_key": "178241f831"
     },
     {
@@ -260,7 +324,7 @@
       "cena_m2": 13,
       "sprat": "/7",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.442483+00:00",
+      "scraped_at": "2026-12-19T07:03:53.896809+00:00",
       "dedup_key": "c4259a4e11"
     },
     {
@@ -276,7 +340,7 @@
       "cena_m2": 20,
       "sprat": "XI/23",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.442929+00:00",
+      "scraped_at": "2026-12-19T07:03:53.897588+00:00",
       "dedup_key": "c87b044f8a"
     },
     {
@@ -292,7 +356,7 @@
       "cena_m2": 22,
       "sprat": "I/18",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.443366+00:00",
+      "scraped_at": "2026-12-19T07:03:53.898398+00:00",
       "dedup_key": "f1f69f2ffd"
     },
     {
@@ -308,7 +372,7 @@
       "cena_m2": 30,
       "sprat": "XXVII",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.443847+00:00",
+      "scraped_at": "2026-12-19T07:03:53.899286+00:00",
       "dedup_key": "66a21309a7"
     },
     {
@@ -324,7 +388,7 @@
       "cena_m2": 21,
       "sprat": "II/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.444882+00:00",
+      "scraped_at": "2026-12-19T07:03:53.901126+00:00",
       "dedup_key": "bb3790068f"
     },
     {
@@ -340,7 +404,7 @@
       "cena_m2": 29,
       "sprat": "VI/19",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.445316+00:00",
+      "scraped_at": "2026-12-19T07:03:53.901929+00:00",
       "dedup_key": "fb31bd008e"
     },
     {
@@ -356,7 +420,7 @@
       "cena_m2": 25,
       "sprat": "VII",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.445772+00:00",
+      "scraped_at": "2026-12-19T07:03:53.902714+00:00",
       "dedup_key": "e78baf7aa6"
     },
     {
@@ -372,7 +436,7 @@
       "cena_m2": 24,
       "sprat": "IV",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.446164+00:00",
+      "scraped_at": "2026-12-19T07:03:53.903482+00:00",
       "dedup_key": "047c63444e"
     },
     {
@@ -388,7 +452,7 @@
       "cena_m2": 31,
       "sprat": "III/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.446581+00:00",
+      "scraped_at": "2026-12-19T07:03:53.904276+00:00",
       "dedup_key": "b087d8a238"
     },
     {
@@ -404,24 +468,8 @@
       "cena_m2": 28,
       "sprat": "III/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.447013+00:00",
+      "scraped_at": "2026-12-19T07:03:53.905095+00:00",
       "dedup_key": "173bf2716f"
-    },
-    {
-      "id": "5425648139914",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-lux-4-0-stan--visoka-spratnost/5425648139914?kid=4",
-      "naslov": "BW lux 4.0 stan -visoka spratnost",
-      "zgrada": "BW (neidentifikovano)",
-      "agencija": "MaxisGroup1",
-      "struktura": "4.0",
-      "str_label": "Četvorosoban",
-      "m2": 124.0,
-      "cena": 2499,
-      "cena_m2": 20,
-      "sprat": null,
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.447525+00:00",
-      "dedup_key": "32306060a5"
     },
     {
       "id": "5425648137405",
@@ -436,7 +484,7 @@
       "cena_m2": 30,
       "sprat": "XI/20",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.447958+00:00",
+      "scraped_at": "2026-12-19T07:03:53.905909+00:00",
       "dedup_key": "4cd4b8b7ea"
     },
     {
@@ -452,7 +500,7 @@
       "cena_m2": 34,
       "sprat": "XVII/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.450164+00:00",
+      "scraped_at": "2026-12-19T07:03:53.910109+00:00",
       "dedup_key": "e8f06e6a17"
     },
     {
@@ -468,7 +516,7 @@
       "cena_m2": 33,
       "sprat": "VIII/23",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.450574+00:00",
+      "scraped_at": "2026-12-19T07:03:58.699623+00:00",
       "dedup_key": "8a95100c33"
     },
     {
@@ -484,7 +532,7 @@
       "cena_m2": 21,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.451692+00:00",
+      "scraped_at": "2026-12-19T07:03:58.701524+00:00",
       "dedup_key": "20782a5409"
     },
     {
@@ -500,7 +548,7 @@
       "cena_m2": 29,
       "sprat": "III/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.452081+00:00",
+      "scraped_at": "2026-12-19T07:03:58.702263+00:00",
       "dedup_key": "8e89187e5c"
     },
     {
@@ -516,7 +564,7 @@
       "cena_m2": 23,
       "sprat": "III/16",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:31.452539+00:00",
+      "scraped_at": "2026-12-19T07:03:58.703075+00:00",
       "dedup_key": "c4cf9200aa"
     },
     {
@@ -532,7 +580,7 @@
       "cena_m2": 24,
       "sprat": "V/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.427537+00:00",
+      "scraped_at": "2026-12-19T07:03:58.703831+00:00",
       "dedup_key": "ed5004e1af"
     },
     {
@@ -548,7 +596,7 @@
       "cena_m2": 17,
       "sprat": "V/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.429467+00:00",
+      "scraped_at": "2026-12-19T07:03:58.707495+00:00",
       "dedup_key": "6bb9350df9"
     },
     {
@@ -564,7 +612,7 @@
       "cena_m2": 21,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.429833+00:00",
+      "scraped_at": "2026-12-19T07:03:58.708200+00:00",
       "dedup_key": "b86d27bd30"
     },
     {
@@ -580,7 +628,7 @@
       "cena_m2": 20,
       "sprat": "VII/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.431254+00:00",
+      "scraped_at": "2026-12-19T07:03:58.710816+00:00",
       "dedup_key": "67fe776543"
     },
     {
@@ -596,7 +644,7 @@
       "cena_m2": 24,
       "sprat": "XXII/23",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.431660+00:00",
+      "scraped_at": "2026-12-19T07:03:58.711592+00:00",
       "dedup_key": "46341e45ff"
     },
     {
@@ -612,7 +660,7 @@
       "cena_m2": 25,
       "sprat": "VIII/24",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.432640+00:00",
+      "scraped_at": "2026-12-19T07:03:58.713364+00:00",
       "dedup_key": "7ee89eb6d8"
     },
     {
@@ -628,7 +676,7 @@
       "cena_m2": 36,
       "sprat": "II/16",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.434955+00:00",
+      "scraped_at": "2026-12-19T07:03:58.717500+00:00",
       "dedup_key": "aded259f01"
     },
     {
@@ -644,7 +692,7 @@
       "cena_m2": 33,
       "sprat": "XIV/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.435322+00:00",
+      "scraped_at": "2026-12-19T07:03:58.718231+00:00",
       "dedup_key": "a7a8fe4481"
     },
     {
@@ -660,7 +708,7 @@
       "cena_m2": 27,
       "sprat": "I/21",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.435837+00:00",
+      "scraped_at": "2026-12-19T07:03:58.719117+00:00",
       "dedup_key": "7eb25e04b7"
     },
     {
@@ -676,7 +724,7 @@
       "cena_m2": 39,
       "sprat": "XXIX",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.436607+00:00",
+      "scraped_at": "2026-12-19T07:03:58.720579+00:00",
       "dedup_key": "ea27c10e8c"
     },
     {
@@ -692,7 +740,7 @@
       "cena_m2": 30,
       "sprat": "XIV/19",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.437097+00:00",
+      "scraped_at": "2026-12-19T07:03:58.721536+00:00",
       "dedup_key": "b5e1c72193"
     },
     {
@@ -708,56 +756,8 @@
       "cena_m2": null,
       "sprat": "XIV/15",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.439010+00:00",
+      "scraped_at": "2026-12-19T07:04:03.653095+00:00",
       "dedup_key": "734abe8f93"
-    },
-    {
-      "id": "5425648123832",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-lux-3-0-stan-75-m2/5425648123832?kid=4",
-      "naslov": "Bw Quartet, Lux 3.0 stan, 75 m2",
-      "zgrada": "BW Quartet 1",
-      "agencija": null,
-      "struktura": "3.0",
-      "str_label": "Trosoban",
-      "m2": 75.0,
-      "cena": 1700,
-      "cena_m2": 23,
-      "sprat": "I/7",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.439884+00:00",
-      "dedup_key": "d64964c523"
-    },
-    {
-      "id": "5425645565508",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces-2-bedroom-useljiv/5425645565508?kid=4",
-      "naslov": "BW Terraces | 2 Bedroom | Useljiv",
-      "zgrada": "BW Terraces",
-      "agencija": "SBAASOLUTIONS",
-      "struktura": "3.0",
-      "str_label": "Trosoban",
-      "m2": 102.0,
-      "cena": 2900,
-      "cena_m2": 28,
-      "sprat": "II/17",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:35.440255+00:00",
-      "dedup_key": "996dba73e4"
-    },
-    {
-      "id": "5425648066639",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kings-park---77m2-2-bedrooms-pogled-na-par/5425648066639?kid=4",
-      "naslov": "BW Kings Park - 77m2-2 bedrooms-pogled na park ID#",
-      "zgrada": "BW King's Park",
-      "agencija": "BrickPro",
-      "struktura": "3.0",
-      "str_label": "Trosoban",
-      "m2": 77.0,
-      "cena": 2000,
-      "cena_m2": 26,
-      "sprat": "II/12",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.486529+00:00",
-      "dedup_key": "c3d1e1942a"
     },
     {
       "id": "5425647858501",
@@ -772,7 +772,7 @@
       "cena_m2": 24,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.486963+00:00",
+      "scraped_at": "2026-12-19T07:04:03.654740+00:00",
       "dedup_key": "fc98080c31"
     },
     {
@@ -788,7 +788,7 @@
       "cena_m2": 22,
       "sprat": "IX/18",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.487436+00:00",
+      "scraped_at": "2026-12-19T07:04:03.655601+00:00",
       "dedup_key": "3106e85b04"
     },
     {
@@ -804,7 +804,7 @@
       "cena_m2": 42,
       "sprat": "XX/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.487818+00:00",
+      "scraped_at": "2026-12-19T07:04:03.656361+00:00",
       "dedup_key": "70be3545fc"
     },
     {
@@ -820,7 +820,7 @@
       "cena_m2": 24,
       "sprat": "III/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.488215+00:00",
+      "scraped_at": "2026-12-19T07:04:03.657135+00:00",
       "dedup_key": "a0d280a73f"
     },
     {
@@ -836,7 +836,7 @@
       "cena_m2": 63,
       "sprat": "XXIII",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.488589+00:00",
+      "scraped_at": "2026-12-19T07:04:03.657890+00:00",
       "dedup_key": "d804e857e9"
     },
     {
@@ -852,7 +852,7 @@
       "cena_m2": 22,
       "sprat": "XV",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.489011+00:00",
+      "scraped_at": "2026-12-19T07:04:03.658700+00:00",
       "dedup_key": "1e4deaadad"
     },
     {
@@ -868,7 +868,7 @@
       "cena_m2": 47,
       "sprat": "I/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.489401+00:00",
+      "scraped_at": "2026-12-19T07:04:03.659490+00:00",
       "dedup_key": "ce7e12a873"
     },
     {
@@ -884,24 +884,8 @@
       "cena_m2": 32,
       "sprat": "III/20",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.489748+00:00",
+      "scraped_at": "2026-12-19T07:04:03.660255+00:00",
       "dedup_key": "ef6d20a0a7"
-    },
-    {
-      "id": "5425644836938",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/penthouse-sa-pogledom-na-reku/5425644836938?kid=4",
-      "naslov": "Penthouse sa pogledom na reku",
-      "zgrada": "BW (neidentifikovano)",
-      "agencija": null,
-      "struktura": "4.0",
-      "str_label": "Četvorosoban",
-      "m2": 154.0,
-      "cena": 4000,
-      "cena_m2": 26,
-      "sprat": "XVII/17",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.490872+00:00",
-      "dedup_key": "0bb5ad942a"
     },
     {
       "id": "5425645500592",
@@ -916,7 +900,7 @@
       "cena_m2": 18,
       "sprat": "I",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.491871+00:00",
+      "scraped_at": "2026-12-19T07:04:03.662010+00:00",
       "dedup_key": "51647e8b40"
     },
     {
@@ -932,7 +916,7 @@
       "cena_m2": 22,
       "sprat": "X",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.492374+00:00",
+      "scraped_at": "2026-12-19T07:04:03.662925+00:00",
       "dedup_key": "84514295d0"
     },
     {
@@ -948,7 +932,7 @@
       "cena_m2": 24,
       "sprat": "VI",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.493430+00:00",
+      "scraped_at": "2026-12-19T07:04:03.664810+00:00",
       "dedup_key": "f83efd5633"
     },
     {
@@ -964,7 +948,7 @@
       "cena_m2": 20,
       "sprat": "III/9",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.493799+00:00",
+      "scraped_at": "2026-12-19T07:04:03.665551+00:00",
       "dedup_key": "0970f7c324"
     },
     {
@@ -980,7 +964,7 @@
       "cena_m2": 39,
       "sprat": "XVI/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.494287+00:00",
+      "scraped_at": "2026-12-19T07:04:03.666464+00:00",
       "dedup_key": "0e522c68ef"
     },
     {
@@ -996,7 +980,7 @@
       "cena_m2": 28,
       "sprat": "VII/19",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.494775+00:00",
+      "scraped_at": "2026-12-19T07:04:03.667357+00:00",
       "dedup_key": "22dd64a0b2"
     },
     {
@@ -1012,7 +996,7 @@
       "cena_m2": 25,
       "sprat": "VI/15",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.495297+00:00",
+      "scraped_at": "2026-12-19T07:04:03.668333+00:00",
       "dedup_key": "ad3c796408"
     },
     {
@@ -1028,7 +1012,7 @@
       "cena_m2": 20,
       "sprat": "VI/24",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:39.496048+00:00",
+      "scraped_at": "2026-12-19T07:04:03.669631+00:00",
       "dedup_key": "178739ce54"
     },
     {
@@ -1044,7 +1028,7 @@
       "cena_m2": null,
       "sprat": "IV",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.317992+00:00",
+      "scraped_at": "2026-12-19T07:04:08.775196+00:00",
       "dedup_key": "7b3b9cb7fe"
     },
     {
@@ -1060,7 +1044,7 @@
       "cena_m2": 22,
       "sprat": "II",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.318384+00:00",
+      "scraped_at": "2026-12-19T07:04:08.776012+00:00",
       "dedup_key": "71e021637d"
     },
     {
@@ -1076,8 +1060,136 @@
       "cena_m2": 22,
       "sprat": "III/24",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.319686+00:00",
+      "scraped_at": "2026-12-19T07:04:08.778428+00:00",
       "dedup_key": "efc197fbee"
+    },
+    {
+      "id": "5425648156618",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sole-45-beograd-na-vodi-terasa-garaza/5425648156618?kid=1",
+      "naslov": "BW Sole 45 | Beograd na vodi | Terasa | Garaža",
+      "zgrada": "BW Sole",
+      "agencija": "Kredium",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 81.0,
+      "cena": 2400,
+      "cena_m2": 30,
+      "sprat": "III",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.779298+00:00",
+      "dedup_key": "2a17ef40ec"
+    },
+    {
+      "id": "5425648156610",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savremeno-dizajnirani-trosoban-stan-u-bw-quar/5425648156610?kid=1",
+      "naslov": "Savremeno dizajnirani trosoban stan u BW Quartet 4",
+      "zgrada": "BW Quartet 4",
+      "agencija": "AtriumPropertyServices",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 86.52,
+      "cena": 2500,
+      "cena_m2": 29,
+      "sprat": "III",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.780043+00:00",
+      "dedup_key": "999203d29a"
+    },
+    {
+      "id": "5425642026511",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces---luxury-living-with-a-riverfront/5425642026511?kid=1",
+      "naslov": "BW Terraces - Luxury Living with a Riverfront View",
+      "zgrada": "BW Terraces",
+      "agencija": "BebaRealEstate",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 110.0,
+      "cena": 3000,
+      "cena_m2": 27,
+      "sprat": null,
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.782453+00:00",
+      "dedup_key": "42e5ff8f93"
+    },
+    {
+      "id": "5425648156600",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-odmah-useljiv-kompletno-namesten/5425648156600?kid=1",
+      "naslov": "BW Parkview, odmah useljiv, kompletno namešten ID#",
+      "zgrada": "BW Parkview",
+      "agencija": "PropertyBroker",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 55.0,
+      "cena": 1200,
+      "cena_m2": 22,
+      "sprat": "XIX/23",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.783219+00:00",
+      "dedup_key": "b6cc0b0814"
+    },
+    {
+      "id": "5425647846686",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-residences---cetvorosoban-stan-sa-pogledom/5425647846686?kid=1",
+      "naslov": "BW Residences - četvorosoban stan sa pogledom na r",
+      "zgrada": "BW Residences",
+      "agencija": "AtriumPropertyServices",
+      "struktura": "4.0",
+      "str_label": "Četvorosoban",
+      "m2": 140.0,
+      "cena": 3600,
+      "cena_m2": 26,
+      "sprat": "XVIII/19",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.783958+00:00",
+      "dedup_key": "7e60981a2a"
+    },
+    {
+      "id": "5425648154048",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sensa-polunamesten-brzo-useljiv-id1333/5425648154048?kid=1",
+      "naslov": "BW Sensa, polunamesten, brzo useljiv ID#1333",
+      "zgrada": "BW Sensa",
+      "agencija": null,
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 59.02,
+      "cena": 1100,
+      "cena_m2": 19,
+      "sprat": "IV",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.784754+00:00",
+      "dedup_key": "32d10629df"
+    },
+    {
+      "id": "5425648154031",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera-25-pogled-na-park-lux-trosoban/5425648154031?kid=1",
+      "naslov": "BW Libera 25 | Pogled na park | Lux Trosoban",
+      "zgrada": "BW Libera",
+      "agencija": "Kredium",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 81.0,
+      "cena": 2400,
+      "cena_m2": 30,
+      "sprat": "VI",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.785529+00:00",
+      "dedup_key": "50b4b243cb"
+    },
+    {
+      "id": "5425647847838",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-4-0--bazen-teretana-2-garazna-mesta-id-86/5425647847838?kid=1",
+      "naslov": "Lux 4.0- bazen, teretana, 2 garažna mesta, ID 8697",
+      "zgrada": "BW (neidentifikovano)",
+      "agencija": "symbol-properties-doo-beograd",
+      "struktura": "4.0",
+      "str_label": "Četvorosoban",
+      "m2": 124.0,
+      "cena": 3600,
+      "cena_m2": 29,
+      "sprat": "XIV",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:08.787864+00:00",
+      "dedup_key": "32306060a5"
     },
     {
       "id": "5425647136268",
@@ -1092,24 +1204,8 @@
       "cena_m2": 33,
       "sprat": "XXX",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.321886+00:00",
+      "scraped_at": "2026-12-19T07:04:08.789522+00:00",
       "dedup_key": "4b182ee089"
-    },
-    {
-      "id": "5425648000969",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sole-umetnost-i-elegancija/5425648000969?kid=1",
-      "naslov": "BW Sole-Umetnost i elegancija",
-      "zgrada": "BW Sole",
-      "agencija": "AtriumPropertyServices",
-      "struktura": "3.0",
-      "str_label": "Trosoban",
-      "m2": 80.24,
-      "cena": 2000,
-      "cena_m2": 25,
-      "sprat": "VIII/16",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.322287+00:00",
-      "dedup_key": "2a17ef40ec"
     },
     {
       "id": "5425648153956",
@@ -1124,7 +1220,7 @@
       "cena_m2": 17,
       "sprat": "I",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.322659+00:00",
+      "scraped_at": "2026-12-19T07:04:08.791063+00:00",
       "dedup_key": "c60ea9d6a0"
     },
     {
@@ -1140,7 +1236,7 @@
       "cena_m2": 23,
       "sprat": "VIII",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.323032+00:00",
+      "scraped_at": "2026-12-19T07:04:08.791839+00:00",
       "dedup_key": "dcc0385592"
     },
     {
@@ -1156,7 +1252,7 @@
       "cena_m2": 24,
       "sprat": "VI",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.323410+00:00",
+      "scraped_at": "2026-12-19T07:04:08.792599+00:00",
       "dedup_key": "b7bb5e64d2"
     },
     {
@@ -1172,7 +1268,7 @@
       "cena_m2": 28,
       "sprat": "XVI",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.323768+00:00",
+      "scraped_at": "2026-12-19T07:04:08.793339+00:00",
       "dedup_key": "24d9c8ae02"
     },
     {
@@ -1184,11 +1280,11 @@
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 93.0,
-      "cena": 1400,
-      "cena_m2": 15,
+      "cena": 1600,
+      "cena_m2": 17,
       "sprat": "III/5",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.324121+00:00",
+      "scraped_at": "2026-12-19T07:04:08.794101+00:00",
       "dedup_key": "39f0497fb5"
     },
     {
@@ -1204,7 +1300,7 @@
       "cena_m2": 30,
       "sprat": "V/19",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.324464+00:00",
+      "scraped_at": "2026-12-19T07:04:13.510650+00:00",
       "dedup_key": "6ff1b515c5"
     },
     {
@@ -1220,7 +1316,7 @@
       "cena_m2": 61,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.324880+00:00",
+      "scraped_at": "2026-12-19T07:04:13.511495+00:00",
       "dedup_key": "92181001ff"
     },
     {
@@ -1236,7 +1332,7 @@
       "cena_m2": 28,
       "sprat": "VIII/18",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.325275+00:00",
+      "scraped_at": "2026-12-19T07:04:13.512314+00:00",
       "dedup_key": "429a16ba16"
     },
     {
@@ -1252,24 +1348,8 @@
       "cena_m2": 19,
       "sprat": "XIII/20",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:44.325684+00:00",
+      "scraped_at": "2026-12-19T07:04:13.513139+00:00",
       "dedup_key": "35eaf94413"
-    },
-    {
-      "id": "5425648147490",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/balkanska-namesten/5425648147490?kid=1",
-      "naslov": "Balkanska, namešten",
-      "zgrada": "BW (neidentifikovano)",
-      "agencija": null,
-      "struktura": "3.0",
-      "str_label": "Trosoban",
-      "m2": 68.0,
-      "cena": 1000,
-      "cena_m2": 15,
-      "sprat": "V/6",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.329049+00:00",
-      "dedup_key": "bb794c61dc"
     },
     {
       "id": "5425647169656",
@@ -1284,7 +1364,7 @@
       "cena_m2": 43,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.332740+00:00",
+      "scraped_at": "2026-12-19T07:04:13.525390+00:00",
       "dedup_key": "e74452ec19"
     },
     {
@@ -1300,24 +1380,8 @@
       "cena_m2": 20,
       "sprat": "XIV",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.333091+00:00",
+      "scraped_at": "2026-12-19T07:04:13.526129+00:00",
       "dedup_key": "343e27b419"
-    },
-    {
-      "id": "5425644081440",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-4-0---garaza---pogled-na-reku---bw-reside/5425644081440?kid=1",
-      "naslov": "Lux 4.0 - garaza - pogled na reku - BW Residences",
-      "zgrada": "BW Residences",
-      "agencija": "BebaRealEstate",
-      "struktura": "4.0",
-      "str_label": "Četvorosoban",
-      "m2": 142.0,
-      "cena": 3500,
-      "cena_m2": 25,
-      "sprat": null,
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.333423+00:00",
-      "dedup_key": "7e60981a2a"
     },
     {
       "id": "5425647364969",
@@ -1332,7 +1396,7 @@
       "cena_m2": 48,
       "sprat": "XVII/20",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.334844+00:00",
+      "scraped_at": "2026-12-19T07:04:13.529540+00:00",
       "dedup_key": "4d929d9370"
     },
     {
@@ -1348,7 +1412,7 @@
       "cena_m2": 35,
       "sprat": "II/24",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.335228+00:00",
+      "scraped_at": "2026-12-19T07:04:13.530316+00:00",
       "dedup_key": "9b333fc94d"
     },
     {
@@ -1364,7 +1428,7 @@
       "cena_m2": 23,
       "sprat": "XXIII",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.336028+00:00",
+      "scraped_at": "2026-12-19T07:04:18.539984+00:00",
       "dedup_key": "5239f7db29"
     },
     {
@@ -1380,7 +1444,7 @@
       "cena_m2": 62,
       "sprat": "XXVI",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.336502+00:00",
+      "scraped_at": "2026-12-19T07:04:18.540915+00:00",
       "dedup_key": "ee7cecf216"
     },
     {
@@ -1396,7 +1460,7 @@
       "cena_m2": 31,
       "sprat": "II/15",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.336848+00:00",
+      "scraped_at": "2026-12-19T07:04:18.541649+00:00",
       "dedup_key": "f037a81443"
     },
     {
@@ -1412,7 +1476,7 @@
       "cena_m2": 21,
       "sprat": "V/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:48.337222+00:00",
+      "scraped_at": "2026-12-19T07:04:18.542432+00:00",
       "dedup_key": "b657c701e3"
     },
     {
@@ -1428,7 +1492,7 @@
       "cena_m2": 20,
       "sprat": "IV/7",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.342891+00:00",
+      "scraped_at": "2026-12-19T07:04:18.544294+00:00",
       "dedup_key": "79259ced91"
     },
     {
@@ -1444,7 +1508,7 @@
       "cena_m2": 24,
       "sprat": "/14",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.345281+00:00",
+      "scraped_at": "2026-12-19T07:04:18.548739+00:00",
       "dedup_key": "5c861e1c2e"
     },
     {
@@ -1460,7 +1524,7 @@
       "cena_m2": 23,
       "sprat": "VI",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.345692+00:00",
+      "scraped_at": "2026-12-19T07:04:18.549536+00:00",
       "dedup_key": "b46c74d8de"
     },
     {
@@ -1476,24 +1540,8 @@
       "cena_m2": 21,
       "sprat": "XIV/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.346156+00:00",
+      "scraped_at": "2026-12-19T07:04:18.550391+00:00",
       "dedup_key": "d7fdc7e48a"
-    },
-    {
-      "id": "5425648136553",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sensa-25-beograd-na-vodi-za-poslovni-prost/5425648136553?kid=1",
-      "naslov": "BW Sensa 25 | Beograd na vodi | Za poslovni prosto",
-      "zgrada": "BW Sensa",
-      "agencija": "Kredium",
-      "struktura": "2.0",
-      "str_label": "Dvosoban",
-      "m2": 59.0,
-      "cena": 1100,
-      "cena_m2": 19,
-      "sprat": "IV/8",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.347542+00:00",
-      "dedup_key": "32d10629df"
     },
     {
       "id": "5425648134504",
@@ -1508,7 +1556,7 @@
       "cena_m2": 18,
       "sprat": "IV/15",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.348773+00:00",
+      "scraped_at": "2026-12-19T07:04:18.555599+00:00",
       "dedup_key": "11a136c3f2"
     },
     {
@@ -1524,7 +1572,7 @@
       "cena_m2": 25,
       "sprat": "VI/15",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.350123+00:00",
+      "scraped_at": "2026-12-19T07:04:18.558179+00:00",
       "dedup_key": "c0bf3fb98b"
     },
     {
@@ -1540,7 +1588,7 @@
       "cena_m2": 27,
       "sprat": "IV/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.351641+00:00",
+      "scraped_at": "2026-12-19T07:04:18.561028+00:00",
       "dedup_key": "fb612c5c32"
     },
     {
@@ -1556,7 +1604,7 @@
       "cena_m2": 20,
       "sprat": "XV",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.352060+00:00",
+      "scraped_at": "2026-12-19T07:04:23.466327+00:00",
       "dedup_key": "e4da729277"
     },
     {
@@ -1572,7 +1620,7 @@
       "cena_m2": 53,
       "sprat": "I/7",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:52.354242+00:00",
+      "scraped_at": "2026-12-19T07:04:23.470743+00:00",
       "dedup_key": "e70528771c"
     },
     {
@@ -1588,7 +1636,7 @@
       "cena_m2": 17,
       "sprat": "V/18",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.426248+00:00",
+      "scraped_at": "2026-12-19T07:04:23.472505+00:00",
       "dedup_key": "ba7664781d"
     },
     {
@@ -1604,7 +1652,7 @@
       "cena_m2": 26,
       "sprat": "VII/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.427694+00:00",
+      "scraped_at": "2026-12-19T07:04:23.475134+00:00",
       "dedup_key": "b561feec18"
     },
     {
@@ -1620,7 +1668,7 @@
       "cena_m2": 22,
       "sprat": "V/21",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.429423+00:00",
+      "scraped_at": "2026-12-19T07:04:23.478234+00:00",
       "dedup_key": "b9e54c7d19"
     },
     {
@@ -1636,7 +1684,7 @@
       "cena_m2": 24,
       "sprat": "III/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.431877+00:00",
+      "scraped_at": "2026-12-19T07:04:23.480821+00:00",
       "dedup_key": "8a6d64959f"
     },
     {
@@ -1652,7 +1700,7 @@
       "cena_m2": 30,
       "sprat": "XIII/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.432314+00:00",
+      "scraped_at": "2026-12-19T07:04:23.481656+00:00",
       "dedup_key": "de9c434f4e"
     },
     {
@@ -1668,7 +1716,7 @@
       "cena_m2": 37,
       "sprat": "XIV/16",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.433611+00:00",
+      "scraped_at": "2026-12-19T07:04:23.484237+00:00",
       "dedup_key": "f78a084da8"
     },
     {
@@ -1684,7 +1732,7 @@
       "cena_m2": 25,
       "sprat": "III",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.436759+00:00",
+      "scraped_at": "2026-12-19T07:04:28.190812+00:00",
       "dedup_key": "c718c91787"
     },
     {
@@ -1700,7 +1748,7 @@
       "cena_m2": 20,
       "sprat": "II/6",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.438063+00:00",
+      "scraped_at": "2026-12-19T07:04:28.193320+00:00",
       "dedup_key": "8b38e34cf9"
     },
     {
@@ -1716,7 +1764,7 @@
       "cena_m2": 32,
       "sprat": "VIII/24",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:44:56.438493+00:00",
+      "scraped_at": "2026-12-19T07:04:28.194191+00:00",
       "dedup_key": "23b531bfb6"
     },
     {
@@ -1732,7 +1780,7 @@
       "cena_m2": 27,
       "sprat": "VII/23",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.357008+00:00",
+      "scraped_at": "2026-12-19T07:04:28.195657+00:00",
       "dedup_key": "a9dcd070c9"
     },
     {
@@ -1748,7 +1796,7 @@
       "cena_m2": 61,
       "sprat": "XXX/30",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.357412+00:00",
+      "scraped_at": "2026-12-19T07:04:28.196403+00:00",
       "dedup_key": "44d9bbbc22"
     },
     {
@@ -1764,7 +1812,7 @@
       "cena_m2": 22,
       "sprat": "VII/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.361273+00:00",
+      "scraped_at": "2026-12-19T07:04:28.203788+00:00",
       "dedup_key": "faf5407f2a"
     },
     {
@@ -1780,7 +1828,7 @@
       "cena_m2": 27,
       "sprat": "IV/8",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.363105+00:00",
+      "scraped_at": "2026-12-19T07:04:28.207268+00:00",
       "dedup_key": "077ca07c4f"
     },
     {
@@ -1796,24 +1844,8 @@
       "cena_m2": 41,
       "sprat": "I/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.365916+00:00",
+      "scraped_at": "2026-12-19T07:04:28.212659+00:00",
       "dedup_key": "37658769cf"
-    },
-    {
-      "id": "5425648107262",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera---moderan-trosoban-stan-sa-pogledom/5425648107262?kid=1",
-      "naslov": "BW Libera - moderan trosoban stan sa pogledom na p",
-      "zgrada": "BW Libera",
-      "agencija": "AtriumPropertyServices",
-      "struktura": "3.0",
-      "str_label": "Trosoban",
-      "m2": 80.25,
-      "cena": 2500,
-      "cena_m2": 31,
-      "sprat": "VI",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.366768+00:00",
-      "dedup_key": "50b4b243cb"
     },
     {
       "id": "5425648107261",
@@ -1828,24 +1860,8 @@
       "cena_m2": 28,
       "sprat": "VII/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.367363+00:00",
+      "scraped_at": "2026-12-19T07:04:33.728289+00:00",
       "dedup_key": "beae4a8764"
-    },
-    {
-      "id": "5425648107252",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera---petosoban-stan-sa-panoramskim-pog/5425648107252?kid=1",
-      "naslov": "BW Libera - petosoban stan sa panoramskim pogledom",
-      "zgrada": "BW Libera",
-      "agencija": "AtriumPropertyServices",
-      "struktura": "5.0",
-      "str_label": "Petosoban+",
-      "m2": 163.15,
-      "cena": 5000,
-      "cena_m2": 31,
-      "sprat": "XV/16",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:00.368139+00:00",
-      "dedup_key": "476b9b9cbd"
     },
     {
       "id": "5425648107211",
@@ -1860,7 +1876,7 @@
       "cena_m2": 29,
       "sprat": "VI/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.348784+00:00",
+      "scraped_at": "2026-12-19T07:04:33.730749+00:00",
       "dedup_key": "6adecada37"
     },
     {
@@ -1876,7 +1892,7 @@
       "cena_m2": 49,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.351157+00:00",
+      "scraped_at": "2026-12-19T07:04:33.734848+00:00",
       "dedup_key": "6bb2e44705"
     },
     {
@@ -1892,7 +1908,7 @@
       "cena_m2": 22,
       "sprat": "V/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.352457+00:00",
+      "scraped_at": "2026-12-19T07:04:33.737307+00:00",
       "dedup_key": "8aa0c1a55d"
     },
     {
@@ -1908,7 +1924,7 @@
       "cena_m2": 17,
       "sprat": "IV/4",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.354652+00:00",
+      "scraped_at": "2026-12-19T07:04:33.741249+00:00",
       "dedup_key": "9cdf3c1fa3"
     },
     {
@@ -1924,7 +1940,7 @@
       "cena_m2": 17,
       "sprat": "III/4",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.355945+00:00",
+      "scraped_at": "2026-12-19T07:04:33.743527+00:00",
       "dedup_key": "6e34274f5f"
     },
     {
@@ -1940,7 +1956,7 @@
       "cena_m2": 24,
       "sprat": "IX/15",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.358066+00:00",
+      "scraped_at": "2026-12-19T07:04:33.747492+00:00",
       "dedup_key": "4a2a042202"
     },
     {
@@ -1956,7 +1972,7 @@
       "cena_m2": 25,
       "sprat": "IX",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.358423+00:00",
+      "scraped_at": "2026-12-19T07:04:38.888739+00:00",
       "dedup_key": "6b332e5679"
     },
     {
@@ -1972,7 +1988,7 @@
       "cena_m2": 36,
       "sprat": "XII/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:04.360101+00:00",
+      "scraped_at": "2026-12-19T07:04:38.891808+00:00",
       "dedup_key": "ae38f4bb62"
     },
     {
@@ -1988,7 +2004,7 @@
       "cena_m2": 24,
       "sprat": "IX",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.375575+00:00",
+      "scraped_at": "2026-12-19T07:04:38.893540+00:00",
       "dedup_key": "fd5b47f0e4"
     },
     {
@@ -2004,7 +2020,7 @@
       "cena_m2": 49,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.376046+00:00",
+      "scraped_at": "2026-12-19T07:04:38.894339+00:00",
       "dedup_key": "d3e2b32bef"
     },
     {
@@ -2020,7 +2036,7 @@
       "cena_m2": 21,
       "sprat": "XIII/17",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.376496+00:00",
+      "scraped_at": "2026-12-19T07:04:38.895111+00:00",
       "dedup_key": "246b0469f4"
     },
     {
@@ -2036,7 +2052,7 @@
       "cena_m2": 28,
       "sprat": "XVII/19",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.377519+00:00",
+      "scraped_at": "2026-12-19T07:04:38.897002+00:00",
       "dedup_key": "12c5ab1fed"
     },
     {
@@ -2052,7 +2068,7 @@
       "cena_m2": 24,
       "sprat": "V",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.379650+00:00",
+      "scraped_at": "2026-12-19T07:04:38.900926+00:00",
       "dedup_key": "cb025ef484"
     },
     {
@@ -2068,7 +2084,7 @@
       "cena_m2": 42,
       "sprat": "XIX/23",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.380617+00:00",
+      "scraped_at": "2026-12-19T07:04:38.902768+00:00",
       "dedup_key": "33174e2286"
     },
     {
@@ -2084,7 +2100,7 @@
       "cena_m2": 24,
       "sprat": "III/5",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.380987+00:00",
+      "scraped_at": "2026-12-19T07:04:38.903537+00:00",
       "dedup_key": "1af48c518f"
     },
     {
@@ -2100,7 +2116,7 @@
       "cena_m2": 23,
       "sprat": "VII",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.382588+00:00",
+      "scraped_at": "2026-12-19T07:04:38.906484+00:00",
       "dedup_key": "0dcd2d78d6"
     },
     {
@@ -2116,7 +2132,7 @@
       "cena_m2": 18,
       "sprat": "IV/16",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:08.385047+00:00",
+      "scraped_at": "2026-12-19T07:04:43.670284+00:00",
       "dedup_key": "f5e1fbecc4"
     },
     {
@@ -2132,7 +2148,7 @@
       "cena_m2": 25,
       "sprat": "VIII",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:12.482710+00:00",
+      "scraped_at": "2026-12-19T07:04:43.674572+00:00",
       "dedup_key": "116bf8958e"
     },
     {
@@ -2148,7 +2164,7 @@
       "cena_m2": 20,
       "sprat": "III/18",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:12.485525+00:00",
+      "scraped_at": "2026-12-19T07:04:43.679554+00:00",
       "dedup_key": "ad1ad49fc2"
     },
     {
@@ -2164,8 +2180,24 @@
       "cena_m2": 46,
       "sprat": "I/9",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:12.487736+00:00",
+      "scraped_at": "2026-12-19T07:04:43.683832+00:00",
       "dedup_key": "37e0330935"
+    },
+    {
+      "id": "5425648066639",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kings-park---77m2-2-bedrooms-pogled-na-par/5425648066639?kid=1",
+      "naslov": "BW Kings Park - 77m2-2 bedrooms-pogled na park ID#",
+      "zgrada": "BW King's Park",
+      "agencija": "BrickPro",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 77.0,
+      "cena": 2000,
+      "cena_m2": 26,
+      "sprat": "II/12",
+      "mode": "renta",
+      "scraped_at": "2026-12-19T07:04:43.684565+00:00",
+      "dedup_key": "c3d1e1942a"
     },
     {
       "id": "5425647729880",
@@ -2180,7 +2212,7 @@
       "cena_m2": 56,
       "sprat": "XXII/24",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:12.490510+00:00",
+      "scraped_at": "2026-12-19T07:04:43.688970+00:00",
       "dedup_key": "6eeb55ff8a"
     },
     {
@@ -2196,7 +2228,7 @@
       "cena_m2": 28,
       "sprat": "II/7",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:12.492074+00:00",
+      "scraped_at": "2026-12-19T07:04:48.365968+00:00",
       "dedup_key": "c0e95cea3e"
     },
     {
@@ -2212,7 +2244,7 @@
       "cena_m2": 29,
       "sprat": "XIV/18",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:12.492433+00:00",
+      "scraped_at": "2026-12-19T07:04:48.366724+00:00",
       "dedup_key": "7d9db30e2b"
     },
     {
@@ -2228,7 +2260,7 @@
       "cena_m2": 30,
       "sprat": "VI/7",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:12.493445+00:00",
+      "scraped_at": "2026-12-19T07:04:48.368587+00:00",
       "dedup_key": "b5bc15ab12"
     },
     {
@@ -2244,7 +2276,7 @@
       "cena_m2": 32,
       "sprat": "XVI/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.400298+00:00",
+      "scraped_at": "2026-12-19T07:04:48.370188+00:00",
       "dedup_key": "b3739c5491"
     },
     {
@@ -2260,7 +2292,7 @@
       "cena_m2": 31,
       "sprat": "VIII/20",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.400716+00:00",
+      "scraped_at": "2026-12-19T07:04:48.370906+00:00",
       "dedup_key": "ecc8aab696"
     },
     {
@@ -2276,7 +2308,7 @@
       "cena_m2": 22,
       "sprat": "XVII/23",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.402059+00:00",
+      "scraped_at": "2026-12-19T07:04:48.373361+00:00",
       "dedup_key": "496210a52a"
     },
     {
@@ -2292,7 +2324,7 @@
       "cena_m2": 20,
       "sprat": "XII/23",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.403794+00:00",
+      "scraped_at": "2026-12-19T07:04:48.376421+00:00",
       "dedup_key": "4ff6011e70"
     },
     {
@@ -2308,7 +2340,7 @@
       "cena_m2": 30,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.404217+00:00",
+      "scraped_at": "2026-12-19T07:04:48.377209+00:00",
       "dedup_key": "94d5fb7601"
     },
     {
@@ -2324,7 +2356,7 @@
       "cena_m2": 19,
       "sprat": "II/20",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.407141+00:00",
+      "scraped_at": "2026-12-19T07:04:48.382452+00:00",
       "dedup_key": "2b195b8493"
     },
     {
@@ -2340,7 +2372,7 @@
       "cena_m2": 23,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.408177+00:00",
+      "scraped_at": "2026-12-19T07:04:48.384467+00:00",
       "dedup_key": "e4365f965f"
     },
     {
@@ -2356,7 +2388,7 @@
       "cena_m2": 23,
       "sprat": "/20",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.408650+00:00",
+      "scraped_at": "2026-12-19T07:04:48.385283+00:00",
       "dedup_key": "955269d6b2"
     },
     {
@@ -2372,7 +2404,7 @@
       "cena_m2": 16,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.410377+00:00",
+      "scraped_at": "2026-12-19T07:04:53.201962+00:00",
       "dedup_key": "3bef8dbd65"
     },
     {
@@ -2388,7 +2420,7 @@
       "cena_m2": 24,
       "sprat": "VIII/16",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:16.410791+00:00",
+      "scraped_at": "2026-12-19T07:04:53.202732+00:00",
       "dedup_key": "dcc4bb9310"
     },
     {
@@ -2404,24 +2436,8 @@
       "cena_m2": 104,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:20.373117+00:00",
+      "scraped_at": "2026-12-19T07:04:53.208059+00:00",
       "dedup_key": "3c56bb0438"
-    },
-    {
-      "id": "5425647754999",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-perla-4-0/5425647754999?kid=1",
-      "naslov": "BW Perla, 4.0",
-      "zgrada": "BW Perla",
-      "agencija": "MaxisGroup1",
-      "struktura": "4.0",
-      "str_label": "Četvorosoban",
-      "m2": 147.67,
-      "cena": 4500,
-      "cena_m2": 30,
-      "sprat": "XXII/25",
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:20.375404+00:00",
-      "dedup_key": "d86dd8f76c"
     },
     {
       "id": "5425647856533",
@@ -2436,7 +2452,7 @@
       "cena_m2": 24,
       "sprat": null,
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:20.381234+00:00",
+      "scraped_at": "2026-12-19T07:04:53.221838+00:00",
       "dedup_key": "6964c2df78"
     },
     {
@@ -2452,7 +2468,7 @@
       "cena_m2": 23,
       "sprat": "VI/13",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:20.382585+00:00",
+      "scraped_at": "2026-12-19T07:04:53.224108+00:00",
       "dedup_key": "86d8bb83ce"
     },
     {
@@ -2468,7 +2484,7 @@
       "cena_m2": 37,
       "sprat": "III/25",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:20.382984+00:00",
+      "scraped_at": "2026-12-19T07:04:53.224862+00:00",
       "dedup_key": "e5e943c33a"
     },
     {
@@ -2484,30 +2500,18 @@
       "cena_m2": 28,
       "sprat": "III/11",
       "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:20.385116+00:00",
+      "scraped_at": "2026-12-19T07:04:57.865904+00:00",
       "dedup_key": "73ffcf1c44"
-    },
-    {
-      "id": "5425642026511",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces---luxury-living-with-a-riverfront/5425642026511?kid=1",
-      "naslov": "BW Terraces - Luxury Living with a Riverfront View",
-      "zgrada": "BW Terraces",
-      "agencija": "BebaRealEstate",
-      "struktura": "3.0",
-      "str_label": "Trosoban",
-      "m2": 110.0,
-      "cena": 3000,
-      "cena_m2": 27,
-      "sprat": null,
-      "mode": "renta",
-      "scraped_at": "2026-12-18T10:45:24.608092+00:00",
-      "dedup_key": "42e5ff8f93"
     }
   ],
   "duplicates": [
     {
+      "id": "5425648153990",
+      "original_id": "5425648156638"
+    },
+    {
       "id": "5425648149696",
-      "original_id": "5425648153990"
+      "original_id": "5425648156638"
     },
     {
       "id": "5425648139011",
@@ -2531,7 +2535,7 @@
     },
     {
       "id": "5425648134555",
-      "original_id": "5425648153990"
+      "original_id": "5425648156638"
     },
     {
       "id": "5425648123776",
@@ -2543,19 +2547,11 @@
     },
     {
       "id": "5425646436448",
-      "original_id": "5425648153990"
+      "original_id": "5425648156638"
     },
     {
       "id": "5425648084710",
       "original_id": "5425648077229"
-    },
-    {
-      "id": "5425647641014",
-      "original_id": "5425648060075"
-    },
-    {
-      "id": "5425647941605",
-      "original_id": "5425648150666"
     },
     {
       "id": "5425648118967",
@@ -2570,8 +2566,12 @@
       "original_id": "5425648136546"
     },
     {
-      "id": "5425647847838",
-      "original_id": "5425648139914"
+      "id": "5425648003735",
+      "original_id": "5425647945342"
+    },
+    {
+      "id": "5425648000969",
+      "original_id": "5425648156618"
     },
     {
       "id": "5425647996032",
@@ -2614,6 +2614,10 @@
       "original_id": "5425648060075"
     },
     {
+      "id": "5425644081440",
+      "original_id": "5425647846686"
+    },
+    {
       "id": "5425643681072",
       "original_id": "5425648106411"
     },
@@ -2632,6 +2636,10 @@
     {
       "id": "5425648136577",
       "original_id": "5425647994996"
+    },
+    {
+      "id": "5425648136553",
+      "original_id": "5425648154048"
     },
     {
       "id": "5425648136546",
@@ -2664,10 +2672,6 @@
     {
       "id": "5425648123384",
       "original_id": "5425648106411"
-    },
-    {
-      "id": "5425648073492",
-      "original_id": "5425648115068"
     },
     {
       "id": "5425647963378",
@@ -2735,15 +2739,23 @@
     },
     {
       "id": "5425648066646",
-      "original_id": "5425648153990"
+      "original_id": "5425648156638"
     },
     {
       "id": "5425648107265",
       "original_id": "5425647005083"
     },
     {
+      "id": "5425648107262",
+      "original_id": "5425648154031"
+    },
+    {
       "id": "5425648107260",
-      "original_id": "5425648000969"
+      "original_id": "5425648156618"
+    },
+    {
+      "id": "5425648107252",
+      "original_id": "5425648156584"
     },
     {
       "id": "5425648106391",
@@ -2859,7 +2871,7 @@
     },
     {
       "id": "5425647903970",
-      "original_id": "5425648139914"
+      "original_id": "5425647847838"
     },
     {
       "id": "5425648065069",
@@ -2867,11 +2879,7 @@
     },
     {
       "id": "5425648066682",
-      "original_id": "5425648107262"
-    },
-    {
-      "id": "5425648066639",
-      "original_id": "5425648066639"
+      "original_id": "5425648154031"
     },
     {
       "id": "5425648065048",
@@ -2915,7 +2923,7 @@
     },
     {
       "id": "5425647880406",
-      "original_id": "5425648139914"
+      "original_id": "5425647847838"
     },
     {
       "id": "5425648036041",
@@ -2931,11 +2939,15 @@
     },
     {
       "id": "5425648028612",
-      "original_id": "5425648153990"
+      "original_id": "5425648156638"
     },
     {
       "id": "5425646951476",
       "original_id": "5425648075556"
+    },
+    {
+      "id": "5425647754999",
+      "original_id": "5425648158605"
     },
     {
       "id": "5425648012836",
@@ -2988,204 +3000,159 @@
     {
       "id": "5425647177783",
       "original_id": "5425647976586"
-    },
-    {
-      "id": "5425648006397",
-      "original_id": "5425648149635"
-    },
-    {
-      "id": "5425648003735",
-      "original_id": "5425647945342"
-    },
-    {
-      "id": "5425647846686",
-      "original_id": "5425644081440"
     }
   ],
   "diff": {
     "new": [
       {
-        "id": "5425648149509",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajem-stan-beograd-na-vodi-36t-3-sprat-cg-l/5425648149509?kid=4",
-        "naslov": "Izdajem stan Beograd na vodi 36(T) 3.sprat cg lift",
-        "zgrada": "BW Libera",
-        "agencija": "alpa-kop-doo",
-        "struktura": "1.0",
-        "str_label": "Garsonjera/Studio",
-        "m2": 36.0,
-        "cena": 800,
-        "cena_m2": 22,
-        "sprat": "III/16",
-        "mode": "renta",
-        "scraped_at": "2026-12-18T10:44:26.795484+00:00",
-        "dedup_key": "069e0f98d0"
-      },
-      {
-        "id": "5425647579167",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/ekskluzivan-4-0-stan-u-bw-riviera/5425647579167?kid=1",
-        "naslov": "Ekskluzivan 4.0 stan u BW Riviera",
-        "zgrada": "BW Riviera",
-        "agencija": "BebaRealEstate",
-        "struktura": "4.0",
-        "str_label": "Četvorosoban",
-        "m2": 158.0,
-        "cena": 4500,
-        "cena_m2": 28,
-        "sprat": "XVI",
-        "mode": "renta",
-        "scraped_at": "2026-12-18T10:44:44.323768+00:00",
-        "dedup_key": "24d9c8ae02"
-      },
-      {
-        "id": "5425647972882",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/luxury-4-room-apartment-bw-libera-115-m/5425647972882?kid=1",
-        "naslov": "Luxury 4-Room Apartment,BW Libera | 115 m²",
-        "zgrada": "BW Libera",
-        "agencija": "InfinityHome",
-        "struktura": "4.0",
-        "str_label": "Četvorosoban",
-        "m2": 115.0,
-        "cena": 2700,
-        "cena_m2": 23,
-        "sprat": "VIII",
-        "mode": "renta",
-        "scraped_at": "2026-12-18T10:44:44.323032+00:00",
-        "dedup_key": "dcc0385592"
-      },
-      {
-        "id": "5425648006469",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-perla-premium-sa-garaznim-mestom-id5094/5425648006469?kid=4",
-        "naslov": "BW Perla, premium, sa garažnim mestom ID#5094",
-        "zgrada": "BW Perla",
-        "agencija": "PropertyBroker",
-        "struktura": "3.0",
-        "str_label": "Trosoban",
-        "m2": 115.0,
-        "cena": 3600,
-        "cena_m2": 31,
-        "sprat": "XVI/24",
-        "mode": "renta",
-        "scraped_at": "2026-12-18T10:44:26.784883+00:00",
-        "dedup_key": "176f2b41ee"
-      },
-      {
-        "id": "5425647701065",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkiview-izdavanje-sa-garaznim-mestom/5425647701065?kid=4",
-        "naslov": "BW Parkiview izdavanje sa garaznim mestom",
+        "id": "5425648156600",
+        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-odmah-useljiv-kompletno-namesten/5425648156600?kid=1",
+        "naslov": "BW Parkview, odmah useljiv, kompletno namešten ID#",
         "zgrada": "BW Parkview",
-        "agencija": "Victorianekretninedoo",
+        "agencija": "PropertyBroker",
         "struktura": "2.0",
         "str_label": "Dvosoban",
-        "m2": 57.0,
-        "cena": 1400,
-        "cena_m2": 25,
+        "m2": 55.0,
+        "cena": 1200,
+        "cena_m2": 22,
+        "sprat": "XIX/23",
+        "mode": "renta",
+        "scraped_at": "2026-12-19T07:04:08.783219+00:00",
+        "dedup_key": "b6cc0b0814"
+      },
+      {
+        "id": "5425648156610",
+        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savremeno-dizajnirani-trosoban-stan-u-bw-quar/5425648156610?kid=1",
+        "naslov": "Savremeno dizajnirani trosoban stan u BW Quartet 4",
+        "zgrada": "BW Quartet 4",
+        "agencija": "AtriumPropertyServices",
+        "struktura": "3.0",
+        "str_label": "Trosoban",
+        "m2": 86.52,
+        "cena": 2500,
+        "cena_m2": 29,
         "sprat": "III",
         "mode": "renta",
-        "scraped_at": "2026-12-18T10:44:26.788943+00:00",
-        "dedup_key": "6e5796f2b9"
+        "scraped_at": "2026-12-19T07:04:08.780043+00:00",
+        "dedup_key": "999203d29a"
+      },
+      {
+        "id": "5425648151993",
+        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi-nov-2-0-sa-pogledom/5425648151993?kid=4",
+        "naslov": "Beograd na vodi, nov 2.0, sa pogledom",
+        "zgrada": "BW Nova",
+        "agencija": "etagi3",
+        "struktura": "2.0",
+        "str_label": "Dvosoban",
+        "m2": 56.0,
+        "cena": 1400,
+        "cena_m2": 25,
+        "sprat": "VI/14",
+        "mode": "renta",
+        "scraped_at": "2026-12-19T07:03:48.848931+00:00",
+        "dedup_key": "106461d1c2"
       }
     ],
     "removed": [
       {
-        "id": "5425646087521",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/nov-neuseljavan---bw-sole/5425646087521?kid=1",
-        "naslov": "Nov, neuseljavan - BW Sole",
-        "zgrada": "BW Sole",
-        "agencija": "BebaRealEstate",
-        "struktura": "3.0",
-        "str_label": "Trosoban",
-        "m2": 73.0,
-        "cena": 1500,
-        "cena_m2": 21,
-        "sprat": "II",
-        "mode": "renta",
-        "scraped_at": "2026-12-17T11:12:43.103681+00:00",
-        "dedup_key": "3a310aeef2"
-      },
-      {
-        "id": "5425648121355",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/funkcionalan-stan-u-bw---izdavanje/5425648121355?kid=4",
-        "naslov": "Funkcionalan stan u BW - izdavanje",
-        "zgrada": "BW Nika",
-        "agencija": "Vesnarb1",
-        "struktura": "2.0",
-        "str_label": "Dvosoban",
-        "m2": 56.79,
-        "cena": 1500,
-        "cena_m2": 26,
-        "sprat": "V/18",
-        "mode": "renta",
-        "scraped_at": "2026-12-17T11:11:49.133633+00:00",
-        "dedup_key": "c5d9ebb464"
-      },
-      {
-        "id": "5425648088231",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-scala-poslovni-prostor-2-0-55m3/5425648088231?kid=4",
-        "naslov": "Bw Scala, poslovni prostor, 2.0, 55m3",
-        "zgrada": "BW Scala",
+        "id": "5425644836938",
+        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/penthouse-sa-pogledom-na-reku/5425644836938?kid=4",
+        "naslov": "Penthouse sa pogledom na reku",
+        "zgrada": "BW (neidentifikovano)",
         "agencija": null,
-        "struktura": "2.0",
-        "str_label": "Dvosoban",
-        "m2": 55.0,
-        "cena": 950,
-        "cena_m2": 17,
-        "sprat": "II/9",
-        "mode": "renta",
-        "scraped_at": "2026-12-17T11:11:49.129257+00:00",
-        "dedup_key": "be960bcf22"
-      },
-      {
-        "id": "5425647062347",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/nov-neuseljavan---eterna/5425647062347?kid=1",
-        "naslov": "Nov, Neuseljavan - Eterna",
-        "zgrada": "BW Eterna",
-        "agencija": "BebaRealEstate",
-        "struktura": "2.0",
-        "str_label": "Dvosoban",
-        "m2": 50.0,
-        "cena": 1200,
-        "cena_m2": 24,
-        "sprat": "III",
-        "mode": "renta",
-        "scraped_at": "2026-12-17T11:12:43.101680+00:00",
-        "dedup_key": "90478c5418"
-      },
-      {
-        "id": "5425647816610",
-        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-scala-63-beograd-na-vodi-terasa-garaza/5425647816610?kid=1",
-        "naslov": "BW Scala 63 | Beograd na vodi | Terasa | Garaža",
-        "zgrada": "BW Scala",
-        "agencija": "Kredium",
         "struktura": "4.0",
         "str_label": "Četvorosoban",
-        "m2": 108.0,
-        "cena": 2500,
-        "cena_m2": 23,
-        "sprat": "VI",
+        "m2": 154.0,
+        "cena": 4000,
+        "cena_m2": 26,
+        "sprat": "XVII/17",
         "mode": "renta",
-        "scraped_at": "2026-12-17T11:12:06.481528+00:00",
-        "dedup_key": "59c1de3b9a"
+        "scraped_at": "2026-12-18T10:44:39.490872+00:00",
+        "dedup_key": "0bb5ad942a"
+      },
+      {
+        "id": "5425648147490",
+        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/balkanska-namesten/5425648147490?kid=1",
+        "naslov": "Balkanska, namešten",
+        "zgrada": "BW (neidentifikovano)",
+        "agencija": null,
+        "struktura": "3.0",
+        "str_label": "Trosoban",
+        "m2": 68.0,
+        "cena": 1000,
+        "cena_m2": 15,
+        "sprat": "V/6",
+        "mode": "renta",
+        "scraped_at": "2026-12-18T10:44:48.329049+00:00",
+        "dedup_key": "bb794c61dc"
+      },
+      {
+        "id": "5425645565508",
+        "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces-2-bedroom-useljiv/5425645565508?kid=4",
+        "naslov": "BW Terraces | 2 Bedroom | Useljiv",
+        "zgrada": "BW Terraces",
+        "agencija": "SBAASOLUTIONS",
+        "struktura": "3.0",
+        "str_label": "Trosoban",
+        "m2": 102.0,
+        "cena": 2900,
+        "cena_m2": 28,
+        "sprat": "II/17",
+        "mode": "renta",
+        "scraped_at": "2026-12-18T10:44:35.440255+00:00",
+        "dedup_key": "996dba73e4"
       }
     ],
     "count_change": 0
   },
   "stats": {
     "po_strukturi": {
-      "3.0": {
-        "label": "Trosoban",
-        "count": 69,
+      "4.0": {
+        "label": "Četvorosoban",
+        "count": 26,
         "cena": {
-          "min": 1000,
-          "max": 7000,
-          "avg": 2427
+          "min": 1950,
+          "max": 15000,
+          "avg": 4062
         },
         "cena_m2": {
-          "min": 15,
-          "max": 63,
-          "avg": 26
+          "min": 16,
+          "max": 104,
+          "avg": 30
         },
         "m2": {
-          "min": 68.0,
+          "min": 91.27,
+          "max": 200.0,
+          "avg": 131
+        },
+        "zgrade": [
+          "BW (neidentifikovano)",
+          "BW King's Park",
+          "BW Libera",
+          "BW Magnolia",
+          "BW Perla",
+          "BW Residences",
+          "BW Riviera",
+          "BW Sensa",
+          "BW St. Regis",
+          "BW Terraces"
+        ]
+      },
+      "3.0": {
+        "label": "Trosoban",
+        "count": 68,
+        "cena": {
+          "min": 1300,
+          "max": 7000,
+          "avg": 2449
+        },
+        "cena_m2": {
+          "min": 17,
+          "max": 63,
+          "avg": 27
+        },
+        "m2": {
+          "min": 68.03,
           "max": 158.0,
           "avg": 91
         },
@@ -3219,11 +3186,11 @@
       },
       "2.0": {
         "label": "Dvosoban",
-        "count": 39,
+        "count": 41,
         "cena": {
           "min": 600,
           "max": 6000,
-          "avg": 1757
+          "avg": 1732
         },
         "cena_m2": {
           "min": 13,
@@ -3245,6 +3212,7 @@
           "BW Iris",
           "BW King's Park",
           "BW Lumia",
+          "BW Nova",
           "BW Parkview",
           "BW Perla",
           "BW Quartet 1",
@@ -3255,6 +3223,29 @@
           "BW St. Regis",
           "BW Thalia",
           "BW Vista"
+        ]
+      },
+      "5.0": {
+        "label": "Petosoban+",
+        "count": 2,
+        "cena": {
+          "min": 4900,
+          "max": 8900,
+          "avg": 6900
+        },
+        "cena_m2": {
+          "min": 30,
+          "max": 39,
+          "avg": 34
+        },
+        "m2": {
+          "min": 163.0,
+          "max": 230.0,
+          "avg": 196
+        },
+        "zgrade": [
+          "BW Libera",
+          "BW Riviera"
         ]
       },
       "1.0": {
@@ -3286,37 +3277,6 @@
           "BW Thalia"
         ]
       },
-      "4.0": {
-        "label": "Četvorosoban",
-        "count": 27,
-        "cena": {
-          "min": 1950,
-          "max": 15000,
-          "avg": 4071
-        },
-        "cena_m2": {
-          "min": 16,
-          "max": 104,
-          "avg": 30
-        },
-        "m2": {
-          "min": 91.27,
-          "max": 200.0,
-          "avg": 132
-        },
-        "zgrade": [
-          "BW (neidentifikovano)",
-          "BW King's Park",
-          "BW Libera",
-          "BW Magnolia",
-          "BW Perla",
-          "BW Residences",
-          "BW Riviera",
-          "BW Sensa",
-          "BW St. Regis",
-          "BW Terraces"
-        ]
-      },
       "2.5": {
         "label": "Dvoiposoban",
         "count": 3,
@@ -3338,29 +3298,6 @@
         "zgrade": [
           "BW (neidentifikovano)",
           "BW Quartet 4",
-          "BW Riviera"
-        ]
-      },
-      "5.0": {
-        "label": "Petosoban+",
-        "count": 2,
-        "cena": {
-          "min": 5000,
-          "max": 8900,
-          "avg": 6950
-        },
-        "cena_m2": {
-          "min": 31,
-          "max": 39,
-          "avg": 35
-        },
-        "m2": {
-          "min": 163.15,
-          "max": 230.0,
-          "avg": 197
-        },
-        "zgrade": [
-          "BW Libera",
           "BW Riviera"
         ]
       },
@@ -3421,16 +3358,33 @@
         "cena": {
           "min": 2500,
           "max": 7000,
-          "avg": 4057
+          "avg": 3843
         },
         "cena_m2": {
-          "min": 30,
+          "min": 20,
           "max": 47,
-          "avg": 36
+          "avg": 34
+        }
+      },
+      "BW Quartet 1": {
+        "count": 3,
+        "strukture": [
+          "2.0",
+          "3.0"
+        ],
+        "cena": {
+          "min": 1250,
+          "max": 2300,
+          "avg": 1750
+        },
+        "cena_m2": {
+          "min": 23,
+          "max": 24,
+          "avg": 23
         }
       },
       "BW (neidentifikovano)": {
-        "count": 28,
+        "count": 26,
         "strukture": [
           "1.0",
           "2.0",
@@ -3441,12 +3395,47 @@
         "cena": {
           "min": 550,
           "max": 4300,
-          "avg": 1915
+          "avg": 1908
         },
         "cena_m2": {
           "min": 13,
           "max": 53,
+          "avg": 25
+        }
+      },
+      "BW Libera": {
+        "count": 8,
+        "strukture": [
+          "1.0",
+          "3.0",
+          "4.0",
+          "5.0"
+        ],
+        "cena": {
+          "min": 800,
+          "max": 4900,
+          "avg": 2425
+        },
+        "cena_m2": {
+          "min": 18,
+          "max": 30,
           "avg": 24
+        }
+      },
+      "BW Nova": {
+        "count": 1,
+        "strukture": [
+          "2.0"
+        ],
+        "cena": {
+          "min": 1400,
+          "max": 1400,
+          "avg": 1400
+        },
+        "cena_m2": {
+          "min": 25,
+          "max": 25,
+          "avg": 25
         }
       },
       "BW Nika": {
@@ -3467,38 +3456,19 @@
         }
       },
       "BW Parkview": {
-        "count": 2,
+        "count": 3,
         "strukture": [
           "2.0"
         ],
         "cena": {
-          "min": 1400,
+          "min": 1200,
           "max": 2500,
-          "avg": 1950
+          "avg": 1700
         },
         "cena_m2": {
-          "min": 25,
+          "min": 22,
           "max": 42,
-          "avg": 34
-        }
-      },
-      "BW Libera": {
-        "count": 8,
-        "strukture": [
-          "1.0",
-          "3.0",
-          "4.0",
-          "5.0"
-        ],
-        "cena": {
-          "min": 800,
-          "max": 5000,
-          "avg": 2450
-        },
-        "cena_m2": {
-          "min": 18,
-          "max": 31,
-          "avg": 24
+          "avg": 30
         }
       },
       "BW Eterna": {
@@ -3514,23 +3484,6 @@
         "cena_m2": {
           "min": 18,
           "max": 28,
-          "avg": 23
-        }
-      },
-      "BW Quartet 1": {
-        "count": 3,
-        "strukture": [
-          "2.0",
-          "3.0"
-        ],
-        "cena": {
-          "min": 1250,
-          "max": 2300,
-          "avg": 1750
-        },
-        "cena_m2": {
-          "min": 23,
-          "max": 24,
           "avg": 23
         }
       },
@@ -3658,15 +3611,15 @@
         }
       },
       "BW Terraces": {
-        "count": 6,
+        "count": 5,
         "strukture": [
           "3.0",
           "4.0"
         ],
         "cena": {
-          "min": 2900,
+          "min": 3000,
           "max": 4900,
-          "avg": 3550
+          "avg": 3680
         },
         "cena_m2": {
           "min": 22,
@@ -3681,31 +3634,12 @@
         ],
         "cena": {
           "min": 1700,
-          "max": 2000,
-          "avg": 1850
+          "max": 2400,
+          "avg": 2050
         },
         "cena_m2": {
           "min": 23,
-          "max": 25,
-          "avg": 24
-        }
-      },
-      "BW King's Park": {
-        "count": 6,
-        "strukture": [
-          "2.0",
-          "3.0",
-          "3.5",
-          "4.0"
-        ],
-        "cena": {
-          "min": 1200,
-          "max": 3000,
-          "avg": 2433
-        },
-        "cena_m2": {
-          "min": 22,
-          "max": 31,
+          "max": 30,
           "avg": 26
         }
       },
@@ -3790,7 +3724,7 @@
         "cena": {
           "min": 1500,
           "max": 7000,
-          "avg": 3250
+          "avg": 3261
         },
         "cena_m2": {
           "min": 19,
@@ -3816,20 +3750,39 @@
         }
       },
       "BW Quartet 4": {
-        "count": 3,
+        "count": 4,
         "strukture": [
           "2.5",
           "3.0"
         ],
         "cena": {
           "min": 2000,
-          "max": 2100,
-          "avg": 2067
+          "max": 2500,
+          "avg": 2175
         },
         "cena_m2": {
           "min": 20,
-          "max": 27,
-          "avg": 25
+          "max": 29,
+          "avg": 26
+        }
+      },
+      "BW King's Park": {
+        "count": 6,
+        "strukture": [
+          "2.0",
+          "3.0",
+          "3.5",
+          "4.0"
+        ],
+        "cena": {
+          "min": 1200,
+          "max": 3000,
+          "avg": 2433
+        },
+        "cena_m2": {
+          "min": 22,
+          "max": 31,
+          "avg": 26
         }
       },
       "BW Magnolia": {
@@ -3839,12 +3792,12 @@
           "4.0"
         ],
         "cena": {
-          "min": 1400,
+          "min": 1500,
           "max": 2800,
-          "avg": 1900
+          "avg": 1967
         },
         "cena_m2": {
-          "min": 15,
+          "min": 17,
           "max": 24,
           "avg": 19
         }
