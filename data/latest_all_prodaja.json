@@ -3,8 +3,8 @@
   "source": "all",
   "date": "2026-12-23",
   "scraped_at": "2026-12-23",
-  "total_raw": 917,
-  "total_unique": 730,
+  "total_raw": 918,
+  "total_unique": 731,
   "total_dups": 187,
   "diff_new": [
     "d30359605b813531",
@@ -14,7 +14,8 @@
     "db9bc4700fd2d3b4",
     "ae2f93df99a18bbc",
     "6f77054d3f13f413",
-    "5dbae27acbe99ce1"
+    "5dbae27acbe99ce1",
+    "3086107294b6d12d"
   ],
   "diff_removed": [
     "713014e69a1785f4",
@@ -25123,7 +25124,7 @@
     {
       "id": "6428fc1abe921655",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-iris-4-0-114m2/5425648172932?kid=1",
-      "naslov": "Bw Iris , 4.0 , 114m2",
+      "naslov": "Bw Iris , opremljen, 4.0 , 114m2,",
       "zgrada": "BW Iris",
       "agencija": "Premium Real Estate",
       "struktura": "4.0",
@@ -25249,6 +25250,33 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "dedup_key": "BW Thalia|32.44|210000",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": "resale",
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "3086107294b6d12d",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/penthaus-bw-magnolija-uknjizen-moze-kredit/5425648178804?kid=4",
+      "naslov": "Penthaus BW Magnolija-uknjizen-može kredit",
+      "zgrada": "BW Magnolia",
+      "agencija": "Maxis Group",
+      "struktura": "4.0",
+      "str_label": "Četvorosoban",
+      "m2": 108.0,
+      "cena": 561000,
+      "cena_m2": 5194,
+      "sprat": "V/5",
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 561000,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "dedup_key": "BW Magnolia|108.0|561000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,

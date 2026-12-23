@@ -3,9 +3,9 @@
   "source": "all",
   "date": "2026-12-23",
   "scraped_at": "2026-12-23",
-  "total_raw": 546,
-  "total_unique": 410,
-  "total_dups": 136,
+  "total_raw": 550,
+  "total_unique": 412,
+  "total_dups": 138,
   "diff_new": [
     "a438ddd0673c3844",
     "b71fabc2a475c0fd",
@@ -14,7 +14,8 @@
     "020b50da6ef20ea7",
     "fd0de8b627d5252a",
     "63eecad5f1867db6",
-    "742b8df5f46a65db"
+    "742b8df5f46a65db",
+    "efd8326dffa036be"
   ],
   "diff_removed": [],
   "listings": [
@@ -895,6 +896,34 @@
       "cena_m2_sumnjiva": false
     },
     {
+      "id": "828c6fad8bb17c52",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-penthouse-sa-pogledom/5425647138398?kid=1",
+      "naslov": "Bw Metropolitan, 1 Bedroom, Parking",
+      "zgrada": "BW Metropolitan",
+      "agencija": "Sonata Properties",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 60.0,
+      "cena": 1200,
+      "cena_m2": 20,
+      "sprat": "XI",
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 195,
+      "prva_cena": 1400,
+      "promena_cene_pct": -14.3,
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-12-23",
+      "dedup_key": "BW Metropolitan|60.0|1200",
+      "zgrada_izvor": "ispravljeno",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "zgrada_orig": "BW Parkview",
+      "cena_m2_sumnjiva": false
+    },
+    {
       "id": "09a17ff39f3af03d",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kula---stan-na-32-spratu/5425647210878?kid=4",
       "naslov": "Dvosoban stan za izdavanje, St. Regis Residences, 3.500€, 61m²",
@@ -1028,6 +1057,33 @@
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": null,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "800ca49ac339b85e",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-metropolitan-odlican-kao-pp-id4607/5425647190746?kid=1",
+      "naslov": "BW Metropolitan, odličan kao PP ID#4607",
+      "zgrada": "BW Metropolitan",
+      "agencija": "Property Broker",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 88.0,
+      "cena": 1450,
+      "cena_m2": 16,
+      "sprat": "I/18",
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 190,
+      "prva_cena": 1450,
+      "promena_cene_pct": null,
+      "first_seen": "2026-06-16",
+      "last_seen": "2026-12-23",
+      "dedup_key": "BW Metropolitan|88.0|1450",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
     },
@@ -6657,6 +6713,33 @@
       "cena_m2_sumnjiva": false
     },
     {
+      "id": "c4734c55ea7f81fa",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-edena-parking-mesto-lux-stan/5425647927668?kid=1",
+      "naslov": "BW Edena , parking mesto lux stan",
+      "zgrada": "BW (neidentifikovano)",
+      "agencija": "Samostalna Agencija Terazije",
+      "struktura": "1.0",
+      "str_label": "Garsonjera/Studio",
+      "m2": 35.0,
+      "cena": 850,
+      "cena_m2": 24,
+      "sprat": "V/17",
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 48,
+      "prva_cena": 1200,
+      "promena_cene_pct": -29.2,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-23",
+      "dedup_key": "BW (neidentifikovano)|35.0|850",
+      "zgrada_izvor": "opis",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
       "id": "2c64447d9d4ff86b",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kings-park-22-beograd-na-vodi-polunamesten/5425647928240?kid=1",
       "naslov": "BW Kings park 22 | Beograd na vodi | Polunamešten",
@@ -10321,8 +10404,8 @@
     {
       "id": "60b97996a972f2bf",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-scala-2-0-lux-namesten-pet-friendly-id6867/5425648076927?kid=1",
-      "naslov": "BW Parkwiev, 2.0 lux, namešten, pet friendly ID#70",
-      "zgrada": "BW Scala",
+      "naslov": "BW Parkview, 2.0 namešten, pet friendly ID#7058",
+      "zgrada": "BW Parkview",
       "agencija": "Square BG Nekretnine",
       "struktura": "2.0",
       "str_label": "Dvosoban",
@@ -10338,11 +10421,12 @@
       "promena_cene_pct": 7.7,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-23",
-      "dedup_key": "BW Scala|57.0|1400",
-      "zgrada_izvor": "opis",
+      "dedup_key": "BW Parkview|57.0|1400",
+      "zgrada_izvor": "ispravljeno",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
+      "zgrada_orig": "BW Scala",
       "cena_m2_sumnjiva": false
     },
     {
@@ -15064,6 +15148,33 @@
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
       "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "efd8326dffa036be",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi-57-m-garazapet-friendly/5425648179814?kid=3",
+      "naslov": "Beograd na vodi |57 m²| Garaža|Pet friendly",
+      "zgrada": "BW (neidentifikovano)",
+      "agencija": null,
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 57.0,
+      "cena": 1400,
+      "cena_m2": 25,
+      "sprat": "IV/23",
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 1400,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "dedup_key": "BW (neidentifikovano)|57.0|1400",
+      "zgrada_izvor": "opis",
+      "agencija_izvor": null,
+      "posrednik": null,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
     }

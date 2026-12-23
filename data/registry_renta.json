@@ -8831,13 +8831,14 @@
     "828c6fad8bb17c52": {
       "uid": "828c6fad8bb17c52",
       "first_seen": "2026-06-11",
-      "last_seen": "2026-07-21",
-      "is_active": false,
-      "deactivated_at": "2026-07-29",
+      "last_seen": "2026-12-23",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "0c254ec7fc919f7c",
       "fp_strict_all": [
         "ddd179304248caf9",
-        "0bd6c6c0cd99eed6"
+        "0bd6c6c0cd99eed6",
+        "ff34d2e4df73a670"
       ],
       "sources": [
         "halo"
@@ -8846,27 +8847,40 @@
         "halo": "5425647138398"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-penthouse-sa-pogledom/5425647138398?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-penthouse-sa-pogledom/5425647138398?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-metropolitan-1-bedroom-parking/5425647138398?kid=4"
       ],
       "zgrada": "BW Parkview",
       "struktura": "2.0",
       "str_label": "Dvosoban",
-      "m2": 54.0,
-      "sprat": "XXIII",
+      "m2": 60.0,
+      "sprat": "XI",
       "agencija": "SonataProperties",
-      "naslov": "Bw Parkview Penthouse sa pogledom",
+      "naslov": "Bw Metropolitan, 1 Bedroom, Parking",
       "price_first": 1400,
-      "price_current": 1300,
+      "price_current": 1200,
       "price_changes": [
         {
           "date": "2026-07-12",
           "from": 1400,
           "to": 1300
+        },
+        {
+          "date": "2026-12-23",
+          "from": 1300,
+          "to": 1200
         }
       ],
-      "days_listed": 48,
-      "cena_m2": 24,
-      "deactivation_uncertain": true
+      "days_listed": 195,
+      "cena_m2": 20,
+      "deactivation_uncertain": true,
+      "last_seen_src": {
+        "halo": "2026-12-23"
+      },
+      "fp_nosprat_all": [
+        "8523ecd8dd2d7a35"
+      ],
+      "fp_nosprat": "8523ecd8dd2d7a35"
     },
     "71fffe8cefc58f34": {
       "uid": "71fffe8cefc58f34",
@@ -11363,9 +11377,9 @@
     "800ca49ac339b85e": {
       "uid": "800ca49ac339b85e",
       "first_seen": "2026-06-16",
-      "last_seen": "2026-08-11",
-      "is_active": false,
-      "deactivated_at": "2026-08-21",
+      "last_seen": "2026-12-23",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "5e63775128c1860b",
       "fp_strict_all": [
         "77c2c5b6c2721c65"
@@ -11374,10 +11388,11 @@
         "halo"
       ],
       "source_ids": {
-        "halo": "5425647190746"
+        "halo": "5425648177822"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-metropolitan-odlican-kao-pp-id4607/5425647190746?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-metropolitan-odlican-kao-pp-id4607/5425647190746?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-metropolitan-odlican-kao-pp-id4607/5425648177822?kid=1"
       ],
       "zgrada": "BW Metropolitan",
       "struktura": "3.0",
@@ -11389,9 +11404,16 @@
       "price_first": 1450,
       "price_current": 1450,
       "price_changes": [],
-      "days_listed": 66,
+      "days_listed": 190,
       "cena_m2": 16,
-      "deactivation_uncertain": true
+      "deactivation_uncertain": true,
+      "last_seen_src": {
+        "halo": "2026-12-23"
+      },
+      "fp_nosprat_all": [
+        "7091b06bd8782fca"
+      ],
+      "fp_nosprat": "7091b06bd8782fca"
     },
     "f8865e0d9ba07db0": {
       "uid": "f8865e0d9ba07db0",
@@ -67606,9 +67628,9 @@
     "c4734c55ea7f81fa": {
       "uid": "c4734c55ea7f81fa",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-04",
-      "is_active": false,
-      "deactivated_at": "2026-12-06",
+      "last_seen": "2026-12-23",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "2569a72c5dd6d677",
       "fp_loose_all": [
         "2569a72c5dd6d677"
@@ -67625,7 +67647,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-04"
+        "halo": "2026-12-23"
       },
       "source_ids": {
         "halo": "5425647927668"
@@ -67649,7 +67671,7 @@
           "to": 850
         }
       ],
-      "days_listed": 31,
+      "days_listed": 48,
       "cena_m2": 24
     },
     "3ebfee525de5c0ba": {
@@ -84124,12 +84146,14 @@
       "fp_nosprat_all": [
         "2d23402742bae4ff",
         "60eb5057048d1c0c",
-        "b5881a122e9a08fe"
+        "b5881a122e9a08fe",
+        "fe64e6900a517dd8"
       ],
       "fp_strict_all": [
         "ed51c094edc8553c",
         "b74c759884896aa5",
-        "4af727e116eed768"
+        "4af727e116eed768",
+        "2f7138c466bde3a3"
       ],
       "sources": [
         "halo"
@@ -84143,7 +84167,8 @@
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-scala-2-0-lux-namesten-pet-friendly-id6867/5425648076927?kid=1",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera-3-0-lux-namesten-id6938/5425648076927?kid=1",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkwiev-2-0-lux-namesten-pet-friendly-id7/5425648076927?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkwiev-2-0-lux-namesten-pet-friendly-id7/5425648076927?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-2-0-namesten-pet-friendly-id7058/5425648076927?kid=1"
       ],
       "zgrada": "BW Scala",
       "struktura": "2.0",
@@ -84151,7 +84176,7 @@
       "m2": 57.0,
       "sprat": "IV/23",
       "agencija": "squarebgnekretnine2022",
-      "naslov": "BW Parkwiev, 2.0 lux, namešten, pet friendly ID#70",
+      "naslov": "BW Parkview, 2.0 namešten, pet friendly ID#7058",
       "price_first": 1300,
       "price_current": 1400,
       "price_changes": [
@@ -93184,7 +93209,8 @@
       "price_first": 1300,
       "price_current": 1300,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "b71fabc2a475c0fd": {
       "uid": "b71fabc2a475c0fd",
@@ -93225,7 +93251,8 @@
       "price_first": 5500,
       "price_current": 5500,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 61
     },
     "682a66ada4c4bc3e": {
       "uid": "682a66ada4c4bc3e",
@@ -93266,7 +93293,8 @@
       "price_first": 1200,
       "price_current": 1200,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     },
     "8c7a4a15417e2bde": {
       "uid": "8c7a4a15417e2bde",
@@ -93307,7 +93335,8 @@
       "price_first": 1200,
       "price_current": 1200,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     },
     "020b50da6ef20ea7": {
       "uid": "020b50da6ef20ea7",
@@ -93348,7 +93377,8 @@
       "price_first": 1300,
       "price_current": 1300,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "fd0de8b627d5252a": {
       "uid": "fd0de8b627d5252a",
@@ -93377,7 +93407,8 @@
         "halo": "5425648175798"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-simfonija-pogled-na-reku-dva-garazna-mesta/5425648175798?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-simfonija-pogled-na-reku-dva-garazna-mesta/5425648175798?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-simfonija-pogled-na-reku-dva-garazna-mesta/5425648175798?kid=4"
       ],
       "zgrada": "BW Simfonija 1",
       "struktura": "4.0",
@@ -93389,7 +93420,8 @@
       "price_first": 3000,
       "price_current": 3000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 21
     },
     "63eecad5f1867db6": {
       "uid": "63eecad5f1867db6",
@@ -93430,7 +93462,8 @@
       "price_first": 1400,
       "price_current": 1400,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 25
     },
     "742b8df5f46a65db": {
       "uid": "742b8df5f46a65db",
@@ -93471,10 +93504,52 @@
       "price_first": 1200,
       "price_current": 1200,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 22
+    },
+    "efd8326dffa036be": {
+      "uid": "efd8326dffa036be",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "ba0299c3ecc6abaa",
+      "fp_loose_all": [
+        "ba0299c3ecc6abaa"
+      ],
+      "fp_nosprat": "b5881a122e9a08fe",
+      "fp_nosprat_all": [
+        "b5881a122e9a08fe"
+      ],
+      "fp_strict_all": [
+        "4af727e116eed768"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-23"
+      },
+      "source_ids": {
+        "halo": "5425648179814"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi-57-m-garazapet-friendly/5425648179814?kid=3"
+      ],
+      "zgrada": "BW (neidentifikovano)",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 57.0,
+      "sprat": "IV/23",
+      "agencija": null,
+      "naslov": "Beograd na vodi |57 m²| Garaža|Pet friendly",
+      "price_first": 1400,
+      "price_current": 1400,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-23T07:04:28.589623+00:00",
+  "updated_at": "2026-12-23T11:46:34.708037+00:00",
   "last_run": {
     "4zida": "2026-12-20",
     "nadjidom": "2026-12-20",
