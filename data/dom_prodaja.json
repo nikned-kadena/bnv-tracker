@@ -189,8 +189,8 @@
   },
   "po_zgradi": {
     "BW (Hercegovačka)": {
-      "n_zavrseni": 12,
-      "n_aktivni": 2,
+      "n_zavrseni": 11,
+      "n_aktivni": 3,
       "dom_medijana": 101,
       "metod": "kaplan-meier",
       "pouzdano": true,
@@ -246,10 +246,6 @@
         {
           "dan": 168,
           "preziveli": 0.2143
-        },
-        {
-          "dan": 193,
-          "preziveli": 0.1071
         }
       ]
     },
@@ -1529,9 +1525,9 @@
       ]
     },
     "BW King's Park": {
-      "n_zavrseni": 38,
-      "n_aktivni": 13,
-      "dom_medijana": 67,
+      "n_zavrseni": 37,
+      "n_aktivni": 14,
+      "dom_medijana": 72,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 42,
@@ -1540,7 +1536,7 @@
       "udeo_aktivnih_pct": 25,
       "skinuti_p25": 25,
       "skinuti_p75": 82,
-      "brzo_do_30d": 37,
+      "brzo_do_30d": 38,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -1596,32 +1592,28 @@
           "preziveli": 0.6008
         },
         {
-          "dan": 46,
-          "preziveli": 0.5807
-        },
-        {
           "dan": 58,
-          "preziveli": 0.56
+          "preziveli": 0.58
         },
         {
           "dan": 60,
-          "preziveli": 0.5392
+          "preziveli": 0.5593
         },
         {
           "dan": 66,
-          "preziveli": 0.5185
+          "preziveli": 0.5386
         },
         {
           "dan": 67,
-          "preziveli": 0.4978
+          "preziveli": 0.5179
         },
         {
           "dan": 72,
-          "preziveli": 0.477
+          "preziveli": 0.4972
         },
         {
           "dan": 73,
-          "preziveli": 0.4563
+          "preziveli": 0.4765
         },
         {
           "dan": 75,
@@ -1749,8 +1741,8 @@
       ]
     },
     "BW Lumia": {
-      "n_zavrseni": 15,
-      "n_aktivni": 10,
+      "n_zavrseni": 16,
+      "n_aktivni": 9,
       "dom_medijana": 90,
       "metod": "kaplan-meier",
       "pouzdano": true,
@@ -1760,7 +1752,7 @@
       "udeo_aktivnih_pct": 40,
       "skinuti_p25": 10,
       "skinuti_p75": 120,
-      "brzo_do_30d": 47,
+      "brzo_do_30d": 50,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -1778,6 +1770,10 @@
         {
           "dan": 11,
           "preziveli": 0.7826
+        },
+        {
+          "dan": 13,
+          "preziveli": 0.7391
         },
         {
           "dan": 16,
@@ -2296,8 +2292,8 @@
       ]
     },
     "BW Perla": {
-      "n_zavrseni": 42,
-      "n_aktivni": 42,
+      "n_zavrseni": 43,
+      "n_aktivni": 41,
       "dom_medijana": 139,
       "metod": "kaplan-meier",
       "pouzdano": true,
@@ -2738,8 +2734,8 @@
       ]
     },
     "BW Residences": {
-      "n_zavrseni": 17,
-      "n_aktivni": 49,
+      "n_zavrseni": 16,
+      "n_aktivni": 50,
       "dom_medijana": null,
       "metod": "kaplan-meier",
       "pouzdano": false,
@@ -2749,8 +2745,8 @@
       "udeo_aktivnih_pct": 74,
       "napomena_grupa": "Kriva prezivljavanja nije pala ispod 50% u posmatranom prozoru — vise od polovine oglasa je jos u ponudi, pa se medijana jos ne moze izmeriti. Nije ista stvar kao 'nema podataka'.",
       "skinuti_p25": 23,
-      "skinuti_p75": 64,
-      "brzo_do_30d": 29,
+      "skinuti_p75": 65,
+      "brzo_do_30d": 31,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -3725,8 +3721,8 @@
       ]
     },
     "BW Terraces": {
-      "n_zavrseni": 8,
-      "n_aktivni": 22,
+      "n_zavrseni": 9,
+      "n_aktivni": 21,
       "dom_medijana": null,
       "metod": "kaplan-meier",
       "pouzdano": false,
@@ -3737,8 +3733,8 @@
       "napomena_grupa": "Kriva prezivljavanja nije pala ispod 50% u posmatranom prozoru — vise od polovine oglasa je jos u ponudi, pa se medijana jos ne moze izmeriti. Nije ista stvar kao 'nema podataka'.",
       "skinuti_p25": 16,
       "skinuti_p75": 118,
-      "brzo_do_30d": 38,
-      "sporo_preko_180d": 0,
+      "brzo_do_30d": 33,
+      "sporo_preko_180d": 11,
       "kriva": [
         {
           "dan": 3,
@@ -3767,6 +3763,10 @@
         {
           "dan": 136,
           "preziveli": 0.6439
+        },
+        {
+          "dan": 196,
+          "preziveli": 0.5152
         }
       ]
     },
@@ -3782,7 +3782,7 @@
       "udeo_aktivnih_pct": 55,
       "skinuti_p25": 16,
       "skinuti_p75": 112,
-      "brzo_do_30d": 44,
+      "brzo_do_30d": 41,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -4101,8 +4101,8 @@
       ]
     },
     "BW Vista": {
-      "n_zavrseni": 30,
-      "n_aktivni": 18,
+      "n_zavrseni": 29,
+      "n_aktivni": 19,
       "dom_medijana": 49,
       "metod": "kaplan-meier",
       "pouzdano": true,
@@ -4111,8 +4111,8 @@
       "udeo_jos_u_ponudi": 0.0768,
       "udeo_aktivnih_pct": 38,
       "skinuti_p25": 6,
-      "skinuti_p75": 50,
-      "brzo_do_30d": 57,
+      "skinuti_p75": 49,
+      "brzo_do_30d": 59,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -5105,15 +5105,15 @@
         },
         {
           "dan": 22,
-          "preziveli": 0.7827
+          "preziveli": 0.7843
         },
         {
           "dan": 24,
-          "preziveli": 0.7677
+          "preziveli": 0.7693
         },
         {
           "dan": 26,
-          "preziveli": 0.746
+          "preziveli": 0.7476
         },
         {
           "dan": 28,
@@ -5303,7 +5303,7 @@
     },
     "nepoznato": {
       "n_zavrseni": 4,
-      "n_aktivni": 25,
+      "n_aktivni": 26,
       "dom_medijana": null,
       "metod": "kaplan-meier",
       "pouzdano": false,
@@ -5342,7 +5342,7 @@
       "udeo_jos_u_ponudi": 0.3173,
       "udeo_aktivnih_pct": 52,
       "skinuti_p25": 16,
-      "skinuti_p75": 91,
+      "skinuti_p75": 92,
       "brzo_do_30d": 38,
       "sporo_preko_180d": 4,
       "kriva": [
