@@ -7804,12 +7804,13 @@
     "fa258147f47a7190": {
       "uid": "fa258147f47a7190",
       "first_seen": "2026-06-10",
-      "last_seen": "2026-06-10",
-      "is_active": false,
-      "deactivated_at": "2026-06-12",
+      "last_seen": "2026-12-24",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "ffea0b84857d6473",
       "fp_strict_all": [
-        "9a5f561b96b0e7e2"
+        "9a5f561b96b0e7e2",
+        "a315334727dccdd9"
       ],
       "sources": [
         "halo"
@@ -7825,12 +7826,26 @@
       "str_label": "Dvosoban",
       "m2": 50.0,
       "sprat": "III/5",
-      "agencija": null,
+      "agencija": "FormaTim",
       "naslov": "BW, Lux 2.0 stan",
       "price_first": 1000,
-      "price_current": 1000,
-      "price_changes": [],
-      "days_listed": 2
+      "price_current": 1100,
+      "price_changes": [
+        {
+          "date": "2026-12-24",
+          "from": 1000,
+          "to": 1100
+        }
+      ],
+      "days_listed": 197,
+      "last_seen_src": {
+        "halo": "2026-12-24"
+      },
+      "fp_nosprat_all": [
+        "423a68db3c06dae1"
+      ],
+      "fp_nosprat": "423a68db3c06dae1",
+      "cena_m2": 22
     },
     "f914bc557936639c": {
       "uid": "f914bc557936639c",
@@ -11387,7 +11402,8 @@
       "deactivated_at": null,
       "fp_loose": "5e63775128c1860b",
       "fp_strict_all": [
-        "77c2c5b6c2721c65"
+        "77c2c5b6c2721c65",
+        "84a778fa4b7ce37f"
       ],
       "sources": [
         "halo"
@@ -11407,10 +11423,16 @@
       "agencija": "PropertyBroker",
       "naslov": "BW Metropolitan, odličan kao PP ID#4607",
       "price_first": 1450,
-      "price_current": 1450,
-      "price_changes": [],
+      "price_current": 1500,
+      "price_changes": [
+        {
+          "date": "2026-12-24",
+          "from": 1450,
+          "to": 1500
+        }
+      ],
       "days_listed": 191,
-      "cena_m2": 16,
+      "cena_m2": 17,
       "deactivation_uncertain": true,
       "last_seen_src": {
         "halo": "2026-12-24"
@@ -12908,7 +12930,7 @@
     "2bea414dac3b5f15": {
       "uid": "2bea414dac3b5f15",
       "first_seen": "2026-06-18",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "ffd69c99e5a1e696",
@@ -12938,10 +12960,10 @@
       "zgrada": "BW St. Regis",
       "struktura": "2.0",
       "str_label": "Dvosoban",
-      "m2": 88.0,
+      "m2": 87.61,
       "sprat": "XXIII",
       "agencija": "KADENASothebys",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 5.500€, 88m²",
+      "naslov": "Trosoban | BW St. Regis | Panoramski pogled",
       "price_first": 5000,
       "price_current": 5500,
       "price_changes": [
@@ -12957,10 +12979,10 @@
         }
       ],
       "days_listed": 189,
-      "cena_m2": 62,
+      "cena_m2": 63,
       "deactivation_uncertain": true,
       "last_seen_src": {
-        "halo": "2026-12-23",
+        "halo": "2026-12-24",
         "4zida": "2026-12-23"
       },
       "fp_nosprat_all": [
@@ -38155,7 +38177,8 @@
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-perla-premium-za-poslovni-prostor-id4935/5425647687575?kid=1",
-        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6ae22cc40514d10ac00c642a"
+        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6ae22cc40514d10ac00c642a",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-perla-premium-kompletno-namesten-id5190/5425648184576?kid=1"
       ],
       "zgrada": "BW Perla",
       "struktura": "2.0",
@@ -38474,6 +38497,16 @@
         },
         {
           "date": "2026-11-30",
+          "from": 2400,
+          "to": 2500
+        },
+        {
+          "date": "2026-12-24",
+          "from": 2500,
+          "to": 2400
+        },
+        {
+          "date": "2026-12-24",
           "from": 2400,
           "to": 2500
         }
@@ -77798,7 +77831,7 @@
     "3d575fa66a174247": {
       "uid": "3d575fa66a174247",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "76c65eb0ebbf50e0",
@@ -77816,7 +77849,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-23"
+        "halo": "2026-12-24"
       },
       "source_ids": {
         "halo": "5425648030049"
@@ -85827,7 +85860,8 @@
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-odmah-useljiv-kompletno-namesten-id51/5425648101976?kid=1",
-        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/jednosoban-stan/6b16be1863143ea7660fa688"
+        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/jednosoban-stan/6b16be1863143ea7660fa688",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-odmah-useljiv-kompletno-namesten-id51/5425648101976?kid=4"
       ],
       "zgrada": "BW Iris",
       "struktura": "1.0",
@@ -94176,7 +94210,7 @@
     "688ec2b4976603e8": {
       "uid": "688ec2b4976603e8",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "77d12747986e088a",
@@ -94191,28 +94225,33 @@
         "6d1b019710e28a0e"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "last_seen_src": {
-        "4zida": "2026-12-23"
+        "4zida": "2026-12-23",
+        "halo": "2026-12-24"
       },
       "source_ids": {
-        "4zida": "4zida:6b29657f3e01c4144f0dcc6d"
+        "4zida": "4zida:6b29657f3e01c4144f0dcc6d",
+        "halo": "5425648171638"
       },
       "source_urls": [
-        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/jednosoban-stan/6b29657f3e01c4144f0dcc6d"
+        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/jednosoban-stan/6b29657f3e01c4144f0dcc6d",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/luxury-studio-in-belgrade-waterfront/5425648171638"
       ],
       "zgrada": "BW (neidentifikovano)",
       "struktura": "1.0",
       "str_label": "Garsonjera/Studio",
       "m2": 35.0,
-      "sprat": null,
-      "agencija": null,
-      "naslov": "Jednosoban stan za izdavanje, Beograd na vodi, 800€, 35m²",
+      "sprat": "XIX/22",
+      "agencija": "kuca_i_stan",
+      "naslov": "Luxury Studio in Belgrade Waterfront",
       "price_first": 800,
       "price_current": 800,
       "price_changes": [],
-      "days_listed": 1
+      "days_listed": 1,
+      "cena_m2": 23
     },
     "7cb4918ef65cf1f2": {
       "uid": "7cb4918ef65cf1f2",
@@ -94624,7 +94663,8 @@
       "price_first": 1250,
       "price_current": 1250,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "d11ffbe4ad4d975f": {
       "uid": "d11ffbe4ad4d975f",
@@ -94665,7 +94705,8 @@
       "price_first": 1800,
       "price_current": 1800,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "f7cb92277c430951": {
       "uid": "f7cb92277c430951",
@@ -94706,7 +94747,8 @@
       "price_first": 1400,
       "price_current": 1400,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 18
     },
     "e2856c31d7dbc4c9": {
       "uid": "e2856c31d7dbc4c9",
@@ -94747,7 +94789,8 @@
       "price_first": 1300,
       "price_current": 1300,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "04596da1bd9e05e5": {
       "uid": "04596da1bd9e05e5",
@@ -94788,7 +94831,8 @@
       "price_first": 4000,
       "price_current": 4000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 29
     },
     "e28208d4a66ce5cb": {
       "uid": "e28208d4a66ce5cb",
@@ -94829,7 +94873,8 @@
       "price_first": 1250,
       "price_current": 1250,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "1c2850d6a868bdca": {
       "uid": "1c2850d6a868bdca",
@@ -94899,7 +94944,8 @@
         "halo": "5425648180909"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70174/5425648180909?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70174/5425648180909?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-2370174/5425648180909?kid=1"
       ],
       "zgrada": "BW (neidentifikovano)",
       "struktura": "2.0",
@@ -94907,11 +94953,12 @@
       "m2": 56.0,
       "sprat": "III/8",
       "agencija": "beostan",
-      "naslov": "Centar - Beograd na Vodi BW #70174",
+      "naslov": "Centar - Beograd na Vodi BW #2370174",
       "price_first": 1250,
       "price_current": 1250,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     },
     "bfea5327c0e596ce": {
       "uid": "bfea5327c0e596ce",
@@ -94952,7 +94999,8 @@
       "price_first": 1300,
       "price_current": 1300,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "ae48ad1a1c1b1e7e": {
       "uid": "ae48ad1a1c1b1e7e",
@@ -94993,10 +95041,175 @@
       "price_first": 1800,
       "price_current": 1800,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 22
+    },
+    "45d321c41c6089c4": {
+      "uid": "45d321c41c6089c4",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "bc7c547e7c0cd696",
+      "fp_loose_all": [
+        "bc7c547e7c0cd696"
+      ],
+      "fp_nosprat": "f5ae35b10e17d416",
+      "fp_nosprat_all": [
+        "f5ae35b10e17d416"
+      ],
+      "fp_strict_all": [
+        "0c57fa814b7ebdb2"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-24"
+      },
+      "source_ids": {
+        "halo": "5425648184560"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-arcadia-pogled-na-reku/5425648184560?kid=4"
+      ],
+      "zgrada": "BW Arcadia",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 55.0,
+      "sprat": "V/23",
+      "agencija": "astranowa",
+      "naslov": "BW Arcadia, pogled na reku",
+      "price_first": 1400,
+      "price_current": 1400,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "7290512400bee0ed": {
+      "uid": "7290512400bee0ed",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "6f4fc1ed7cd4e8b5",
+      "fp_loose_all": [
+        "6f4fc1ed7cd4e8b5"
+      ],
+      "fp_nosprat": "3749980b8c68e0a7",
+      "fp_nosprat_all": [
+        "3749980b8c68e0a7"
+      ],
+      "fp_strict_all": [
+        "da1a87c52fb80f6f"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-24"
+      },
+      "source_ids": {
+        "halo": "5425648180910"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70174/5425648180910?kid=4"
+      ],
+      "zgrada": "BW (neidentifikovano)",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 56.0,
+      "sprat": "III/8",
+      "agencija": "beostan",
+      "naslov": "Centar - Beograd na Vodi BW #70174",
+      "price_first": 1250,
+      "price_current": 1250,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "e9d4136b0db0ed96": {
+      "uid": "e9d4136b0db0ed96",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "1e127d6232951dc8",
+      "fp_loose_all": [
+        "1e127d6232951dc8"
+      ],
+      "fp_nosprat": "d0bf7ac8ce00ab45",
+      "fp_nosprat_all": [
+        "d0bf7ac8ce00ab45"
+      ],
+      "fp_strict_all": [
+        "c768e29cf9a21ab2"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-24"
+      },
+      "source_ids": {
+        "halo": "5425648184571"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-iii-lux-garaza-2-0-id3753/5425648184571?kid=1"
+      ],
+      "zgrada": "BW Quartet 1",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 55.0,
+      "sprat": "VII/8",
+      "agencija": "Optimist",
+      "naslov": "BW Quartet III | Lux + Garaža | 2.0 ID#3753",
+      "price_first": 1300,
+      "price_current": 1300,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "eebb4af08106c047": {
+      "uid": "eebb4af08106c047",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "1c0c1eeed51d76ed",
+      "fp_loose_all": [
+        "1c0c1eeed51d76ed"
+      ],
+      "fp_nosprat": "8b725da1eefc0fda",
+      "fp_nosprat_all": [
+        "8b725da1eefc0fda"
+      ],
+      "fp_strict_all": [
+        "d0acb16d865f131b"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-24"
+      },
+      "source_ids": {
+        "halo": "5425648184566"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/predivan-trosoban-stan-sa-pogledom-na-grad-u/5425648184566?kid=1"
+      ],
+      "zgrada": "BW Aqua",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 80.0,
+      "sprat": "XII/23",
+      "agencija": "AtriumPropertyServices",
+      "naslov": "Predivan trosoban stan sa pogledom na grad u BW Aq",
+      "price_first": 1700,
+      "price_current": 1700,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-24T07:04:30.334025+00:00",
+  "updated_at": "2026-12-24T11:51:57.159067+00:00",
   "last_run": {
     "4zida": "2026-12-23",
     "nadjidom": "2026-12-20",
