@@ -3421,6 +3421,16 @@
           "date": "2026-12-25",
           "from": 516150,
           "to": 316000
+        },
+        {
+          "date": "2026-12-25",
+          "from": 316000,
+          "to": 516150
+        },
+        {
+          "date": "2026-12-25",
+          "from": 516150,
+          "to": 316000
         }
       ],
       "days_listed": 199,
@@ -10198,7 +10208,7 @@
     "e398c9c387d63775": {
       "uid": "e398c9c387d63775",
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "eeb5b3e4d55b1cb5",
@@ -10223,14 +10233,14 @@
       "m2": 88.0,
       "sprat": "/13",
       "agencija": "agencija-za-nekretnine-goxy",
-      "naslov": "Trosoban stan na prodaju, Vudroa Vilsona, 594.000€, 88m²",
+      "naslov": "Beograd, Beograd na vodi, Vudroa Vilsona",
       "price_first": 594000,
       "price_current": 594000,
       "price_changes": [],
       "days_listed": 199,
       "cena_m2": 6750,
       "last_seen_src": {
-        "halo": "2026-12-24",
+        "halo": "2026-12-25",
         "4zida": "2026-12-24"
       },
       "fp_nosprat_all": [
@@ -16377,7 +16387,7 @@
     "0864a5688e6946d7": {
       "uid": "0864a5688e6946d7",
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "5ab2d882e70f54a0",
@@ -16405,9 +16415,9 @@
       "m2": 77.0,
       "sprat": "IV/9",
       "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Nikolaja Kravcova, 390.000€, 77m²",
+      "naslov": "BW Q4 Trosoban stan sa parkingom 18m u ceni",
       "price_first": 381000,
-      "price_current": 390000,
+      "price_current": 417000,
       "price_changes": [
         {
           "date": "2026-07-13",
@@ -16548,13 +16558,18 @@
           "date": "2026-12-24",
           "from": 417000,
           "to": 390000
+        },
+        {
+          "date": "2026-12-25",
+          "from": 390000,
+          "to": 417000
         }
       ],
       "days_listed": 197,
-      "cena_m2": 5065,
+      "cena_m2": 5416,
       "deactivation_uncertain": true,
       "last_seen_src": {
-        "halo": "2026-12-24",
+        "halo": "2026-12-25",
         "4zida": "2026-12-24"
       },
       "fp_nosprat_all": [
@@ -88961,9 +88976,9 @@
     "aa1b55aebed6afad": {
       "uid": "aa1b55aebed6afad",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-23",
-      "is_active": false,
-      "deactivated_at": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "253d06291edfa842",
       "fp_loose_all": [
         "253d06291edfa842"
@@ -88979,7 +88994,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-23"
+        "halo": "2026-12-25"
       },
       "source_ids": {
         "halo": "5425648027439"
@@ -89550,9 +89565,9 @@
     "e9fe9b142f4424fd": {
       "uid": "e9fe9b142f4424fd",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-08",
-      "is_active": false,
-      "deactivated_at": "2026-12-10",
+      "last_seen": "2026-12-25",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "d14a86f18a873034",
       "fp_loose_all": [
         "d14a86f18a873034"
@@ -89569,13 +89584,14 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-08"
+        "halo": "2026-12-25"
       },
       "source_ids": {
         "halo": "5425648039863"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-nota-05-pogled-na-galeriju-garazno-mesto/5425648039863?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-nota-05-pogled-na-galeriju-garazno-mesto/5425648039863?kid=1",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-nota-05-pogled-na-galeriju-garazno-mesto/5425648039863?kid=4"
       ],
       "zgrada": "BW Nota",
       "struktura": "2.0",
@@ -89593,7 +89609,7 @@
           "to": 225000
         }
       ],
-      "days_listed": 15,
+      "days_listed": 30,
       "cena_m2": 4909
     },
     "f124082eb6291731": {
@@ -98520,10 +98536,11 @@
       "price_first": 420000,
       "price_current": 420000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 6694
     }
   },
-  "updated_at": "2026-12-25T07:02:50.666272+00:00",
+  "updated_at": "2026-12-25T11:44:21.251380+00:00",
   "last_run": {
     "4zida": "2026-12-24",
     "nadjidom": "2026-12-20",

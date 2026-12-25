@@ -38561,6 +38561,16 @@
           "date": "2026-12-25",
           "from": 2400,
           "to": 2500
+        },
+        {
+          "date": "2026-12-25",
+          "from": 2500,
+          "to": 2400
+        },
+        {
+          "date": "2026-12-25",
+          "from": 2400,
+          "to": 2500
         }
       ],
       "days_listed": 86,
@@ -41810,7 +41820,8 @@
         "d4e1db17fbc28513"
       ],
       "fp_strict_all": [
-        "f2f1c188f1975483"
+        "f2f1c188f1975483",
+        "5d5b9c847cc10005"
       ],
       "sources": [
         "4zida",
@@ -41836,14 +41847,20 @@
       "agencija": "beostan",
       "naslov": "Centar - Beograd na vodi BW #70109",
       "price_first": 1400,
-      "price_current": 1400,
-      "price_changes": [],
+      "price_current": 1300,
+      "price_changes": [
+        {
+          "date": "2026-12-25",
+          "from": 1400,
+          "to": 1300
+        }
+      ],
       "days_listed": 86,
       "fp_nosprat_all": [
         "3749980b8c68e0a7"
       ],
       "fp_nosprat": "3749980b8c68e0a7",
-      "cena_m2": 25
+      "cena_m2": 23
     },
     "cd027f1814861418": {
       "uid": "cd027f1814861418",
@@ -88067,7 +88084,8 @@
       ],
       "fp_strict_all": [
         "1a7a646538e9ebbf",
-        "c5bf325ce24fd70e"
+        "c5bf325ce24fd70e",
+        "a1a5123ec71ffc3e"
       ],
       "sources": [
         "halo",
@@ -88083,7 +88101,8 @@
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sensa-luksuzan-dvosoban-stan-sa-garaznim-m/5425648118926?kid=1",
-        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6b1ac28bf5e259e05c083956"
+        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6b1ac28bf5e259e05c083956",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sensa-luksuzan-dvosoban-stan-sa-garaznim-m/5425648118926?kid=4"
       ],
       "zgrada": "BW Sensa",
       "struktura": "2.0",
@@ -88093,16 +88112,21 @@
       "agencija": "Exporealestate",
       "naslov": "Bw Sensa | Luksuzan dvosoban stan sa garažnim mest",
       "price_first": 1600,
-      "price_current": 1500,
+      "price_current": 1400,
       "price_changes": [
         {
           "date": "2026-12-25",
           "from": 1600,
           "to": 1500
+        },
+        {
+          "date": "2026-12-25",
+          "from": 1500,
+          "to": 1400
         }
       ],
       "days_listed": 15,
-      "cena_m2": 26
+      "cena_m2": 25
     },
     "f89d54112d7caf0c": {
       "uid": "f89d54112d7caf0c",
@@ -88249,7 +88273,8 @@
         "7ea6dcdb195d5b7a"
       ],
       "fp_strict_all": [
-        "0fd5dce442f51589"
+        "0fd5dce442f51589",
+        "76b369fa83559c75"
       ],
       "sources": [
         "halo",
@@ -88275,10 +88300,16 @@
       "agencija": "SonataProperties",
       "naslov": "Bw Perla, 1 Bedroom",
       "price_first": 2700,
-      "price_current": 2700,
-      "price_changes": [],
+      "price_current": 2500,
+      "price_changes": [
+        {
+          "date": "2026-12-25",
+          "from": 2700,
+          "to": 2500
+        }
+      ],
       "days_listed": 15,
-      "cena_m2": 38
+      "cena_m2": 35
     },
     "e5a9a496da90b0ce": {
       "uid": "e5a9a496da90b0ce",
@@ -93201,7 +93232,8 @@
         "halo": "5425648170580"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70158/5425648170580?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70158/5425648170580?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70158/5425648170580?kid=4"
       ],
       "zgrada": "BW (neidentifikovano)",
       "struktura": "2.0",
@@ -93231,7 +93263,8 @@
         "fe64e6900a517dd8"
       ],
       "fp_strict_all": [
-        "2f7138c466bde3a3"
+        "2f7138c466bde3a3",
+        "9af2a4cceff62211"
       ],
       "sources": [
         "halo",
@@ -93257,10 +93290,16 @@
       "agencija": "Leverage",
       "naslov": "Pet Friendly, Bw Parkview, 57 m2",
       "price_first": 1400,
-      "price_current": 1400,
-      "price_changes": [],
+      "price_current": 1300,
+      "price_changes": [
+        {
+          "date": "2026-12-25",
+          "from": 1400,
+          "to": 1300
+        }
+      ],
       "days_listed": 3,
-      "cena_m2": 25
+      "cena_m2": 23
     },
     "4734812c23e5c498": {
       "uid": "4734812c23e5c498",
@@ -93370,7 +93409,8 @@
         "fe64e6900a517dd8"
       ],
       "fp_strict_all": [
-        "2f7138c466bde3a3"
+        "2f7138c466bde3a3",
+        "9af2a4cceff62211"
       ],
       "sources": [
         "halo"
@@ -93392,10 +93432,16 @@
       "agencija": "eminent-nekretnine",
       "naslov": "BW Parkview, novogradnja, garaža, ID 26392",
       "price_first": 1400,
-      "price_current": 1400,
-      "price_changes": [],
+      "price_current": 1300,
+      "price_changes": [
+        {
+          "date": "2026-12-25",
+          "from": 1400,
+          "to": 1300
+        }
+      ],
       "days_listed": 3,
-      "cena_m2": 25
+      "cena_m2": 23
     },
     "9ff41be23dd2e5d3": {
       "uid": "9ff41be23dd2e5d3",
@@ -93500,7 +93546,8 @@
         "fe64e6900a517dd8"
       ],
       "fp_strict_all": [
-        "2f7138c466bde3a3"
+        "2f7138c466bde3a3",
+        "9af2a4cceff62211"
       ],
       "sources": [
         "halo"
@@ -93522,10 +93569,16 @@
       "agencija": "Exporealestate",
       "naslov": "Bw Parkview | Atraktivan dvosoban stan, 57 m²",
       "price_first": 1400,
-      "price_current": 1400,
-      "price_changes": [],
+      "price_current": 1300,
+      "price_changes": [
+        {
+          "date": "2026-12-25",
+          "from": 1400,
+          "to": 1300
+        }
+      ],
       "days_listed": 3,
-      "cena_m2": 25
+      "cena_m2": 23
     },
     "a438ddd0673c3844": {
       "uid": "a438ddd0673c3844",
@@ -93888,7 +93941,8 @@
         "b5881a122e9a08fe"
       ],
       "fp_strict_all": [
-        "4af727e116eed768"
+        "4af727e116eed768",
+        "4b0fb80af6654a08"
       ],
       "sources": [
         "halo"
@@ -93910,10 +93964,16 @@
       "agencija": null,
       "naslov": "Beograd na vodi |57 m²| Garaža|Pet friendly",
       "price_first": 1400,
-      "price_current": 1400,
-      "price_changes": [],
+      "price_current": 1300,
+      "price_changes": [
+        {
+          "date": "2026-12-25",
+          "from": 1400,
+          "to": 1300
+        }
+      ],
       "days_listed": 2,
-      "cena_m2": 25
+      "cena_m2": 23
     },
     "31e3bf26c715abfd": {
       "uid": "31e3bf26c715abfd",
@@ -96024,7 +96084,8 @@
       "price_first": 1500,
       "price_current": 1500,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 27
     },
     "806ff2f53b9645de": {
       "uid": "806ff2f53b9645de",
@@ -96065,7 +96126,8 @@
       "price_first": 1200,
       "price_current": 1200,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     },
     "4278b80f07f97ef5": {
       "uid": "4278b80f07f97ef5",
@@ -96106,7 +96168,8 @@
       "price_first": 1400,
       "price_current": 1400,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 26
     },
     "e809eeda3053a901": {
       "uid": "e809eeda3053a901",
@@ -96147,10 +96210,93 @@
       "price_first": 850,
       "price_current": 850,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 27
+    },
+    "4abba30a00060a19": {
+      "uid": "4abba30a00060a19",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "4e7042cc072dac2d",
+      "fp_loose_all": [
+        "4e7042cc072dac2d"
+      ],
+      "fp_nosprat": "33bd60e2af62f233",
+      "fp_nosprat_all": [
+        "33bd60e2af62f233"
+      ],
+      "fp_strict_all": [
+        "5cdad1cb19966bca"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-25"
+      },
+      "source_ids": {
+        "halo": "5425648190819"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera-namesten-stan-sa-pogledom-na-park/5425648190819?kid=4"
+      ],
+      "zgrada": "BW Libera",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 53.35,
+      "sprat": "V/16",
+      "agencija": "Vesnarb1",
+      "naslov": "BW Libera | Namešten stan sa pogledom na park",
+      "price_first": 1500,
+      "price_current": 1500,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "d7f73900fc2ff7bd": {
+      "uid": "d7f73900fc2ff7bd",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "b66e295b116e8441",
+      "fp_loose_all": [
+        "b66e295b116e8441"
+      ],
+      "fp_nosprat": "392bee405b9d1098",
+      "fp_nosprat_all": [
+        "392bee405b9d1098"
+      ],
+      "fp_strict_all": [
+        "85cfde1427295a03"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-25"
+      },
+      "source_ids": {
+        "halo": "5425648186391"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-nika-79m2-vlll-cg-3-0-garaza/5425648186391?kid=4"
+      ],
+      "zgrada": "BW Nika",
+      "struktura": "3.0",
+      "str_label": "Trosoban",
+      "m2": 79.0,
+      "sprat": "VIII/18",
+      "agencija": "kvadratic.doo",
+      "naslov": "BW Nika, 79m2, Vlll, CG, 3.0, Garaža",
+      "price_first": 1500,
+      "price_current": 1500,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-25T07:04:35.995489+00:00",
+  "updated_at": "2026-12-25T11:46:00.166744+00:00",
   "last_run": {
     "4zida": "2026-12-24",
     "nadjidom": "2026-12-20",
