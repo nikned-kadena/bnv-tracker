@@ -4665,7 +4665,7 @@
     "5cf485450670c823": {
       "uid": "5cf485450670c823",
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "b6cdfd19b44749c2",
@@ -4679,7 +4679,7 @@
         "nadjidom"
       ],
       "source_ids": {
-        "halo": "5425647060914",
+        "halo": "5425647084584",
         "4zida": "4zida:69ea149c79492d94150a9fae",
         "nadjidom": "nadjidom:2282084"
       },
@@ -4693,9 +4693,9 @@
       "struktura": "4.0",
       "str_label": "Četvorosoban",
       "m2": 118.0,
-      "sprat": "8",
-      "agencija": "Borović Nekretnine ",
-      "naslov": "Četvorosoban stan na prodaju, Beograd na vodi, 569.900€, 118m²",
+      "sprat": "VIII/23",
+      "agencija": "BorovicNekretnine",
+      "naslov": "BW Aurora , 118m2 , luksuzno opremljen",
       "price_first": 590000,
       "price_current": 569900,
       "price_changes": [
@@ -4708,7 +4708,7 @@
       "days_listed": 203,
       "cena_m2": 4830,
       "last_seen_src": {
-        "halo": "2026-09-30",
+        "halo": "2026-12-29",
         "4zida": "2026-12-28",
         "nadjidom": "2026-12-03"
       },
@@ -8600,7 +8600,8 @@
       "fp_loose": "450c679e45f7e889",
       "fp_strict_all": [
         "d4cad037ed4facc8",
-        "d4fa624a84cef8d3"
+        "d4fa624a84cef8d3",
+        "d5b74dfa3fcf8c53"
       ],
       "sources": [
         "halo"
@@ -8609,7 +8610,8 @@
         "halo": "5425645798776"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/opremljen-stan-bw-residences-121m2/5425645798776?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/opremljen-stan-bw-residences-121m2/5425645798776?kid=1",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-residences-lux-3-0-121m2/5425645798776?kid=1"
       ],
       "zgrada": "BW Residences",
       "struktura": "3.0",
@@ -8617,12 +8619,18 @@
       "m2": 121.0,
       "sprat": "XV/20",
       "agencija": "PremiumRealEstate",
-      "naslov": "Opremljen stan, Bw Residences, 121m2",
+      "naslov": "Bw Residences,lux, 3.0, 121m2",
       "price_first": 839000,
-      "price_current": 839000,
-      "price_changes": [],
+      "price_current": 725000,
+      "price_changes": [
+        {
+          "date": "2026-12-29",
+          "from": 839000,
+          "to": 725000
+        }
+      ],
       "days_listed": 203,
-      "cena_m2": 6934,
+      "cena_m2": 5992,
       "last_seen_src": {
         "halo": "2026-12-29"
       },
@@ -16074,7 +16082,7 @@
       "agencija": "SonataProperties",
       "naslov": "Luksuzan 3.0 stan od 137m2, Bw Terraces",
       "price_first": 1250000,
-      "price_current": 1300000,
+      "price_current": 1250000,
       "price_changes": [
         {
           "date": "2026-09-06",
@@ -16095,10 +16103,15 @@
           "date": "2026-12-03",
           "from": 1500000,
           "to": 1300000
+        },
+        {
+          "date": "2026-12-29",
+          "from": 1300000,
+          "to": 1250000
         }
       ],
       "days_listed": 202,
-      "cena_m2": 9489,
+      "cena_m2": 9124,
       "last_seen_src": {
         "halo": "2026-12-29",
         "4zida": "2026-12-28"
@@ -23423,7 +23436,8 @@
         "ce2774921c297ff2",
         "2ce81a6212b04130",
         "648f9dd46f3c662e",
-        "b4024ee95bdf122f"
+        "b4024ee95bdf122f",
+        "3f587d9ecd35fbf7"
       ],
       "sources": [
         "halo",
@@ -23438,7 +23452,8 @@
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-quartet4-pogled-na-kulu/5425646300512?kid=1",
         "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6acf8efea2d755537a073f25",
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-quartet-2-bedrooms-parking/5425646300512?kid=4",
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-quartet-2-bedrooms-parking/5425646300512?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-quartet-2-bedrooms-parking/5425646300512?kid=1",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-quartet-4-3-0-top-cena/5425646300512?kid=4"
       ],
       "zgrada": "BW Quartet 4",
       "struktura": "3.0",
@@ -23446,7 +23461,7 @@
       "m2": 78.0,
       "sprat": "IV/8",
       "agencija": "SonataProperties",
-      "naslov": "Bw Quartet, 2 Bedrooms, Parking",
+      "naslov": "Bw Quartet 4 3.0 Top Cena",
       "price_first": 352000,
       "price_current": 337000,
       "price_changes": [
@@ -25269,7 +25284,7 @@
     "c3ec0052f55867ec": {
       "uid": "c3ec0052f55867ec",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "91253680c336b1c4",
@@ -25297,12 +25312,12 @@
       "zgrada": "BW St. Regis",
       "struktura": "2.0",
       "str_label": "Dvosoban",
-      "m2": 62.0,
+      "m2": 61.65,
       "sprat": null,
       "agencija": "KADENASothebys",
-      "naslov": "Dvosoban stan na prodaju, Beograd na vodi, 595.000€, 62m²",
+      "naslov": "Dvosoban| BW St. Regis | Pogled na reku",
       "price_first": 599000,
-      "price_current": 595000,
+      "price_current": 585000,
       "price_changes": [
         {
           "date": "2026-09-30",
@@ -25623,13 +25638,18 @@
           "date": "2026-12-18",
           "from": 604000,
           "to": 595000
+        },
+        {
+          "date": "2026-12-29",
+          "from": 595000,
+          "to": 585000
         }
       ],
       "days_listed": 187,
-      "cena_m2": 9597,
+      "cena_m2": 9489,
       "deactivation_uncertain": true,
       "last_seen_src": {
-        "halo": "2026-11-24",
+        "halo": "2026-12-29",
         "4zida": "2026-12-28"
       },
       "fp_nosprat_all": [
@@ -92420,13 +92440,15 @@
       ],
       "fp_nosprat": "24846e87938fd668",
       "fp_nosprat_all": [
-        "24846e87938fd668"
+        "24846e87938fd668",
+        "5b930d26aa973a38"
       ],
       "fp_strict_all": [
         "4e760fdab1142971",
         "4b09cd056aaa6696",
         "9f2487a4eba0c73e",
-        "d2ce9f415736cc49"
+        "d2ce9f415736cc49",
+        "f2eebdb707376b04"
       ],
       "sources": [
         "halo",
@@ -92450,7 +92472,7 @@
       "zgrada": "BW Perla",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
-      "m2": 146.42,
+      "m2": 147.42,
       "sprat": "VII/25",
       "agencija": "SonataProperties",
       "naslov": "Bw Perla - Izuzetan 4.0 Stan",
@@ -92654,7 +92676,7 @@
         }
       ],
       "days_listed": 26,
-      "cena_m2": 5976
+      "cena_m2": 5935
     },
     "7b7f9a8b51978a82": {
       "uid": "7b7f9a8b51978a82",
@@ -99591,10 +99613,11 @@
       "price_first": 690000,
       "price_current": 690000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 6031
     }
   },
-  "updated_at": "2026-12-29T07:03:00.556514+00:00",
+  "updated_at": "2026-12-29T12:56:58.758794+00:00",
   "last_run": {
     "4zida": "2026-12-28",
     "nadjidom": "2026-12-20",
