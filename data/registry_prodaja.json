@@ -73225,7 +73225,8 @@
         "371ce8fa35494379"
       ],
       "fp_strict_all": [
-        "d88ee3147718d2cf"
+        "d88ee3147718d2cf",
+        "e59667145b2d1f21"
       ],
       "sources": [
         "halo"
@@ -73248,10 +73249,16 @@
       "agencija": "PremiumRealEstate",
       "naslov": "Beograd na vodi, Bw Iris, 79m2",
       "price_first": 369000,
-      "price_current": 369000,
-      "price_changes": [],
+      "price_current": 364000,
+      "price_changes": [
+        {
+          "date": "2026-12-30",
+          "from": 369000,
+          "to": 364000
+        }
+      ],
       "days_listed": 84,
-      "cena_m2": 4674
+      "cena_m2": 4611
     },
     "276ed7fe9ebc9469": {
       "uid": "276ed7fe9ebc9469",
@@ -85156,7 +85163,8 @@
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-quartet-4-trosoban-stan-nov-neuseljavan-id/5425647936729?kid=1",
         "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6aedad0fe9ae2666a30e2b76",
-        "https://www.nadjidom.com/sr/details/2374378/Beograd-Savski+Venac-Beograd+na+vodi-Prodaja-Stan.html"
+        "https://www.nadjidom.com/sr/details/2374378/Beograd-Savski+Venac-Beograd+na+vodi-Prodaja-Stan.html",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-quartet-4-trosoban-stan-nov-neuseljavan-id/5425647936729?kid=4"
       ],
       "zgrada": "BW Quartet 4",
       "struktura": "3.0",
@@ -99879,7 +99887,8 @@
       "price_first": 270000,
       "price_current": 270000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4904
     },
     "9129771005572c9e": {
       "uid": "9129771005572c9e",
@@ -99963,10 +99972,11 @@
       "price_first": 460000,
       "price_current": 460000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 6985
     }
   },
-  "updated_at": "2026-12-30T07:02:53.958783+00:00",
+  "updated_at": "2026-12-30T12:08:14.305596+00:00",
   "last_run": {
     "4zida": "2026-12-29",
     "nadjidom": "2026-12-20",
