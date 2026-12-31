@@ -1,24 +1,13 @@
 {
   "mode": "renta",
   "source": "4zida",
-  "date": "2026-12-30",
-  "scraped_at": "2026-12-30",
+  "date": "2026-12-31",
+  "scraped_at": "2026-12-31",
   "total_raw": 393,
-  "total_unique": 303,
-  "total_dups": 90,
-  "diff_new": [
-    "254586b0852c5111",
-    "3b436d9fae6a3e8f",
-    "9aa5a2434f44d189",
-    "8cdae77ed3a00b48"
-  ],
-  "diff_removed": [
-    "6e98679e11292066",
-    "065d7fbfa97d4111",
-    "17e2ab5806961bcf",
-    "31e3bf26c715abfd",
-    "42ca039223e153a2"
-  ],
+  "total_unique": 302,
+  "total_dups": 91,
+  "diff_new": [],
+  "diff_removed": [],
   "listings": [
     {
       "id": "9e4e3e5c28edc437",
@@ -37,11 +26,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 15000,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|144.0|15000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -65,7 +54,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -80,7 +69,7 @@
     {
       "id": "1f7ee9acf33ca6e7",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi---lux-stan-na-odlicnoj-lokaci/5425644256265?kid=3",
-      "naslov": "Dvosoban stan za izdavanje, Sarajevska, 900€, 50m²",
+      "naslov": "Beograd na vodi - LUX stan na odličnoj lokaciji",
       "zgrada": "BW (neidentifikovano)",
       "agencija": null,
       "struktura": "2.0",
@@ -93,11 +82,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 799,
       "promena_cene_pct": 12.6,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|50.0|900",
       "zgrada_izvor": "opis",
       "agencija_izvor": null,
@@ -121,7 +110,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 9900,
       "promena_cene_pct": -10.1,
       "first_seen": "2026-06-09",
@@ -149,7 +138,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -164,7 +153,7 @@
     {
       "id": "e09feea6ea150870",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-4-0-2-garazna---bw-terra/5425643061118?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Hercegovačka, 2.300€, 110m²",
+      "naslov": "Lux 4.0 / 2 garazna - BW Terra",
       "zgrada": "BW Terra",
       "agencija": "Beba Real Estate",
       "struktura": "4.0",
@@ -177,23 +166,22 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Terra|110.0|2300",
-      "zgrada_izvor": "naslov_url",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
-      "zgrada_orig": "BW Terra",
       "cena_m2_sumnjiva": false
     },
     {
       "id": "a1ed7ebbd1e01fc5",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdavanje-luksuznog-stana-u-bw-3-0---terraces/5425642186797?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Hercegovačka, 2.800€, 105m²",
+      "naslov": "Izdavanje luksuznog stana u BW/ 3.0 - Terraces",
       "zgrada": "BW Terraces",
       "agencija": "Beba Real Estate",
       "struktura": "3.0",
@@ -206,13 +194,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Terraces|105.0|2800",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -221,7 +209,7 @@
     {
       "id": "59d176ac8b26b6be",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/best-selection-of-exclusive-homes-properties/5425644581698?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.800€, 72m²",
+      "naslov": "Best selection of exclusive homes & properties",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beba Real Estate",
       "struktura": "3.0",
@@ -234,11 +222,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|72.0|1800",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -249,7 +237,7 @@
     {
       "id": "5135a96a7febd7f8",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/first-line-riverfront-living-in-belgradewater/5425646965694?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Hercegovačka, 3.500€, 124m²",
+      "naslov": "First-line riverfront living in BelgradeWaterfront",
       "zgrada": "BW Perla",
       "agencija": "Beba Real Estate",
       "struktura": "4.0",
@@ -262,11 +250,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 3000,
       "promena_cene_pct": 16.7,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Perla|124.0|3500",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -290,7 +278,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 2500,
       "promena_cene_pct": -8.0,
       "first_seen": "2026-06-09",
@@ -306,7 +294,7 @@
     {
       "id": "5aed65536a0a641b",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/one-of-a-kind---2-bdrms-pool--gym--60sqm-terr/5425645670246?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Hercegovačka, 3.500€, 140m²",
+      "naslov": "One of a kind - 2 bdrms-pool- gym- 60sqm terrace",
       "zgrada": "BW Residences",
       "agencija": "Beba Real Estate",
       "struktura": "3.0",
@@ -319,11 +307,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Residences|140.0|3500",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -348,7 +336,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -377,7 +365,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -405,7 +393,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -433,7 +421,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -461,7 +449,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 2500,
       "promena_cene_pct": -8.0,
       "first_seen": "2026-06-09",
@@ -489,7 +477,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -504,26 +492,26 @@
     {
       "id": "11c9f44127a2595d",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-libera---trosoban-stan-za-pp-sa-pogledom-n/5425646410234?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 1.400€, 80m²",
+      "naslov": "BW Libera - trosoban stan za pp sa pogledom na par",
       "zgrada": "BW Libera",
       "agencija": "Atrium",
       "struktura": "3.0",
       "str_label": "Trosoban",
-      "m2": 80.0,
+      "m2": 80.33,
       "cena": 1400,
-      "cena_m2": 18,
+      "cena_m2": 17,
       "sprat": "IV",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Libera|80.0|1400",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Libera|80.33|1400",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -546,7 +534,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 8500,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -561,7 +549,7 @@
     {
       "id": "1e466826dbe813ed",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar-beograd-na-vodi-komplex-apartmana-id13/5425645277024?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Koče Popovića, 700€, 42m²",
+      "naslov": "Centar,Beograd na vodi, komplex apartmana ID#16208",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Art Nekretnine",
       "struktura": "2.0",
@@ -575,11 +563,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 700,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|42.0|700",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -590,7 +578,7 @@
     {
       "id": "14cd92cf7af209da",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar-beograd-na-vodi-komplex-apartmana-id89/5425644861193?kid=1",
-      "naslov": "Dvoiposoban stan za izdavanje, Koče Popovića, 800€, 47m²",
+      "naslov": "Centar,Beograd na vodi, komplex apartmana ID#8961",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Art Nekretnine",
       "struktura": "2.5",
@@ -603,11 +591,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 800,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|47.0|800",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -618,7 +606,7 @@
     {
       "id": "3020874a1c62be2f",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces---luxury-living-with-a-riverfront/5425642026511?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Hercegovačka, 3.000€, 110m²",
+      "naslov": "BW Terraces - Luxury Living with a Riverfront View",
       "zgrada": "BW Terraces",
       "agencija": "Beba Real Estate",
       "struktura": "3.0",
@@ -631,13 +619,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Terraces|110.0|3000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -659,7 +647,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -688,7 +676,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
@@ -716,7 +704,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 1100,
       "promena_cene_pct": 27.3,
       "first_seen": "2026-06-09",
@@ -732,7 +720,7 @@
     {
       "id": "81badfee9e34688f",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/exclusive-apartment-in-bw-residences-45m2-ter/5425635616381?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Hercegovačka, 2.500€, 124m²",
+      "naslov": "Exclusive apartment in BW Residences /45m2 terrace",
       "zgrada": "BW Residences",
       "agencija": "Beba Real Estate",
       "struktura": "3.0",
@@ -745,17 +733,16 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 204,
+      "dana_na_trzistu": 205,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-06-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Residences|124.0|2500",
-      "zgrada_izvor": "naslov_url",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
-      "zgrada_orig": "BW Residences",
       "cena_m2_sumnjiva": false
     },
     {
@@ -774,7 +761,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 203,
+      "dana_na_trzistu": 204,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-06-10",
@@ -790,26 +777,26 @@
     {
       "id": "828c6fad8bb17c52",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-penthouse-sa-pogledom/5425647138398?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.200€, 60m²",
-      "zgrada": "BW Metropolitan",
+      "naslov": "Bw Eden, 1 Bedroom, Parking",
+      "zgrada": "BW Eden",
       "agencija": "Sonata Properties",
       "struktura": "2.0",
       "str_label": "Dvosoban",
-      "m2": 60.0,
-      "cena": 1200,
-      "cena_m2": 20,
+      "m2": 55.0,
+      "cena": 1300,
+      "cena_m2": 24,
       "sprat": "I",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 202,
+      "dana_na_trzistu": 203,
       "prva_cena": 1400,
-      "promena_cene_pct": -14.3,
+      "promena_cene_pct": -7.1,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Metropolitan|60.0|1200",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Eden|55.0|1300",
+      "zgrada_izvor": "ispravljeno",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -832,7 +819,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 200,
+      "dana_na_trzistu": 201,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-06-13",
@@ -860,7 +847,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 197,
+      "dana_na_trzistu": 198,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-06-16",
@@ -889,7 +876,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 196,
+      "dana_na_trzistu": 197,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-06-17",
@@ -918,7 +905,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 195,
+      "dana_na_trzistu": 196,
       "prva_cena": 1250,
       "promena_cene_pct": null,
       "first_seen": "2026-06-18",
@@ -933,26 +920,26 @@
     {
       "id": "2bea414dac3b5f15",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/stan-u-kuli-beograd-st-regis/5425647297687?kid=3",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 5.500€, 88m²",
+      "naslov": "Trosoban | BW St. Regis | Panoramski pogled",
       "zgrada": "BW St. Regis",
       "agencija": "Kadena Sotheby's",
       "struktura": "2.0",
       "str_label": "Dvosoban",
-      "m2": 88.0,
-      "cena": 5500,
-      "cena_m2": 62,
+      "m2": 87.61,
+      "cena": 4000,
+      "cena_m2": 46,
       "sprat": "XXIII",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 195,
+      "dana_na_trzistu": 196,
       "prva_cena": 5000,
-      "promena_cene_pct": 10.0,
+      "promena_cene_pct": -20.0,
       "first_seen": "2026-06-18",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW St. Regis|88.0|5500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW St. Regis|87.61|4000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -961,27 +948,27 @@
     {
       "id": "f4447e68fb5aabc4",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/3-0-kula-beograd-st-regis/5425647005083?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 5.500€, 90m²",
+      "naslov": "3.0, Kula Beograd (St. Regis)",
       "zgrada": "BW St. Regis",
       "agencija": "Europolis Nekretnine",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 90.0,
-      "cena": 5500,
-      "cena_m2": 61,
+      "cena": 4000,
+      "cena_m2": 44,
       "sprat": "23",
       "izvori": [
         "halo",
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 191,
+      "dana_na_trzistu": 192,
       "prva_cena": 5000,
-      "promena_cene_pct": 10.0,
+      "promena_cene_pct": -20.0,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW St. Regis|90.0|5500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW St. Regis|90.0|4000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1003,7 +990,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 187,
+      "dana_na_trzistu": 188,
       "prva_cena": 1100,
       "promena_cene_pct": 13.6,
       "first_seen": "2026-06-26",
@@ -1019,7 +1006,7 @@
     {
       "id": "a4c7f0a15e439a83",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-residence-teretana-bazen-spa-odmah-useljiv/5425646951476?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Hercegovačka, 1.900€, 63m²",
+      "naslov": "BW Residence, teretana, bazen, spa, odmah useljiv.",
       "zgrada": "BW Residences",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -1032,13 +1019,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 179,
+      "dana_na_trzistu": 180,
       "prva_cena": 1900,
       "promena_cene_pct": null,
       "first_seen": "2026-07-04",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Residences|63.0|1900",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1061,7 +1048,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 176,
+      "dana_na_trzistu": 177,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-07-07",
@@ -1089,11 +1076,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 174,
+      "dana_na_trzistu": 175,
       "prva_cena": 3200,
       "promena_cene_pct": null,
       "first_seen": "2026-07-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|62.0|3200",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1104,7 +1091,7 @@
     {
       "id": "acc0d14cc1e5e481",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-perla---postanite-prvi-zakupac-trosobnog-s/5425647406454?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Hercegovacka, 4.000€, 119m²",
+      "naslov": "BW Perla- Luksuzni stan",
       "zgrada": "BW Perla",
       "agencija": "8 Rooms",
       "struktura": "3.0",
@@ -1117,13 +1104,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 169,
+      "dana_na_trzistu": 170,
       "prva_cena": 4500,
       "promena_cene_pct": -11.1,
       "first_seen": "2026-07-14",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Perla|119.0|4000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1145,7 +1132,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 165,
+      "dana_na_trzistu": 166,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-07-18",
@@ -1174,11 +1161,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 162,
+      "dana_na_trzistu": 163,
       "prva_cena": 1000,
       "promena_cene_pct": -30.0,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|35.0|700",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -1202,7 +1189,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 162,
+      "dana_na_trzistu": 163,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-07-21",
@@ -1217,7 +1204,7 @@
     {
       "id": "2822e6780d23cf31",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-4-0-stan-2-garazna-mesta-bw-id-3619/5425645805837?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Luke Ćelovića Trebinjca, 3.000€, 121m²",
+      "naslov": "Lux 4.0 stan, 2 garažna mesta, BW, ID 3619",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Symbol Properties",
       "struktura": "4.0",
@@ -1231,11 +1218,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 154,
+      "dana_na_trzistu": 155,
       "prva_cena": 3100,
       "promena_cene_pct": -3.2,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|121.0|3000",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -1260,7 +1247,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 154,
+      "dana_na_trzistu": 155,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-07-29",
@@ -1275,7 +1262,7 @@
     {
       "id": "7273eb6ab391529c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-68327/5425647444226?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Luke Celovica Trebinjca, 2.500€, 90m²",
+      "naslov": "Centar - Beograd na vodi BW #69977",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "3.0",
@@ -1288,11 +1275,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 154,
+      "dana_na_trzistu": 155,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|90.0|2500",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -1316,7 +1303,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 152,
+      "dana_na_trzistu": 153,
       "prva_cena": 1200,
       "promena_cene_pct": 8.3,
       "first_seen": "2026-07-31",
@@ -1331,7 +1318,7 @@
     {
       "id": "9b66cf10959a73fc",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-residences-lux-pristup-bazenu-i-teretani/5425647456396?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 2.100€, 89m²",
+      "naslov": "Bw Eterna, 2 Bedrooms",
       "zgrada": "BW Eterna",
       "agencija": "Sonata Properties",
       "struktura": "2.0",
@@ -1344,13 +1331,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 151,
+      "dana_na_trzistu": 152,
       "prva_cena": 2500,
       "promena_cene_pct": -16.0,
       "first_seen": "2026-08-01",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Eterna|89.0|2100",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "ispravljeno",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1373,11 +1360,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 145,
+      "dana_na_trzistu": 146,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-08-07",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Eterna|77.0|1700",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1388,7 +1375,7 @@
     {
       "id": "f93cb09a7652dd14",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces-pogled-na-reku-dva-garazna-id4805/5425647493108?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Hercegovačka, 4.900€, 136m²",
+      "naslov": "BW Terraces, pogled na reku, dva garažna ID#4805",
       "zgrada": "BW Terraces",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -1401,13 +1388,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 145,
+      "dana_na_trzistu": 146,
       "prva_cena": 4900,
       "promena_cene_pct": null,
       "first_seen": "2026-08-07",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Terraces|136.0|4900",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1429,7 +1416,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 130,
+      "dana_na_trzistu": 131,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-08-22",
@@ -1444,26 +1431,26 @@
     {
       "id": "22943b43badb8698",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-aria-trosoban-odmah-useljiv/5425647595381?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 3.500€, 138m²",
+      "naslov": "Bw Aria 4.0, Odmah Useljiv",
       "zgrada": "BW Aria",
       "agencija": "Sonata Properties",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 138.0,
-      "cena": 3500,
-      "cena_m2": 25,
+      "cena": 2950,
+      "cena_m2": 21,
       "sprat": "XII",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 122,
+      "dana_na_trzistu": 123,
       "prva_cena": 2000,
-      "promena_cene_pct": 75.0,
+      "promena_cene_pct": 47.5,
       "first_seen": "2026-08-30",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Aria|138.0|3500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Aria|138.0|2950",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1485,7 +1472,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 120,
+      "dana_na_trzistu": 121,
       "prva_cena": 2000,
       "promena_cene_pct": -5.0,
       "first_seen": "2026-09-01",
@@ -1514,7 +1501,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 118,
+      "dana_na_trzistu": 119,
       "prva_cena": 2950,
       "promena_cene_pct": -8.5,
       "first_seen": "2026-09-03",
@@ -1542,7 +1529,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 118,
+      "dana_na_trzistu": 119,
       "prva_cena": 500,
       "promena_cene_pct": 30.0,
       "first_seen": "2026-09-03",
@@ -1571,11 +1558,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 118,
+      "dana_na_trzistu": 119,
       "prva_cena": 600,
       "promena_cene_pct": null,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|32.0|600",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -1586,7 +1573,7 @@
     {
       "id": "64e1e3de46553463",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/privatna-basta-sa-pogledom-na-reku-u-bw-resid/5425647631804?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 3.500€, 147m²",
+      "naslov": "Privatna bašta sa pogledom na reku u BW Residences",
       "zgrada": "BW Residences",
       "agencija": "Atrium",
       "struktura": "3.0",
@@ -1599,13 +1586,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 115,
+      "dana_na_trzistu": 116,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Residences|147.0|3500",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1614,12 +1601,12 @@
     {
       "id": "a2a56745494da743",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/najatraktivniji-stan-sa-panoramskim-pogledom/5425647064073?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 4.000€, 98m²",
+      "naslov": "Predivna terasa u Kuli Beograd",
       "zgrada": "BW St. Regis",
       "agencija": "Atrium",
       "struktura": "3.0",
       "str_label": "Trosoban",
-      "m2": 98.0,
+      "m2": 98.37,
       "cena": 4000,
       "cena_m2": 41,
       "sprat": null,
@@ -1627,12 +1614,12 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 115,
+      "dana_na_trzistu": 116,
       "prva_cena": 4300,
       "promena_cene_pct": -7.0,
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW St. Regis|98.0|4000",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW St. Regis|98.37|4000",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -1655,7 +1642,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 112,
+      "dana_na_trzistu": 113,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-09-09",
@@ -1684,7 +1671,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 106,
+      "dana_na_trzistu": 107,
       "prva_cena": 15000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-15",
@@ -1712,7 +1699,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 105,
+      "dana_na_trzistu": 106,
       "prva_cena": 8300,
       "promena_cene_pct": -9.6,
       "first_seen": "2026-09-16",
@@ -1740,7 +1727,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 103,
+      "dana_na_trzistu": 104,
       "prva_cena": 1600,
       "promena_cene_pct": 25.0,
       "first_seen": "2026-09-18",
@@ -1768,7 +1755,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 102,
+      "dana_na_trzistu": 103,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-19",
@@ -1783,25 +1770,25 @@
     {
       "id": "e5da408e3287cc53",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkiview-izdavanje/5425647701065",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.400€, 57m²",
+      "naslov": "BW Parkiview izdavanje sa garaznim mestom",
       "zgrada": "BW Parkview",
       "agencija": "Victoria Nekretnine",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 57.0,
-      "cena": 1400,
-      "cena_m2": 25,
+      "cena": 1300,
+      "cena_m2": 23,
       "sprat": "III",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 101,
+      "dana_na_trzistu": 102,
       "prva_cena": 1350,
-      "promena_cene_pct": 3.7,
+      "promena_cene_pct": -3.7,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Parkview|57.0|1400",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Parkview|57.0|1300",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -1811,7 +1798,7 @@
     {
       "id": "39a96f2777eee2e0",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/kula-st-regis-moderan-odmah-dostupan-id4945/5425647709075?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Nikolaja Kravcova, 4.000€, 90m²",
+      "naslov": "Kula St. Regis, pogled na ceo grad, odmah useljiv",
       "zgrada": "BW St. Regis",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -1824,13 +1811,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 99,
+      "dana_na_trzistu": 100,
       "prva_cena": 3600,
       "promena_cene_pct": 11.1,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|90.0|4000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1852,7 +1839,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 99,
+      "dana_na_trzistu": 100,
       "prva_cena": 4500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-22",
@@ -1867,7 +1854,7 @@
     {
       "id": "f73dc3efaa0c3793",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdavanje-luksuznog-stana-4-0-2-garazna/5425643681072?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Bulevar Vudroa Vilsona, 2.000€, 119m²",
+      "naslov": "Izdavanje luksuznog stana / 4.0 / 2 garazna",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beba Real Estate",
       "struktura": "4.0",
@@ -1880,11 +1867,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 99,
+      "dana_na_trzistu": 100,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|119.0|2000",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -1908,11 +1895,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 96,
+      "dana_na_trzistu": 97,
       "prva_cena": 2950,
       "promena_cene_pct": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|61.0|2950",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1937,7 +1924,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 93,
+      "dana_na_trzistu": 94,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-28",
@@ -1965,11 +1952,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 92,
+      "dana_na_trzistu": 93,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|120.0|3000",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -1993,11 +1980,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Perla|72.0|2500",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2020,7 +2007,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2950,
       "promena_cene_pct": -8.5,
       "first_seen": "2026-09-30",
@@ -2048,7 +2035,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2076,11 +2063,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3800,
       "promena_cene_pct": 5.3,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|90.0|4000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2104,7 +2091,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2131,7 +2118,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3200,
       "promena_cene_pct": -18.8,
       "first_seen": "2026-09-30",
@@ -2159,11 +2146,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|90.0|5500",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2187,11 +2174,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4000,
       "promena_cene_pct": -6.2,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|86.0|3750",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2214,7 +2201,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2242,7 +2229,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2850,
       "promena_cene_pct": 5.3,
       "first_seen": "2026-09-30",
@@ -2270,7 +2257,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3800,
       "promena_cene_pct": 5.3,
       "first_seen": "2026-09-30",
@@ -2297,7 +2284,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2324,7 +2311,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3800,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2352,7 +2339,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2379,7 +2366,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2394,7 +2381,7 @@
     {
       "id": "f0a9107618da560a",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6a42114d5fbb52bdee070537",
-      "naslov": "Dvosoban stan za izdavanje, Nikolaja Kravcova, 4.000€, 63m²",
+      "naslov": "BW Kula - luksuzan 2.0 stan",
       "zgrada": "BW St. Regis",
       "agencija": "Obradovic Nekretnine",
       "struktura": "2.0",
@@ -2408,13 +2395,13 @@
         "nadjidom",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|63.0|4000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -2435,7 +2422,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2463,7 +2450,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2491,7 +2478,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2518,7 +2505,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2800,
       "promena_cene_pct": -28.6,
       "first_seen": "2026-09-30",
@@ -2546,11 +2533,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1400,
       "promena_cene_pct": -35.7,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|33.0|900",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -2573,7 +2560,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2601,7 +2588,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2628,7 +2615,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2655,7 +2642,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2682,7 +2669,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3900,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2697,12 +2684,12 @@
     {
       "id": "89e961f785567d9b",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/cetvorosoban-stan/688340b3f908ec4c730cc833",
-      "naslov": "Četvorosoban stan za izdavanje, Hercegovačka, 3.000€, 121m²",
+      "naslov": "Božanstven 4.0 stan sa pogledom na park",
       "zgrada": "BW (neidentifikovano)",
       "agencija": null,
       "struktura": "4.0",
       "str_label": "Četvorosoban",
-      "m2": 121.0,
+      "m2": 120.93,
       "cena": 3000,
       "cena_m2": 25,
       "sprat": "VI/14",
@@ -2710,13 +2697,13 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW (neidentifikovano)|121.0|3000",
-      "zgrada_izvor": "ulica",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW (neidentifikovano)|120.93|3000",
+      "zgrada_izvor": "opis",
       "agencija_izvor": null,
       "posrednik": null,
       "tip_prodaje": null,
@@ -2738,7 +2725,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 9500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2765,7 +2752,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2792,7 +2779,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2819,7 +2806,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2700,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2847,7 +2834,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2874,7 +2861,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4100,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2902,7 +2889,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2931,7 +2918,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2959,7 +2946,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -2986,7 +2973,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3014,7 +3001,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3041,7 +3028,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1900,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3068,7 +3055,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 6200,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3096,7 +3083,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3124,7 +3111,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3151,7 +3138,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3178,7 +3165,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3206,11 +3193,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Eterna|86.0|1800",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3233,7 +3220,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3261,7 +3248,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3288,7 +3275,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2900,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3316,7 +3303,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 10000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3344,7 +3331,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3371,7 +3358,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3200,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3398,7 +3385,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2300,
       "promena_cene_pct": 8.7,
       "first_seen": "2026-09-30",
@@ -3425,7 +3412,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3452,7 +3439,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 3200,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -3480,11 +3467,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|110.0|2500",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -3495,25 +3482,25 @@
     {
       "id": "70501d590bd726b1",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/cetvorosoban-stan/6982224af5bd4038b0079409",
-      "naslov": "Četvorosoban stan za izdavanje, Luke Ćelovića Trebinjca, 3.000€, 120m²",
+      "naslov": "Centar - Beograd na vodi BW #69495",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
       "m2": 120.0,
-      "cena": 3000,
-      "cena_m2": 25,
+      "cena": 2800,
+      "cena_m2": 23,
       "sprat": "III/5",
       "izvori": [
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2800,
-      "promena_cene_pct": 7.1,
+      "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW (neidentifikovano)|120.0|3000",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW (neidentifikovano)|120.0|2800",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -3535,7 +3522,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 1300,
       "promena_cene_pct": -7.7,
       "first_seen": "2026-09-30",
@@ -3550,7 +3537,7 @@
     {
       "id": "f7596d9e7e10f126",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6abd39db0424d68c6a0dd4ca",
-      "naslov": "Trosoban stan za izdavanje, Luke Ćelovića Trebinjca, 2.100€, 74m²",
+      "naslov": "Elegantan 3.0 stan u Eterni ID#141011",
       "zgrada": "BW Eterna",
       "agencija": "Art Nekretnine",
       "struktura": "3.0",
@@ -3564,11 +3551,11 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 91,
+      "dana_na_trzistu": 92,
       "prva_cena": 2200,
       "promena_cene_pct": -4.5,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Eterna|74.0|2100",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -3592,7 +3579,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 85,
+      "dana_na_trzistu": 86,
       "prva_cena": 1150,
       "promena_cene_pct": 4.3,
       "first_seen": "2026-10-06",
@@ -3619,7 +3606,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 84,
+      "dana_na_trzistu": 85,
       "prva_cena": 3800,
       "promena_cene_pct": -1.3,
       "first_seen": "2026-10-07",
@@ -3635,7 +3622,7 @@
     {
       "id": "a7d63096cb400524",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/petosoban-stan/6ac4baa7ba9a0520d509db56",
-      "naslov": "Petosoban stan za izdavanje, Hercegovačka, 8.900€, 230m²",
+      "naslov": "BW Riviera, fantastičan pogled na reku ID#4986",
       "zgrada": "BW Riviera",
       "agencija": "Property Broker",
       "struktura": "5.0",
@@ -3648,13 +3635,13 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 84,
+      "dana_na_trzistu": 85,
       "prva_cena": 8900,
       "promena_cene_pct": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Riviera|230.0|8900",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3675,7 +3662,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 84,
+      "dana_na_trzistu": 85,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-10-07",
@@ -3703,7 +3690,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 84,
+      "dana_na_trzistu": 85,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-10-07",
@@ -3731,11 +3718,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 84,
+      "dana_na_trzistu": 85,
       "prva_cena": 1100,
       "promena_cene_pct": 13.6,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|56.0|1250",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -3759,7 +3746,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 84,
+      "dana_na_trzistu": 85,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-07",
@@ -3787,11 +3774,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 83,
+      "dana_na_trzistu": 84,
       "prva_cena": 1300,
       "promena_cene_pct": -7.7,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|58.0|1200",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -3802,7 +3789,7 @@
     {
       "id": "08cbbdb947a33c7d",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-dvosoban-sa-garaznim-mestom/5425647795181?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.300€, 55m²",
+      "naslov": "Bw Thalia, One Bedroom, Parking",
       "zgrada": "BW Thalia",
       "agencija": "Sonata Properties",
       "struktura": "2.0",
@@ -3815,13 +3802,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 82,
+      "dana_na_trzistu": 83,
       "prva_cena": 1400,
       "promena_cene_pct": -7.1,
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Thalia|55.0|1300",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "ispravljeno",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3843,7 +3830,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 79,
+      "dana_na_trzistu": 80,
       "prva_cena": 4500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-12",
@@ -3872,7 +3859,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 78,
+      "dana_na_trzistu": 79,
       "prva_cena": 1900,
       "promena_cene_pct": null,
       "first_seen": "2026-10-13",
@@ -3900,7 +3887,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 78,
+      "dana_na_trzistu": 79,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-10-13",
@@ -3928,7 +3915,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 78,
+      "dana_na_trzistu": 79,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-13",
@@ -3955,7 +3942,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 76,
+      "dana_na_trzistu": 77,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-15",
@@ -3970,26 +3957,26 @@
     {
       "id": "07304da95ac7c03c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-4-0--bazen-teretana-2-garazna-mesta-id-86/5425647847838?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, BEOGRAD NA VODI, 4.000€, 124m²",
+      "naslov": "Lux 4.0- bazen, teretana, 2 garažna mesta, ID 8697",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Symbol Properties",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
       "m2": 124.0,
-      "cena": 4000,
-      "cena_m2": 32,
+      "cena": 3600,
+      "cena_m2": 29,
       "sprat": "XIV",
       "izvori": [
         "halo",
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 72,
+      "dana_na_trzistu": 73,
       "prva_cena": 4000,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -10.0,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW (neidentifikovano)|124.0|4000",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW (neidentifikovano)|124.0|3600",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -3999,7 +3986,7 @@
     {
       "id": "3e7a3ed33414c6cc",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-residences---cetvorosoban-stan-sa-pogledom/5425647846686?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Hercegovacka, 3.600€, 140m²",
+      "naslov": "BW Residences - četvorosoban stan sa pogledom na r",
       "zgrada": "BW Residences",
       "agencija": "Atrium",
       "struktura": "4.0",
@@ -4012,13 +3999,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 71,
+      "dana_na_trzistu": 72,
       "prva_cena": 3850,
       "promena_cene_pct": -6.5,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Residences|140.0|3600",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -4040,7 +4027,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 70,
+      "dana_na_trzistu": 71,
       "prva_cena": 2100,
       "promena_cene_pct": -19.0,
       "first_seen": "2026-10-21",
@@ -4068,11 +4055,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 70,
+      "dana_na_trzistu": 71,
       "prva_cena": 2100,
       "promena_cene_pct": -14.3,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Nika|79.0|1800",
       "zgrada_izvor": "opis",
       "agencija_izvor": null,
@@ -4096,7 +4083,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 70,
+      "dana_na_trzistu": 71,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-10-21",
@@ -4124,7 +4111,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 70,
+      "dana_na_trzistu": 71,
       "prva_cena": 2100,
       "promena_cene_pct": null,
       "first_seen": "2026-10-21",
@@ -4151,7 +4138,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 70,
+      "dana_na_trzistu": 71,
       "prva_cena": 2900,
       "promena_cene_pct": -10.3,
       "first_seen": "2026-10-21",
@@ -4167,8 +4154,8 @@
     {
       "id": "69b5bbd78b405a05",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-lumia-3-0-namesten-premium-enterijer/5425647858454?kid=4",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 3.000€, 148m²",
-      "zgrada": "BW Thalia",
+      "naslov": "Bw Perla| Četvorosaban stan | 148m²",
+      "zgrada": "BW Perla",
       "agencija": "Sonata Properties",
       "struktura": "3.0",
       "str_label": "Trosoban",
@@ -4180,13 +4167,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 69,
+      "dana_na_trzistu": 70,
       "prva_cena": 2000,
       "promena_cene_pct": 50.0,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Thalia|148.0|3000",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Perla|148.0|3000",
+      "zgrada_izvor": "ispravljeno",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -4208,7 +4195,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 68,
+      "dana_na_trzistu": 69,
       "prva_cena": 4000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-10-23",
@@ -4236,7 +4223,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 2600,
       "promena_cene_pct": -3.8,
       "first_seen": "2026-10-24",
@@ -4264,11 +4251,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Magnolia|117.0|2800",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4293,7 +4280,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-10-24",
@@ -4321,7 +4308,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-10-24",
@@ -4348,7 +4335,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 2500,
       "promena_cene_pct": -4.0,
       "first_seen": "2026-10-24",
@@ -4375,7 +4362,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 4000,
       "promena_cene_pct": -12.5,
       "first_seen": "2026-10-24",
@@ -4403,7 +4390,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-10-24",
@@ -4430,7 +4417,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 66,
+      "dana_na_trzistu": 67,
       "prva_cena": 4000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-10-25",
@@ -4457,7 +4444,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 66,
+      "dana_na_trzistu": 67,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-10-25",
@@ -4485,7 +4472,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 64,
+      "dana_na_trzistu": 65,
       "prva_cena": 3000,
       "promena_cene_pct": -23.3,
       "first_seen": "2026-10-27",
@@ -4514,7 +4501,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 64,
+      "dana_na_trzistu": 65,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-27",
@@ -4543,11 +4530,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 64,
+      "dana_na_trzistu": 65,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|33.0|1000",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -4571,7 +4558,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 62,
+      "dana_na_trzistu": 63,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-29",
@@ -4600,7 +4587,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 63,
+      "dana_na_trzistu": 64,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-28",
@@ -4615,12 +4602,12 @@
     {
       "id": "f8ec645cef9e0834",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kula---beograd-na-dlanu/5425647885156?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 2.500€, 61m²",
+      "naslov": "BW Kula - Beograd na dlanu",
       "zgrada": "BW St. Regis",
       "agencija": "Atrium",
       "struktura": "2.0",
       "str_label": "Dvosoban",
-      "m2": 61.0,
+      "m2": 61.04,
       "cena": 2500,
       "cena_m2": 41,
       "sprat": "XXVIII",
@@ -4628,13 +4615,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 63,
+      "dana_na_trzistu": 64,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW St. Regis|61.0|2500",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW St. Regis|61.04|2500",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -4657,11 +4644,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 63,
+      "dana_na_trzistu": 64,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Residences|124.0|4000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4685,7 +4672,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 63,
+      "dana_na_trzistu": 64,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-28",
@@ -4712,7 +4699,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 63,
+      "dana_na_trzistu": 64,
       "prva_cena": 4000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-10-28",
@@ -4728,7 +4715,7 @@
     {
       "id": "3da0b70575209216",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-4-3-0-pogled-na-kulu-parking/5425647895300?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 2.100€, 78m²",
+      "naslov": "Bw Quartet 4, 3.0, Pogled na Kulu, Parking",
       "zgrada": "BW Quartet 4",
       "agencija": "Sonata Properties",
       "struktura": "3.0",
@@ -4741,13 +4728,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 62,
+      "dana_na_trzistu": 63,
       "prva_cena": 2300,
       "promena_cene_pct": -8.7,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Quartet 4|78.0|2100",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -4770,7 +4757,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 62,
+      "dana_na_trzistu": 63,
       "prva_cena": 1000,
       "promena_cene_pct": 20.0,
       "first_seen": "2026-10-29",
@@ -4797,7 +4784,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 62,
+      "dana_na_trzistu": 63,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-29",
@@ -4826,7 +4813,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 61,
+      "dana_na_trzistu": 62,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-10-30",
@@ -4853,7 +4840,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 61,
+      "dana_na_trzistu": 62,
       "prva_cena": 15000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-30",
@@ -4880,7 +4867,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 61,
+      "dana_na_trzistu": 62,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-10-30",
@@ -4895,7 +4882,7 @@
     {
       "id": "065a22a271f4f279",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savski-venac-beograd-na-vodi-hercegovacka-124/5425647903970?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 3.600€, 124m²",
+      "naslov": "Savski venac, Beograd na vodi, Hercegovačka, 124m2",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Atase Nekretnine",
       "struktura": "4.0",
@@ -4908,13 +4895,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 60,
+      "dana_na_trzistu": 61,
       "prva_cena": 4000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|124.0|3600",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "ulica",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -4936,7 +4923,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 60,
+      "dana_na_trzistu": 61,
       "prva_cena": 4000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-10-31",
@@ -4963,7 +4950,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 60,
+      "dana_na_trzistu": 61,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-10-31",
@@ -4978,8 +4965,8 @@
     {
       "id": "e1692c7745f25c0e",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-80m2/5425647914566?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Bulevar Vudroa Vilsona, 1.700€, 80m²",
-      "zgrada": "BW Eden",
+      "naslov": "Bw Iris, 80m2",
+      "zgrada": "BW Iris",
       "agencija": "Premium Real Estate",
       "struktura": "3.0",
       "str_label": "Trosoban",
@@ -4991,17 +4978,16 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 58,
+      "dana_na_trzistu": 59,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Eden|80.0|1700",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Iris|80.0|1700",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
-      "zgrada_orig": "BW Iris",
       "cena_m2_sumnjiva": false
     },
     {
@@ -5020,7 +5006,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-03",
@@ -5047,7 +5033,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-03",
@@ -5074,7 +5060,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 6000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-03",
@@ -5101,7 +5087,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-03",
@@ -5129,7 +5115,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 56,
+      "dana_na_trzistu": 57,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-04",
@@ -5156,7 +5142,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 56,
+      "dana_na_trzistu": 57,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-04",
@@ -5184,11 +5170,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 55,
+      "dana_na_trzistu": 56,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW King's Park|55.0|1200",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5212,7 +5198,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 55,
+      "dana_na_trzistu": 56,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -5239,7 +5225,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 55,
+      "dana_na_trzistu": 56,
       "prva_cena": 3500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -5267,7 +5253,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 54,
+      "dana_na_trzistu": 55,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
@@ -5294,7 +5280,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 54,
+      "dana_na_trzistu": 55,
       "prva_cena": 4000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-11-06",
@@ -5321,7 +5307,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 54,
+      "dana_na_trzistu": 55,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
@@ -5348,7 +5334,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 54,
+      "dana_na_trzistu": 55,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
@@ -5376,7 +5362,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 54,
+      "dana_na_trzistu": 55,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
@@ -5403,7 +5389,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 54,
+      "dana_na_trzistu": 55,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
@@ -5430,7 +5416,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 53,
+      "dana_na_trzistu": 54,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-07",
@@ -5459,7 +5445,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 52,
+      "dana_na_trzistu": 53,
       "prva_cena": 1000,
       "promena_cene_pct": -20.0,
       "first_seen": "2026-11-08",
@@ -5488,7 +5474,7 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 52,
+      "dana_na_trzistu": 53,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-08",
@@ -5516,7 +5502,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 51,
+      "dana_na_trzistu": 52,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-09",
@@ -5543,7 +5529,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 51,
+      "dana_na_trzistu": 52,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-09",
@@ -5558,7 +5544,7 @@
     {
       "id": "1dc6dcf928dc6f49",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kula-spektakularan-pogled-bazen-spa-id5066/5425647963378?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Nikolaja Kravcova, 3.000€, 72m²",
+      "naslov": "BW Kula, spektakularan pogled, bazen, spa ID#5066",
       "zgrada": "BW St. Regis",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -5571,13 +5557,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 49,
+      "dana_na_trzistu": 50,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|72.0|3000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5598,7 +5584,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 49,
+      "dana_na_trzistu": 50,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
@@ -5626,7 +5612,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 49,
+      "dana_na_trzistu": 50,
       "prva_cena": 4700,
       "promena_cene_pct": -25.5,
       "first_seen": "2026-11-11",
@@ -5655,7 +5641,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 49,
+      "dana_na_trzistu": 50,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
@@ -5683,7 +5669,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 48,
+      "dana_na_trzistu": 49,
       "prva_cena": 1900,
       "promena_cene_pct": -5.3,
       "first_seen": "2026-11-12",
@@ -5712,7 +5698,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 47,
+      "dana_na_trzistu": 48,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-13",
@@ -5739,7 +5725,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 47,
+      "dana_na_trzistu": 48,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-13",
@@ -5754,12 +5740,12 @@
     {
       "id": "0f8cc6a4f5955714",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/cetvorosoban-stan-bw-kings-park-pogled-na-par/5425647978417?kid=4",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 2.800€, 91m²",
+      "naslov": "Četvorosoban | BW Kings Park | Dva parking mesta",
       "zgrada": "BW King's Park",
       "agencija": "Kadena Sotheby's",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
-      "m2": 91.0,
+      "m2": 91.27,
       "cena": 2800,
       "cena_m2": 31,
       "sprat": "II/15",
@@ -5767,13 +5753,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 46,
+      "dana_na_trzistu": 47,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW King's Park|91.0|2800",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW King's Park|91.27|2800",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5795,7 +5781,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 46,
+      "dana_na_trzistu": 47,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-14",
@@ -5810,12 +5796,12 @@
     {
       "id": "72c4267923bbdf9f",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-thalia---3-0/5425647976586?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Luke Ćelovića Trebinjca, 2.100€, 88m²",
+      "naslov": "BW Thalia - 3.0",
       "zgrada": "BW Thalia",
       "agencija": "Maxis Group",
       "struktura": "3.0",
       "str_label": "Trosoban",
-      "m2": 88.0,
+      "m2": 88.03,
       "cena": 2100,
       "cena_m2": 24,
       "sprat": "/14",
@@ -5823,13 +5809,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 46,
+      "dana_na_trzistu": 47,
       "prva_cena": 2200,
       "promena_cene_pct": -4.5,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Thalia|88.0|2100",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Thalia|88.03|2100",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5838,7 +5824,7 @@
     {
       "id": "40ab81b59c0ed233",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/cetvorosoban-stan/6af82aed7cb6327757082f3e",
-      "naslov": "Četvorosoban stan za izdavanje, Hercegovacka, 3.000€, 119m²",
+      "naslov": "Centar - Beograd na vodi BW #69747",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "4.0",
@@ -5851,11 +5837,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 46,
+      "dana_na_trzistu": 47,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|119.0|3000",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -5878,7 +5864,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 46,
+      "dana_na_trzistu": 47,
       "prva_cena": 2000,
       "promena_cene_pct": 20.0,
       "first_seen": "2026-11-14",
@@ -5906,7 +5892,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 46,
+      "dana_na_trzistu": 47,
       "prva_cena": 3200,
       "promena_cene_pct": -6.2,
       "first_seen": "2026-11-14",
@@ -5934,7 +5920,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 44,
+      "dana_na_trzistu": 45,
       "prva_cena": 800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-16",
@@ -5949,7 +5935,7 @@
     {
       "id": "9e4bd09f65c2e3c7",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-69771/5425647994996?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.250€, 60m²",
+      "naslov": "Centar - Beograd na vodi BW #69771",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "2.0",
@@ -5962,11 +5948,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 1250,
       "promena_cene_pct": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|60.0|1250",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -5990,7 +5976,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 1250,
       "promena_cene_pct": 4.0,
       "first_seen": "2026-11-17",
@@ -6018,7 +6004,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-17",
@@ -6046,7 +6032,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 1250,
       "promena_cene_pct": null,
       "first_seen": "2026-11-17",
@@ -6074,7 +6060,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-17",
@@ -6089,7 +6075,7 @@
     {
       "id": "e72f99000bfcf4c9",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savski-venac-beograd-beograd-na-vodi-stan-4/5425647998729?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 3.500€, 117m²",
+      "naslov": "Direktan pogled na reku iz BW Residences",
       "zgrada": "BW Residences",
       "agencija": "Atrium",
       "struktura": "4.0",
@@ -6102,13 +6088,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 42,
+      "dana_na_trzistu": 43,
       "prva_cena": 3800,
       "promena_cene_pct": -7.9,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Residences|117.0|3500",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6117,12 +6103,12 @@
     {
       "id": "4f54b2128232e510",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sole-umetnost-i-elegancija/5425648000969?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 2.000€, 80m²",
+      "naslov": "BW Sole-Umetnost i elegancija",
       "zgrada": "BW Sole",
       "agencija": "Atrium",
       "struktura": "3.0",
       "str_label": "Trosoban",
-      "m2": 80.0,
+      "m2": 80.24,
       "cena": 2000,
       "cena_m2": 25,
       "sprat": "VIII/16",
@@ -6130,13 +6116,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 42,
+      "dana_na_trzistu": 43,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Sole|80.0|2000",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Sole|80.24|2000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6158,7 +6144,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 42,
+      "dana_na_trzistu": 43,
       "prva_cena": 1250,
       "promena_cene_pct": null,
       "first_seen": "2026-11-18",
@@ -6186,7 +6172,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 42,
+      "dana_na_trzistu": 43,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-18",
@@ -6201,7 +6187,7 @@
     {
       "id": "8035d606f63e8df2",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/luks-stan-namesten-bw-id13712/5425648003735?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.400€, 55m²",
+      "naslov": "Luks stan, namešten, BW ID#13712",
       "zgrada": "BW King's Park",
       "agencija": "Art Nekretnine",
       "struktura": "2.0",
@@ -6215,11 +6201,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 41,
+      "dana_na_trzistu": 42,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW King's Park|55.0|1400",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -6243,7 +6229,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 41,
+      "dana_na_trzistu": 42,
       "prva_cena": 3600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-19",
@@ -6271,11 +6257,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 41,
+      "dana_na_trzistu": 42,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|82.0|2000",
       "zgrada_izvor": "opis",
       "agencija_izvor": null,
@@ -6300,7 +6286,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-11-23",
@@ -6328,7 +6314,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-11-23",
@@ -6356,7 +6342,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 36,
+      "dana_na_trzistu": 37,
       "prva_cena": 4700,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -6384,7 +6370,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -6399,7 +6385,7 @@
     {
       "id": "d7951e6ba56b130e",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-pogled-bw-iris-1-soba-terasa-garaza-names/5425648036392?kid=3",
-      "naslov": "Jednosoban stan za izdavanje, Kraljice Drage Obrenović, 1.100€, 30m²",
+      "naslov": "LUX,pogled, BW IRIS,1 soba,terasa,garaža,namešten",
       "zgrada": "BW Iris",
       "agencija": "Bliss Properties",
       "struktura": "1.0",
@@ -6412,13 +6398,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Iris|30.0|1100",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6440,7 +6426,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -6467,7 +6453,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -6496,7 +6482,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 34,
+      "dana_na_trzistu": 35,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-26",
@@ -6511,7 +6497,7 @@
     {
       "id": "7de381da0ad807ee",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kula-2-0-60m2-xxix-lux/5425647626790?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Nikolaja Kravcova, 2.400€, 60m²",
+      "naslov": "BW kula, 2,0, 60m2, XXIX, lux",
       "zgrada": "BW St. Regis",
       "agencija": "Profitim",
       "struktura": "2.0",
@@ -6525,13 +6511,13 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 33,
+      "dana_na_trzistu": 34,
       "prva_cena": 2400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|60.0|2400",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6540,7 +6526,7 @@
     {
       "id": "5c2b2f1603a6ddb5",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savski-venac-beograd-beograd-na-vodi-stan-3/5425648048855?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 1.800€, 82m²",
+      "naslov": "Moderan stan u BW Aurora",
       "zgrada": "BW Aurora",
       "agencija": "Atrium",
       "struktura": "3.0",
@@ -6553,13 +6539,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 33,
+      "dana_na_trzistu": 34,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Aurora|82.0|1800",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6581,7 +6567,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 33,
+      "dana_na_trzistu": 34,
       "prva_cena": 1850,
       "promena_cene_pct": null,
       "first_seen": "2026-11-27",
@@ -6608,7 +6594,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 32,
+      "dana_na_trzistu": 33,
       "prva_cena": 2300,
       "promena_cene_pct": -13.0,
       "first_seen": "2026-11-28",
@@ -6635,7 +6621,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 32,
+      "dana_na_trzistu": 33,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-28",
@@ -6663,7 +6649,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 32,
+      "dana_na_trzistu": 33,
       "prva_cena": 5000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-28",
@@ -6679,7 +6665,7 @@
     {
       "id": "16a64ae6001d97de",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi-nov-2-0-sa-pogledom/5425648054831?kid=3",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.400€, 56m²",
+      "naslov": "Beograd na vodi, nov 2.0, sa pogledom",
       "zgrada": "BW Nova",
       "agencija": "Etagi",
       "struktura": "2.0",
@@ -6692,11 +6678,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 31,
+      "dana_na_trzistu": 32,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Nova|56.0|1400",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -6707,7 +6693,7 @@
     {
       "id": "f103f2862cbe4cbe",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-vista-2-0---pogled-na-reku-69911/5425648060081?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Hercegovacka, 1.400€, 59m²",
+      "naslov": "BW Vista 2.0 - Pogled na reku #69911",
       "zgrada": "BW Vista",
       "agencija": "Beostan",
       "struktura": "2.0",
@@ -6720,13 +6706,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Vista|59.0|1400",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6735,26 +6721,26 @@
     {
       "id": "705fb98e5d595107",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-25m2-sa-garaznim-mestom-id1059/5425648066675?kid=4",
-      "naslov": "Jednosoban stan za izdavanje, Kraljice Drage Obrenović, 1.100€, 32m²",
+      "naslov": "BW Iris, 32m2 sa garažnim mestom ID#1059",
       "zgrada": "BW Iris",
       "agencija": "Blanusarealestate",
       "struktura": "1.0",
       "str_label": "Garsonjera/Studio",
       "m2": 32.0,
-      "cena": 1100,
-      "cena_m2": 34,
+      "cena": 850,
+      "cena_m2": 27,
       "sprat": "V",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1100,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -22.7,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Iris|32.0|1100",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Iris|32.0|850",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6776,7 +6762,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1350,
       "promena_cene_pct": -3.7,
       "first_seen": "2026-11-30",
@@ -6791,7 +6777,7 @@
     {
       "id": "ab7b0be5bb8f9d9f",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-kings-park---77m2-2-bedrooms-pogled-na-par/5425648066639?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Luke Ćelovića Trebinjca, 2.000€, 77m²",
+      "naslov": "BW Kings Park - 77m2-2 bedrooms-pogled na park ID#",
       "zgrada": "BW King's Park",
       "agencija": "Brick Pro",
       "struktura": "3.0",
@@ -6804,13 +6790,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW King's Park|77.0|2000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6819,7 +6805,7 @@
     {
       "id": "020e1beb0dc3ef65",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/prostran-stan-2-spavace-u-bw-id-3140/5425648065048?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Hercegovačka, 1.500€, 90m²",
+      "naslov": "Prostran stan, 2 spavaće u BW, ID 3140",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Symbol Properties",
       "struktura": "3.0",
@@ -6832,13 +6818,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|90.0|1500",
-      "zgrada_izvor": "ulica",
+      "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6860,7 +6846,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -6889,7 +6875,7 @@
         "nadjidom",
         "halo"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 2400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -6916,7 +6902,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -6944,7 +6930,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -6959,7 +6945,7 @@
     {
       "id": "00566b1a0a420ebf",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/trosoban-stan-sa-garazom-u-bw-st-regis/5425648071687?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 5.500€, 90m²",
+      "naslov": "Trosoban stan sa garažom u BW St.Regis",
       "zgrada": "BW St. Regis",
       "agencija": "Jevtic I M J Nekretnine",
       "struktura": "3.0",
@@ -6972,13 +6958,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|90.0|5500",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7000,7 +6986,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -7015,7 +7001,7 @@
     {
       "id": "81fbab8c16c261de",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-queens-lux-kompletno-opremljen-id3987/5425648069509?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.400€, 54m²",
+      "naslov": "BW Queens, lux, kompletno opremljen ID#3987",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -7028,11 +7014,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|54.0|1400",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -7043,26 +7029,26 @@
     {
       "id": "0bd24c56620e4741",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-odlicna-pozicija-pogodan-za-pp-uselji/5425648069433?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Kraljice Drage Obrenović, 1.550€, 79m²",
+      "naslov": "BW Iris, odlična pozicija, pogodan za PP, useljiv",
       "zgrada": "BW Iris",
       "agencija": "Property Broker",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 79.0,
-      "cena": 1550,
-      "cena_m2": 20,
+      "cena": 1500,
+      "cena_m2": 19,
       "sprat": "III/18",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1550,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -3.2,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Iris|79.0|1550",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Iris|79.0|1500",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7083,7 +7069,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -7110,7 +7096,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 2950,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -7137,7 +7123,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -7165,7 +7151,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -7193,7 +7179,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -7208,83 +7194,83 @@
     {
       "id": "ae5b25cb9219fd80",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdaje-se-luksuzan-stan-u-prestiznoj-st-regis/5425648072850?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Hercegovačka, 5.500€, 90m²",
+      "naslov": "Izdaje se luksuzan stan u prestižnoj St. Regis kul",
       "zgrada": "BW St. Regis",
       "agencija": "Europolis Nekretnine",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 90.0,
-      "cena": 5500,
-      "cena_m2": 61,
+      "cena": 4000,
+      "cena_m2": 44,
       "sprat": "XXIII",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 5500,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -27.3,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW St. Regis|90.0|5500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW St. Regis|90.0|4000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
-      "zgrada_orig": "BW St. Regis",
       "cena_m2_sumnjiva": false
     },
     {
       "id": "60b97996a972f2bf",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-scala-2-0-lux-namesten-pet-friendly-id6867/5425648076927?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.400€, 57m²",
-      "zgrada": "BW Scala",
+      "naslov": "BW Parkview, 2.0 lux, namešten, pet friendly ID#70",
+      "zgrada": "BW Parkview",
       "agencija": "Square BG Nekretnine",
       "struktura": "2.0",
       "str_label": "Dvosoban",
-      "m2": 57.0,
-      "cena": 1400,
-      "cena_m2": 25,
+      "m2": 55.0,
+      "cena": 1200,
+      "cena_m2": 22,
       "sprat": "XI/23",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 1300,
-      "promena_cene_pct": 7.7,
+      "promena_cene_pct": -7.7,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Scala|57.0|1400",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Parkview|55.0|1200",
+      "zgrada_izvor": "ispravljeno",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
+      "zgrada_orig": "BW Scala",
       "cena_m2_sumnjiva": false
     },
     {
       "id": "88aca2906075cbef",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-st-regis-ekskluzivan-stan-izuzetan-id-2328/5425645043784?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Nikolaja Kravcova, 5.500€, 90m²",
+      "naslov": "BW St. Regis, ekskluzivan stan, izuzetan, ID 23289",
       "zgrada": "BW St. Regis",
       "agencija": "Eminent Nekretnine",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 90.0,
-      "cena": 5500,
-      "cena_m2": 61,
+      "cena": 4000,
+      "cena_m2": 44,
       "sprat": "XXIII",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 5500,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -27.3,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW St. Regis|90.0|5500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW St. Regis|90.0|4000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7305,7 +7291,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 2400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -7332,7 +7318,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -7359,7 +7345,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -7386,7 +7372,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -7401,26 +7387,26 @@
     {
       "id": "7530b1278486bbe3",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-st-regis-kula-beograd-90m2-id49846/5425648082003?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Nikolaja Kravcova, 5.500€, 90m²",
+      "naslov": "BW, St. Regis, Kula Beograd, 90m2 ID#49846",
       "zgrada": "BW St. Regis",
       "agencija": "Atase Nekretnine",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 90.0,
-      "cena": 5500,
-      "cena_m2": 61,
+      "cena": 4000,
+      "cena_m2": 44,
       "sprat": "XXIII",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 26,
+      "dana_na_trzistu": 27,
       "prva_cena": 5500,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -27.3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW St. Regis|90.0|5500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW St. Regis|90.0|4000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7442,7 +7428,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 26,
+      "dana_na_trzistu": 27,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
@@ -7470,7 +7456,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 26,
+      "dana_na_trzistu": 27,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
@@ -7497,7 +7483,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 26,
+      "dana_na_trzistu": 27,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
@@ -7525,7 +7511,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 26,
+      "dana_na_trzistu": 27,
       "prva_cena": 6000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
@@ -7553,7 +7539,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 25,
+      "dana_na_trzistu": 26,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -7568,7 +7554,7 @@
     {
       "id": "27eceb8b2db43c60",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-odmah-useljiv-kompletno-namesten-id51/5425648101976?kid=1",
-      "naslov": "Jednosoban stan za izdavanje, Kraljice Drage Obrenović, 1.000€, 32m²",
+      "naslov": "BW Iris, odmah useljiv, kompletno namešten ID#5149",
       "zgrada": "BW Iris",
       "agencija": "Property Broker",
       "struktura": "1.0",
@@ -7581,13 +7567,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 23,
+      "dana_na_trzistu": 24,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Iris|32.0|1000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7596,12 +7582,12 @@
     {
       "id": "5e80a27b40829425",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces-pogled-na-reku-odlican-id4028/5425648100991?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Hercegovačka, 3.000€, 136m²",
+      "naslov": "BW Terraces, pogled na reku, odličan ID#4028",
       "zgrada": "BW Terraces",
       "agencija": "Property Broker",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
-      "m2": 136.0,
+      "m2": 136.34,
       "cena": 3000,
       "cena_m2": 22,
       "sprat": "V/17",
@@ -7609,13 +7595,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 23,
+      "dana_na_trzistu": 24,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Terraces|136.0|3000",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Terraces|136.34|3000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7624,7 +7610,7 @@
     {
       "id": "ecaac7c2cd141603",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savski-venac-beograd-beograd-na-vodi-stan-3/5425648107261?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 4.300€, 153m²",
+      "naslov": "Direktan pogled na reku iz BW Riviere",
       "zgrada": "BW Riviera",
       "agencija": "Atrium",
       "struktura": "3.0",
@@ -7637,11 +7623,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 4300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Riviera|153.0|4300",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -7652,7 +7638,7 @@
     {
       "id": "5deb236273219b9b",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/luksuzan-4-0-sa-parkingom/5425648106391?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 3.000€, 121m²",
+      "naslov": "Luksuzan 4.0 sa parkingom",
       "zgrada": "BW King's Park",
       "agencija": "Europolis Nekretnine",
       "struktura": "4.0",
@@ -7666,11 +7652,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW King's Park|121.0|3000",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -7693,7 +7679,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 2400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -7720,7 +7706,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 2100,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -7747,7 +7733,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 5000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -7774,7 +7760,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -7789,26 +7775,26 @@
     {
       "id": "77da7224f75d424e",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi-perla-luksuzan-prostor-za-sta/5425648107283?kid=1",
-      "naslov": "Jednoiposoban stan za izdavanje, Hercegovačka, 3.000€, 74m²",
+      "naslov": "Beograd na vodi – Perla | Luksuzan prostor za stan",
       "zgrada": "BW Perla",
       "agencija": "Brick Pro",
       "struktura": "1.5",
       "str_label": "Jednoiposoban",
       "m2": 74.0,
-      "cena": 3000,
-      "cena_m2": 41,
+      "cena": 2700,
+      "cena_m2": 36,
       "sprat": "I/25",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 21,
+      "dana_na_trzistu": 22,
       "prva_cena": 3000,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -10.0,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Perla|74.0|3000",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Perla|74.0|2700",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7817,7 +7803,7 @@
     {
       "id": "47e00ddba868a2b8",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-arcadia-2-0/5425648113050?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Hercegovačka, 1.500€, 55m²",
+      "naslov": "BW Arcadia, 2.0",
       "zgrada": "BW Arcadia",
       "agencija": "Maxis Group",
       "struktura": "2.0",
@@ -7830,13 +7816,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 21,
+      "dana_na_trzistu": 22,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Arcadia|55.0|1500",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7845,7 +7831,7 @@
     {
       "id": "744517156f82e37b",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/u-cenu-ukljucena-dva-garazna-mesta-id17260/5425648118937?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Luke Ćelovića Trebinjca, 2.300€, 94m²",
+      "naslov": "U cenu uključena dva garažna mesta ID#17260",
       "zgrada": "BW Quartet 1",
       "agencija": "Art Nekretnine",
       "struktura": "3.0",
@@ -7858,11 +7844,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Quartet 1|94.0|2300",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -7873,26 +7859,26 @@
     {
       "id": "4ede0bd1ab01421b",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sensa-luksuzan-dvosoban-stan-sa-garaznim-m/5425648118926?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.600€, 57m²",
+      "naslov": "Bw Sensa | Luksuzan dvosoban stan sa garažnim mest",
       "zgrada": "BW Sensa",
       "agencija": "Expo Real Estate",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 57.0,
-      "cena": 1600,
-      "cena_m2": 28,
+      "cena": 1400,
+      "cena_m2": 25,
       "sprat": "III",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 1600,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -12.5,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Sensa|57.0|1600",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Sensa|57.0|1400",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7901,7 +7887,7 @@
     {
       "id": "f89d54112d7caf0c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/beograd-na-vodi-st-regis-kula-90m2/5425648115470?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Nikolaja Kravcova, 4.000€, 90m²",
+      "naslov": "Beograd na vodi, St. Regis kula, 90m2",
       "zgrada": "BW St. Regis",
       "agencija": "Leverage Nekretnine",
       "struktura": "3.0",
@@ -7914,13 +7900,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 5500,
       "promena_cene_pct": -27.3,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|90.0|4000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7929,26 +7915,26 @@
     {
       "id": "2d4042b9c66c109e",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-perla-1-bedroom/5425648114566?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 2.700€, 72m²",
+      "naslov": "Bw Perla, 1 Bedroom",
       "zgrada": "BW Perla",
       "agencija": "Sonata Properties",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 72.0,
-      "cena": 2700,
-      "cena_m2": 38,
+      "cena": 2500,
+      "cena_m2": 35,
       "sprat": "I",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 2700,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -7.4,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Perla|72.0|2700",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Perla|72.0|2500",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7969,7 +7955,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
@@ -7997,7 +7983,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 2400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
@@ -8024,7 +8010,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
@@ -8051,7 +8037,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
@@ -8078,7 +8064,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
@@ -8094,12 +8080,12 @@
     {
       "id": "c5907a204baea690",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-stan-pogled-na-reku-bw-terraces/5425648130240?kid=4",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 4.500€, 138m²",
+      "naslov": "Lux stan pogled na reku, Bw Terraces",
       "zgrada": "BW Terraces",
       "agencija": "City Space Real Estate",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
-      "m2": 138.0,
+      "m2": 138.42,
       "cena": 4500,
       "cena_m2": 33,
       "sprat": "XIV/17",
@@ -8108,13 +8094,13 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 17,
+      "dana_na_trzistu": 18,
       "prva_cena": 4500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Terraces|138.0|4500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Terraces|138.42|4500",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8135,7 +8121,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 17,
+      "dana_na_trzistu": 18,
       "prva_cena": 500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-13",
@@ -8150,7 +8136,7 @@
     {
       "id": "315aace8ff0963fd",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-3-kompletno-namesten-odmah-useljiv/5425648134503?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.600€, 81m²",
+      "naslov": "BW Quartet 3, kompletno namešten, odmah useljiv I",
       "zgrada": "BW Quartet 3",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -8163,13 +8149,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Quartet 3|81.0|1600",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8191,7 +8177,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
@@ -8206,7 +8192,7 @@
     {
       "id": "f89eeb758fd9d00c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-nika-dvostrano-orijentisan-odmah-useljiv-i/5425648137697?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Vožda Đorđa Stratimirovića, 1.700€, 80m²",
+      "naslov": "BW Nika, dvostrano orijentisan, odmah useljiv ID#5",
       "zgrada": "BW Nika",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -8219,13 +8205,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Nika|80.0|1700",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8234,7 +8220,7 @@
     {
       "id": "5166160591ee0f69",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sensa-25-beograd-na-vodi-za-poslovni-prost/5425648136553?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.100€, 59m²",
+      "naslov": "BW Sensa 25 | Beograd na vodi | Za poslovni prosto",
       "zgrada": "BW Sensa",
       "agencija": "Kredium",
       "struktura": "2.0",
@@ -8247,13 +8233,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Sensa|59.0|1100",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8262,7 +8248,7 @@
     {
       "id": "df40054a707b6509",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-thalia-odmah-useljiv-kompletno-namesten-id/5425648136546?kid=1",
-      "naslov": "Jednosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.000€, 32m²",
+      "naslov": "BW Thalia, odmah useljiv, kompletno namešten ID#51",
       "zgrada": "BW Thalia",
       "agencija": "Property Broker",
       "struktura": "1.0",
@@ -8275,13 +8261,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Thalia|32.0|1000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8303,7 +8289,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
@@ -8330,7 +8316,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
@@ -8359,7 +8345,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1990,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
@@ -8386,7 +8372,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
@@ -8414,7 +8400,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-14",
@@ -8430,7 +8416,7 @@
     {
       "id": "aaff5d4a23309f38",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---savski-venac-70086/5425648139100?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Savska, 600€, 45m²",
+      "naslov": "Centar - Savski venac #70086",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "2.0",
@@ -8443,13 +8429,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 600,
       "promena_cene_pct": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|45.0|600",
-      "zgrada_izvor": "ulica",
+      "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8458,26 +8444,26 @@
     {
       "id": "fe8fcf4a74bce95a",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-sensa-2-0-lux-izuzetan-enterijer/5425648139045?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.400€, 57m²",
+      "naslov": "Bw Sensa, 2.0 Lux, Izuzetan Enterijer",
       "zgrada": "BW Sensa",
       "agencija": "Sonata Properties",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 57.0,
-      "cena": 1400,
-      "cena_m2": 25,
+      "cena": 1200,
+      "cena_m2": 21,
       "sprat": "VII",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1400,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -14.3,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Sensa|57.0|1400",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Sensa|57.0|1200",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8486,7 +8472,7 @@
     {
       "id": "fd4c9bac91aea306",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-69797/5425648139020?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Luke Celovica Trebinjca, 2.300€, 115m²",
+      "naslov": "Centar - Beograd na vodi BW #69797",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "3.0",
@@ -8499,11 +8485,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|115.0|2300",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -8514,7 +8500,7 @@
     {
       "id": "0616e1db432c1eb0",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70091/5425648144304?kid=4",
-      "naslov": "Jednosoban stan za izdavanje, Luke Ćelovića Trebinjca, 900€, 33m²",
+      "naslov": "Centar - Beograd na vodi BW #70091",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "1.0",
@@ -8527,11 +8513,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|33.0|900",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -8555,7 +8541,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-16",
@@ -8582,7 +8568,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-12-16",
@@ -8609,7 +8595,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-12-16",
@@ -8636,7 +8622,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-17",
@@ -8663,7 +8649,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-17",
@@ -8691,7 +8677,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-18",
@@ -8718,7 +8704,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-18",
@@ -8745,7 +8731,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-18",
@@ -8761,7 +8747,7 @@
     {
       "id": "ad32fcdffbc34691",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/cetvorosoban-stan-148-m-beograd-na-vodi-savsk/5425648158605?kid=4",
-      "naslov": "Četvorosoban stan za izdavanje, Beograd na vodi, 3.000€, 148m²",
+      "naslov": "Četvorosoban stan, 148 m², Beograd na vodi, Savski",
       "zgrada": "BW Perla",
       "agencija": null,
       "struktura": "4.0",
@@ -8774,11 +8760,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 11,
+      "dana_na_trzistu": 12,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Perla|148.0|3000",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": null,
@@ -8789,7 +8775,7 @@
     {
       "id": "4fab973b77897d4f",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-parkview-odmah-useljiv-kompletno-namesten/5425648156600?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.200€, 55m²",
+      "naslov": "BW Parkview, odmah useljiv, kompletno namešten ID#",
       "zgrada": "BW Parkview",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -8802,13 +8788,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 11,
+      "dana_na_trzistu": 12,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Parkview|55.0|1200",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8817,7 +8803,7 @@
     {
       "id": "8e2686bc0214ad03",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6b264100c138298e9b0dec6c",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.400€, 56m²",
+      "naslov": "BW Aria, 2.0 lux namešten ID#7071",
       "zgrada": "BW Aria",
       "agencija": "Square BG Nekretnine",
       "struktura": "2.0",
@@ -8830,13 +8816,13 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 11,
+      "dana_na_trzistu": 12,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Aria|56.0|1400",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8845,25 +8831,25 @@
     {
       "id": "16d71aba18cca737",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6b256919b83d15a0a50e52c3",
-      "naslov": "Dvosoban stan za izdavanje, Vožda Djordja Stratimirovića, 1.300€, 58m²",
+      "naslov": "БГ на води, Луке Ћеловића, 58м2, паркинг, 1250€",
       "zgrada": "BW (neidentifikovano)",
       "agencija": null,
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 58.0,
-      "cena": 1300,
+      "cena": 1250,
       "cena_m2": 22,
       "sprat": "II/15",
       "izvori": [
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 11,
+      "dana_na_trzistu": 12,
       "prva_cena": 1300,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -3.8,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW (neidentifikovano)|58.0|1300",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW (neidentifikovano)|58.0|1250",
       "zgrada_izvor": "opis",
       "agencija_izvor": null,
       "posrednik": true,
@@ -8885,7 +8871,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 11,
+      "dana_na_trzistu": 12,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-19",
@@ -8912,7 +8898,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 11,
+      "dana_na_trzistu": 12,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-19",
@@ -8941,7 +8927,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-20",
@@ -8968,7 +8954,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-20",
@@ -8996,7 +8982,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-22",
@@ -9011,26 +8997,26 @@
     {
       "id": "de5adef774912366",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/pet-friendly-bw-parkview-57-m2/5425648170555?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.400€, 57m²",
+      "naslov": "Pet Friendly, Bw Parkview, 57 m2",
       "zgrada": "BW Parkview",
       "agencija": "Leverage Nekretnine",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 57.0,
-      "cena": 1400,
-      "cena_m2": 25,
+      "cena": 1300,
+      "cena_m2": 23,
       "sprat": "IV/23",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1400,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -7.1,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Parkview|57.0|1400",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Parkview|57.0|1300",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -9039,7 +9025,7 @@
     {
       "id": "4734812c23e5c498",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-3-kompletno-namesten-odmah-useljiv/5425648170526?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.900€, 78m²",
+      "naslov": "BW Quartet 3, kompletno namešten, odmah useljiv I",
       "zgrada": "BW Quartet 3",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -9052,13 +9038,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Quartet 3|78.0|1900",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -9067,7 +9053,7 @@
     {
       "id": "75ece7982b9dac1a",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-terraces-luksuzan-trosoban-stan-sa-panoram/5425648170517?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 2.600€, 105m²",
+      "naslov": "BW Terraces | Luksuzan trosoban stan sa panoramski",
       "zgrada": "BW Terraces",
       "agencija": "Atrium",
       "struktura": "3.0",
@@ -9080,13 +9066,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 2600,
       "promena_cene_pct": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Terraces|105.0|2600",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -9108,7 +9094,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-22",
@@ -9123,7 +9109,7 @@
     {
       "id": "fd0de8b627d5252a",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-simfonija-pogled-na-reku-dva-garazna-mesta/5425648175798?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Hercegovačka, 3.000€, 140m²",
+      "naslov": "BW Simfonija, pogled na reku, dva garažna mesta ID",
       "zgrada": "BW Simfonija 1",
       "agencija": "Property Broker",
       "struktura": "4.0",
@@ -9136,13 +9122,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Simfonija 1|140.0|3000",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -9151,7 +9137,7 @@
     {
       "id": "63eecad5f1867db6",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-king-apartman-55m/5425648175873?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.400€, 55m²",
+      "naslov": "BW King apartman 55m²",
       "zgrada": "BW King's Park",
       "agencija": null,
       "struktura": "2.0",
@@ -9164,13 +9150,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW King's Park|55.0|1400",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": true,
       "tip_prodaje": null,
@@ -9191,7 +9177,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9219,7 +9205,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9247,7 +9233,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9263,12 +9249,12 @@
     {
       "id": "11e8a46c393bc042",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6b2bad9230344fe471021e84",
-      "naslov": "Trosoban stan za izdavanje, Briselska, 4.000€, 95m²",
+      "naslov": "Luksuzno opremljen stan sa pogledom na Kulu ID#321",
       "zgrada": "BW Riviera",
       "agencija": "Brick Pro",
       "struktura": "3.0",
       "str_label": "Trosoban",
-      "m2": 95.0,
+      "m2": 95.37,
       "cena": 4000,
       "cena_m2": 42,
       "sprat": "XX/24",
@@ -9276,12 +9262,12 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 4000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Riviera|95.0|4000",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Riviera|95.37|4000",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -9303,7 +9289,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1450,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9331,7 +9317,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9358,7 +9344,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9386,7 +9372,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9413,7 +9399,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9441,7 +9427,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9457,7 +9443,7 @@
     {
       "id": "688ec2b4976603e8",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/jednosoban-stan/6b29657f3e01c4144f0dcc6d",
-      "naslov": "Jednosoban stan za izdavanje, Beograd na vodi, 800€, 35m²",
+      "naslov": "Luxury Studio in Belgrade Waterfront",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Kuca i Stan",
       "struktura": "1.0",
@@ -9470,11 +9456,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|35.0|800",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -9497,7 +9483,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9524,7 +9510,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9551,7 +9537,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9579,7 +9565,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-23",
@@ -9608,7 +9594,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1250,
       "promena_cene_pct": 4.0,
       "first_seen": "2026-12-24",
@@ -9623,7 +9609,7 @@
     {
       "id": "45d321c41c6089c4",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-arcadia-pogled-na-reku/5425648184560?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Beograd na vodi, 1.400€, 55m²",
+      "naslov": "BW Arcadia, pogled na reku",
       "zgrada": "BW Arcadia",
       "agencija": "Astranowa",
       "struktura": "2.0",
@@ -9636,13 +9622,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Arcadia|55.0|1400",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -9651,7 +9637,7 @@
     {
       "id": "eebb4af08106c047",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/predivan-trosoban-stan-sa-pogledom-na-grad-u/5425648184566?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Beograd na vodi, 1.700€, 80m²",
+      "naslov": "Predivan trosoban stan sa pogledom na grad u BW Aq",
       "zgrada": "BW Aqua",
       "agencija": "Atrium",
       "struktura": "3.0",
@@ -9664,11 +9650,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Aqua|80.0|1700",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -9691,7 +9677,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9719,7 +9705,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 2400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9734,7 +9720,7 @@
     {
       "id": "f104319e20574cae",
       "url": "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6b2c418bf828056c5701b1ec",
-      "naslov": "Trosoban stan za izdavanje, Nikolaja Kvarcova, 5.500€, 98m²",
+      "naslov": "Beograd na vodi, Kula, 98 kv 3,0 32 sprat,St-Regis",
       "zgrada": "BW St. Regis",
       "agencija": "Agoranekretninebeograd",
       "struktura": "3.0",
@@ -9747,11 +9733,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW St. Regis|98.0|5500",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": "scraper",
@@ -9774,7 +9760,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9801,7 +9787,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9829,7 +9815,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9857,7 +9843,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 2800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9884,7 +9870,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9912,7 +9898,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 5500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9939,7 +9925,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-24",
@@ -9954,26 +9940,26 @@
     {
       "id": "806ff2f53b9645de",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-1-2-0-lux-id2910/5425648184641?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.200€, 54m²",
+      "naslov": "BW-Quartet 1-2.0 Lux ID#2910",
       "zgrada": "BW Quartet 1",
       "agencija": "Optimist Nekretnine",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 54.0,
-      "cena": 1200,
-      "cena_m2": 22,
+      "cena": 1250,
+      "cena_m2": 23,
       "sprat": "II/8",
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1200,
-      "promena_cene_pct": null,
+      "promena_cene_pct": 4.2,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Quartet 1|54.0|1200",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Quartet 1|54.0|1250",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -9982,7 +9968,7 @@
     {
       "id": "e809eeda3053a901",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-thalia-studio-odmah-useljiv-id5192/5425648184619?kid=1",
-      "naslov": "Jednosoban stan za izdavanje, Luke Ćelovića Trebinjca, 850€, 32m²",
+      "naslov": "BW Thalia, studio, odmah useljiv ID#5192",
       "zgrada": "BW Thalia",
       "agencija": "Property Broker",
       "struktura": "1.0",
@@ -9995,13 +9981,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 850,
       "promena_cene_pct": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Thalia|32.0|850",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10010,7 +9996,7 @@
     {
       "id": "d7f73900fc2ff7bd",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-nika-79m2-vlll-cg-3-0-garaza/5425648186391?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Vožda Đorđa Stratimirovića, 1.500€, 79m²",
+      "naslov": "BW Nika, 79m2, Vlll, CG, 3.0, Garaža",
       "zgrada": "BW Nika",
       "agencija": "Kvadratic.",
       "struktura": "3.0",
@@ -10023,13 +10009,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Nika|79.0|1500",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10050,7 +10036,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-25",
@@ -10078,7 +10064,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 600,
       "promena_cene_pct": null,
       "first_seen": "2026-12-25",
@@ -10105,7 +10091,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-25",
@@ -10133,7 +10119,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 3300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-25",
@@ -10160,7 +10146,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10187,7 +10173,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10215,7 +10201,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10242,7 +10228,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10270,7 +10256,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10297,7 +10283,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10325,7 +10311,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10353,7 +10339,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10381,7 +10367,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
@@ -10396,7 +10382,7 @@
     {
       "id": "77cac62ddee5866d",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/centar---beograd-na-vodi-bw-70224/5425648194187?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Hercegovacka, 1.600€, 88m²",
+      "naslov": "Centar - Beograd na vodi BW #70224",
       "zgrada": "BW (neidentifikovano)",
       "agencija": "Beostan",
       "struktura": "3.0",
@@ -10409,11 +10395,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW (neidentifikovano)|88.0|1600",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -10436,7 +10422,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-27",
@@ -10464,7 +10450,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-27",
@@ -10492,7 +10478,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-27",
@@ -10519,7 +10505,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-27",
@@ -10534,7 +10520,7 @@
     {
       "id": "93006f3b094f7333",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris---neuseljavan-trosoban-stan-id1750/5425648203169?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Kraljice Drage Obrenović, 1.800€, 75m²",
+      "naslov": "BW Iris - Neuseljavan trosoban stan ID#1750",
       "zgrada": "BW Iris",
       "agencija": "Crown Properties",
       "struktura": "3.0",
@@ -10547,13 +10533,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Iris|75.0|1800",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10562,7 +10548,7 @@
     {
       "id": "9e2f623bfc7f0a8c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajemo-namesten-stan-sa-garazom-60m2-bw-ete/5425645866998?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.450€, 60m²",
+      "naslov": "Izdajemo namešten stan sa garažom, 60m2, BW Eterna",
       "zgrada": "BW Eterna",
       "agencija": "Divis Nekretnine",
       "struktura": "2.0",
@@ -10575,13 +10561,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1450,
       "promena_cene_pct": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Eterna|60.0|1450",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10590,7 +10576,7 @@
     {
       "id": "22dabe9fb83238cd",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-eterna-stan-sa-garaznim-mestom-id1179011/5425648198727?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Luke Ćelovića Trebinjca, 1.450€, 59m²",
+      "naslov": "BW Eterna, stan sa garažnim mestom ID#1179011",
       "zgrada": "BW Eterna",
       "agencija": "Art Nekretnine",
       "struktura": "2.0",
@@ -10603,13 +10589,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1450,
       "promena_cene_pct": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Eterna|59.0|1450",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10631,11 +10617,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Quartet 1|58.0|1200",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -10658,7 +10644,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 970,
       "promena_cene_pct": null,
       "first_seen": "2026-12-28",
@@ -10685,7 +10671,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 6900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-28",
@@ -10700,7 +10686,7 @@
     {
       "id": "a5dabaf4a82f67bb",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-33m2-31m2-basta-id1066/5425648203224?kid=3",
-      "naslov": "Jednosoban stan za izdavanje, Kraljice Drage Obrenović, 900€, 33m²",
+      "naslov": "BW Iris 33m2 + 31m2 bašta ID#1066",
       "zgrada": "BW Iris",
       "agencija": "Blanusarealestate",
       "struktura": "1.0",
@@ -10713,13 +10699,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "dedup_key": "BW Iris|33.0|900",
-      "zgrada_izvor": "opis_agenta",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10728,12 +10714,12 @@
     {
       "id": "c4abb000d1a666f9",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-quartet-4-dvostran-pogled-na-kulu-id5208/5425648207842?kid=1",
-      "naslov": "Četvorosoban stan za izdavanje, Nikolaja Kravcova, 2.500€, 134m²",
+      "naslov": "BW Quartet 4, dvostran, pogled na Kulu ID#5208",
       "zgrada": "BW Quartet 4",
       "agencija": "Property Broker",
       "struktura": "4.0",
       "str_label": "Četvorosoban",
-      "m2": 134.0,
+      "m2": 134.32,
       "cena": 2500,
       "cena_m2": 19,
       "sprat": "VI/8",
@@ -10741,13 +10727,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 2500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Quartet 4|134.0|2500",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Quartet 4|134.32|2500",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10768,7 +10754,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-29",
@@ -10796,7 +10782,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 2300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-29",
@@ -10823,7 +10809,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 1250,
       "promena_cene_pct": null,
       "first_seen": "2026-12-29",
@@ -10850,7 +10836,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-29",
@@ -10866,12 +10852,12 @@
     {
       "id": "254586b0852c5111",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-80-35m2-3-0-g-mesto-id3426/5425648212993?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Bulevar Vudroa Vilsona, 1.700€, 80m²",
+      "naslov": "BW Iris, 80.35m2, 3.0, g.mesto ID#3426",
       "zgrada": "BW Iris",
       "agencija": "Nekretnine Gavrilovic",
       "struktura": "3.0",
       "str_label": "Trosoban",
-      "m2": 80.0,
+      "m2": 80.35,
       "cena": 1700,
       "cena_m2": 21,
       "sprat": "I",
@@ -10879,13 +10865,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 0,
+      "dana_na_trzistu": 1,
       "prva_cena": 1700,
       "promena_cene_pct": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "dedup_key": "BW Iris|80.0|1700",
-      "zgrada_izvor": "opis_agenta",
+      "last_seen": "2026-12-31",
+      "dedup_key": "BW Iris|80.35|1700",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -10906,7 +10892,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 0,
+      "dana_na_trzistu": 1,
       "prva_cena": 7500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-30",
@@ -10933,7 +10919,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 0,
+      "dana_na_trzistu": 1,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-30",
@@ -10961,7 +10947,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 0,
+      "dana_na_trzistu": 1,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-12-30",
