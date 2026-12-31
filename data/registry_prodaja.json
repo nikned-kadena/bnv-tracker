@@ -2078,12 +2078,13 @@
     "8087228e36c257ec": {
       "uid": "8087228e36c257ec",
       "first_seen": "2026-06-09",
-      "last_seen": "2026-07-24",
-      "is_active": false,
-      "deactivated_at": "2026-07-29",
+      "last_seen": "2026-12-31",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "ec1adede3cdd85b6",
       "fp_strict_all": [
-        "3b12ecca8d5d0233"
+        "3b12ecca8d5d0233",
+        "e2f5b415b7eac2e0"
       ],
       "sources": [
         "halo"
@@ -2092,7 +2093,8 @@
         "halo": "5425647235682"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-victoria-41-12-m-apartman-sa-bazenom-spa/5425647235682?kid=4"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-victoria-41-12-m-apartman-sa-bazenom-spa/5425647235682?kid=4",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-victoria-premium-studio---41-12m---bazen-s/5425647235682?kid=4"
       ],
       "zgrada": "BW Victoria",
       "struktura": "1.0",
@@ -2100,13 +2102,26 @@
       "m2": 41.12,
       "sprat": "VI/16",
       "agencija": null,
-      "naslov": "BW Victoria: 41,12 m² Apartman sa Bazenom + SPA",
+      "naslov": "BW VICTORIA –Premium Studio - 41,12m² - Bazen, Spa",
       "price_first": 251000,
-      "price_current": 251000,
-      "price_changes": [],
-      "days_listed": 50,
-      "cena_m2": 6104,
-      "deactivation_uncertain": true
+      "price_current": 254900,
+      "price_changes": [
+        {
+          "date": "2026-12-31",
+          "from": 251000,
+          "to": 254900
+        }
+      ],
+      "days_listed": 205,
+      "cena_m2": 6199,
+      "deactivation_uncertain": true,
+      "last_seen_src": {
+        "halo": "2026-12-31"
+      },
+      "fp_nosprat_all": [
+        "83bce3a39e86b206"
+      ],
+      "fp_nosprat": "83bce3a39e86b206"
     },
     "d0d7893620c37753": {
       "uid": "d0d7893620c37753",
@@ -31666,7 +31681,8 @@
         "halo": "5425645775713"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodajemo-namesten-2-0-stan-bw-kings-park-54m/5425645775713?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodajemo-namesten-2-0-stan-bw-kings-park-54m/5425645775713?kid=1",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodajemo-namesten-2-0-stan-bw-kings-park-54m/5425645775713?kid=4"
       ],
       "zgrada": "BW King's Park",
       "struktura": "2.0",
@@ -61882,7 +61898,7 @@
     "d7eec516c4406cbc": {
       "uid": "d7eec516c4406cbc",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "a435c194f3e7aa5f",
@@ -61900,27 +61916,31 @@
       ],
       "sources": [
         "4zida",
-        "nadjidom"
+        "nadjidom",
+        "halo"
       ],
       "last_seen_src": {
         "4zida": "2026-12-30",
-        "nadjidom": "2026-12-22"
+        "nadjidom": "2026-12-22",
+        "halo": "2026-12-31"
       },
       "source_ids": {
         "4zida": "4zida:6aad452b7fdda195dc089264",
-        "nadjidom": "nadjidom:2353652"
+        "nadjidom": "nadjidom:2353652",
+        "halo": "5425648219604"
       },
       "source_urls": [
         "https://www.4zida.rs/prodaja-stanova/beograd-na-vodi-savski-venac-beograd/trosoban-stan/6aad452b7fdda195dc089264",
-        "https://www.nadjidom.com/sr/details/2353652/Beograd-Savski+Venac-Beograd+na+vodi-Prodaja-Stan.html"
+        "https://www.nadjidom.com/sr/details/2353652/Beograd-Savski+Venac-Beograd+na+vodi-Prodaja-Stan.html",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/savski-venac-beograd-na-vodi---nikolaja-kravc/5425648219604?kid=1"
       ],
       "zgrada": "BW (neidentifikovano)",
       "struktura": "3.0",
       "str_label": "Trosoban",
       "m2": 77.0,
-      "sprat": "4",
+      "sprat": "IV/9",
       "agencija": "Raičević nekretnine ",
-      "naslov": "Trosoban stan na prodaju, Nikolaja Kravcova, 390.000€, 77m²",
+      "naslov": "Savski venac, Beograd na vodi - Nikolaja Kravcova",
       "price_first": 390000,
       "price_current": 390000,
       "price_changes": [],
@@ -80362,9 +80382,9 @@
     "ee06e16d9af900b1": {
       "uid": "ee06e16d9af900b1",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-28",
-      "is_active": false,
-      "deactivated_at": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "ab7c2d611521db20",
       "fp_loose_all": [
         "ab7c2d611521db20"
@@ -80381,7 +80401,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-28"
+        "halo": "2026-12-31"
       },
       "source_ids": {
         "halo": "5425647881389"
@@ -80407,7 +80427,7 @@
           "to": 189000
         }
       ],
-      "days_listed": 64,
+      "days_listed": 65,
       "cena_m2": 5826
     },
     "1103cdccf7e5dab2": {
@@ -91934,7 +91954,7 @@
     "6cbd3bb1cce4a3e7": {
       "uid": "6cbd3bb1cce4a3e7",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "3c55a330fcb64aba",
@@ -91953,7 +91973,7 @@
         "4zida"
       ],
       "last_seen_src": {
-        "halo": "2026-12-30",
+        "halo": "2026-12-31",
         "4zida": "2026-12-30"
       },
       "source_ids": {
@@ -91970,7 +91990,7 @@
       "m2": 80.0,
       "sprat": "XII/15",
       "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Luke Ćelovića Trebinjca, 429.000€, 80m²",
+      "naslov": "Beograd na vodi - Luke Ćelovića Trebinjca",
       "price_first": 429000,
       "price_current": 429000,
       "price_changes": [],
@@ -99788,7 +99808,8 @@
         "halo": "5425648171649"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-riviera-stan-sa-pogledom-na-savu-i-kalemeg/5425648171649"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-riviera-stan-sa-pogledom-na-savu-i-kalemeg/5425648171649",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/bw-riviera-stan-sa-pogledom-na-savu-i-kalemeg/5425648171649?kid=4"
       ],
       "zgrada": "BW Riviera",
       "struktura": "4.0",
@@ -100275,7 +100296,8 @@
       "price_first": 381000,
       "price_current": 381000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4600
     },
     "8e31079ee5031bf0": {
       "uid": "8e31079ee5031bf0",
@@ -100316,7 +100338,8 @@
       "price_first": 335000,
       "price_current": 335000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4604
     },
     "385c23165a224da7": {
       "uid": "385c23165a224da7",
@@ -100357,7 +100380,8 @@
       "price_first": 415000,
       "price_current": 415000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4557
     },
     "1590acd728ebb629": {
       "uid": "1590acd728ebb629",
@@ -100398,7 +100422,8 @@
       "price_first": 405000,
       "price_current": 405000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5056
     },
     "2fbe167157223770": {
       "uid": "2fbe167157223770",
@@ -100439,7 +100464,8 @@
       "price_first": 1850000,
       "price_current": 1850000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 8333
     },
     "dde41829f8e4ca5c": {
       "uid": "dde41829f8e4ca5c",
@@ -100480,7 +100506,8 @@
       "price_first": 322000,
       "price_current": 322000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5458
     },
     "8c7ac00c229c1a2a": {
       "uid": "8c7ac00c229c1a2a",
@@ -100521,7 +100548,8 @@
       "price_first": 315000,
       "price_current": 315000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5833
     },
     "39c9c06439c50c96": {
       "uid": "39c9c06439c50c96",
@@ -100562,10 +100590,11 @@
       "price_first": 429000,
       "price_current": 429000,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5338
     }
   },
-  "updated_at": "2026-12-31T07:02:49.911338+00:00",
+  "updated_at": "2026-12-31T12:37:50.899472+00:00",
   "last_run": {
     "4zida": "2026-12-30",
     "nadjidom": "2026-12-20",
