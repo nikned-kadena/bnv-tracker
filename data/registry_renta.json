@@ -39034,6 +39034,16 @@
           "date": "2027-01-02",
           "from": 2400,
           "to": 2500
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2500,
+          "to": 2400
+        },
+        {
+          "date": "2027-01-02",
+          "from": 2400,
+          "to": 2500
         }
       ],
       "days_listed": 94,
@@ -72401,9 +72411,9 @@
     "f9f6eb90d61a1d33": {
       "uid": "f9f6eb90d61a1d33",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-23",
-      "is_active": false,
-      "deactivated_at": "2026-11-25",
+      "last_seen": "2027-01-02",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "91282b4c5f89d99e",
       "fp_loose_all": [
         "91282b4c5f89d99e"
@@ -72416,28 +72426,32 @@
         "86b03f70858183e5"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "last_seen_src": {
-        "4zida": "2026-11-23"
+        "4zida": "2026-11-23",
+        "halo": "2027-01-02"
       },
       "source_ids": {
-        "4zida": "4zida:6af34fd0fd8c4e18b2015cbe"
+        "4zida": "4zida:6af34fd0fd8c4e18b2015cbe",
+        "halo": "5425648225170"
       },
       "source_urls": [
-        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6af34fd0fd8c4e18b2015cbe"
+        "https://www.4zida.rs/izdavanje-stanova/beograd-na-vodi-savski-venac-beograd/dvosoban-stan/6af34fd0fd8c4e18b2015cbe",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bw-iris-08-beograd-na-vodi-premium/5425648225170?kid=1"
       ],
       "zgrada": "BW Iris",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 55.0,
-      "sprat": null,
-      "agencija": null,
-      "naslov": "Dvosoban stan za izdavanje, Bulevar Vudroa Vilsona, 1.400€, 55m²",
+      "sprat": "VI",
+      "agencija": "Kredium",
+      "naslov": "BW Iris 08 | Beograd na vodi | Premium",
       "price_first": 1400,
       "price_current": 1400,
       "price_changes": [],
-      "days_listed": 14,
+      "days_listed": 52,
       "cena_m2": 25
     },
     "5150bca870c2676e": {
@@ -101098,10 +101112,11 @@
       "price_first": 1250,
       "price_current": 1250,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     }
   },
-  "updated_at": "2027-01-02T07:04:19.040780+00:00",
+  "updated_at": "2027-01-02T11:43:24.840597+00:00",
   "last_run": {
     "4zida": "2027-01-01",
     "nadjidom": "2026-12-20",
